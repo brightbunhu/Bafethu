@@ -7,8 +7,8 @@ export const business = {
   website: 'https://bafethuevents.co.zw',
   location: 'Mkoba 3, Gweru, Zimbabwe',
   coordinates: {
-    lat: -19.468699184269475,
-    lng: 29.766757487509974
+    lat: -19.466975,
+    lng: 29.759968
   },
   phones: ['0775524121', '0778838379'],
   email: 'bafethuevents@gmail.com',

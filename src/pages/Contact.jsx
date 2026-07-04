@@ -15,6 +15,9 @@ const initialForm = {
   eventType: '',
   eventDate: '',
   equipmentRequired: [],
+  customEquipmentRequired: '',
+  servicesNeeded: [],
+  customServiceNeeded: '',
   message: ''
 };
 
@@ -26,7 +29,15 @@ const equipmentOptions = [
   'Stage Hire', 
   'Lighting', 
   'Decorations', 
-  'VIP Furniture'
+  'VIP Furniture',
+  'Other'
+];
+
+const serviceOptions = [
+  'MC',
+  'DJ',
+  'Catering Services',
+  'Other'
 ];
 
 function Contact() {
@@ -41,12 +52,38 @@ function Contact() {
   const toggleEquipment = (value) => {
     setForm((current) => {
       const isSelected = current.equipmentRequired.includes(value);
-      return {
+      const nextEquipment = isSelected
+        ? current.equipmentRequired.filter((item) => item !== value)
+        : [...current.equipmentRequired, value];
+      
+      const nextForm = {
         ...current,
-        equipmentRequired: isSelected
-          ? current.equipmentRequired.filter((item) => item !== value)
-          : [...current.equipmentRequired, value]
+        equipmentRequired: nextEquipment
       };
+      
+      if (value === 'Other' && isSelected) {
+        nextForm.customEquipmentRequired = '';
+      }
+      return nextForm;
+    });
+  };
+
+  const toggleService = (value) => {
+    setForm((current) => {
+      const isSelected = current.servicesNeeded.includes(value);
+      const nextServices = isSelected
+        ? current.servicesNeeded.filter((item) => item !== value)
+        : [...current.servicesNeeded, value];
+      
+      const nextForm = {
+        ...current,
+        servicesNeeded: nextServices
+      };
+      
+      if (value === 'Other' && isSelected) {
+        nextForm.customServiceNeeded = '';
+      }
+      return nextForm;
     });
   };
 
@@ -55,10 +92,28 @@ function Contact() {
     setStatus('Preparing inquiry...');
 
     try {
+      const selectedServices = form.servicesNeeded.map(service => {
+        if (service === 'Other') {
+          return form.customServiceNeeded ? `Other: ${form.customServiceNeeded}` : 'Other';
+        }
+        return service;
+      });
+
+      const selectedEquipment = form.equipmentRequired.map(item => {
+        if (item === 'Other') {
+          return form.customEquipmentRequired ? `Other: ${form.customEquipmentRequired}` : 'Other';
+        }
+        return item;
+      });
+
       await emailjs.send(
         'YOUR_SERVICE_ID',
         'YOUR_TEMPLATE_ID',
-        { ...form, equipmentRequired: form.equipmentRequired.join(', ') },
+        { 
+          ...form, 
+          equipmentRequired: selectedEquipment.join(', '),
+          servicesNeeded: selectedServices.join(', ')
+        },
         'YOUR_PUBLIC_KEY'
       );
       setStatus('Inquiry sent successfully! Thank you for contacting Bafethu Events & Logistics.');
@@ -176,6 +231,40 @@ function Contact() {
                 </div>
 
                 <div className="form-field-wrapper">
+                  <label>Services Needed</label>
+                  <div className="equipment-checkbox-grid">
+                    {serviceOptions.map((item) => (
+                      <label key={item} className="checkbox-item-label">
+                        <input
+                          type="checkbox"
+                          checked={form.servicesNeeded.includes(item)}
+                          onChange={() => toggleService(item)}
+                        />
+                        <span>{item}</span>
+                      </label>
+                    ))}
+                  </div>
+                </div>
+
+                {form.servicesNeeded.includes('Other') && (
+                  <motion.div 
+                    className="form-field-wrapper"
+                    initial={{ opacity: 0, height: 0 }}
+                    animate={{ opacity: 1, height: 'auto' }}
+                    transition={{ duration: 0.2 }}
+                  >
+                    <label>Specify Other Services Required</label>
+                    <input 
+                      name="customServiceNeeded" 
+                      value={form.customServiceNeeded} 
+                      onChange={updateField} 
+                      placeholder="e.g. Photography, Videography, Security..." 
+                      required 
+                    />
+                  </motion.div>
+                )}
+
+                <div className="form-field-wrapper">
                   <label>Equipment Needed</label>
                   <div className="equipment-checkbox-grid">
                     {equipmentOptions.map((item) => (
@@ -190,6 +279,24 @@ function Contact() {
                     ))}
                   </div>
                 </div>
+
+                {form.equipmentRequired.includes('Other') && (
+                  <motion.div 
+                    className="form-field-wrapper"
+                    initial={{ opacity: 0, height: 0 }}
+                    animate={{ opacity: 1, height: 'auto' }}
+                    transition={{ duration: 0.2 }}
+                  >
+                    <label>Specify Other Equipment Required</label>
+                    <input 
+                      name="customEquipmentRequired" 
+                      value={form.customEquipmentRequired} 
+                      onChange={updateField} 
+                      placeholder="e.g. Mobile Toilets, Generators, Cold Rooms..." 
+                      required 
+                    />
+                  </motion.div>
+                )}
 
                 <div className="form-field-wrapper">
                   <label>Message / Setup Specifics</label>
