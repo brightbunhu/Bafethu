@@ -109,6 +109,15 @@ const heroImageAlts = [
   'Memorial service tent and chair hire Gweru'
 ];
 
+const heroCaptions = [
+  'Exquisite Wedding Tent Staging',
+  'Prismatic Seating Layouts',
+  'Luxury VIP Lounge Setup',
+  'High-Profile Corporate Stage',
+  'Dignified Graduation Ceremony',
+  'Sober Memorial Gathering Shelter'
+];
+
 const serviceIcons = [
   <FaChair />,       // Chair Hire
   <GiTable />,       // Table Hire
@@ -239,9 +248,20 @@ function Home() {
 
       {/* Hero Section */}
       <section id="home" className="premium-hero">
-        {/* Subtle abstract background shapes */}
-        <div className="abstract-shape shape-1"></div>
-        <div className="abstract-shape shape-2"></div>
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={currentImageIndex}
+            className="hero-bg-slide"
+            style={{ backgroundImage: `url(${heroImages[currentImageIndex]})` }}
+            role="img"
+            aria-label={heroImageAlts[currentImageIndex]}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.7 }}
+          />
+        </AnimatePresence>
+        <div className="hero-bg-overlay" aria-hidden="true"></div>
 
         <div className="container hero-layout-grid">
           <motion.div
@@ -257,7 +277,7 @@ function Home() {
             <p className="hero-desc-compact">
               Hire chairs, tables, tents, PA systems, stages, lighting and décor in Gweru for weddings, corporate events, graduations, church gatherings and special occasions across Midlands Province and Bulawayo.
             </p>
-            
+
             <div className="hero-cta-group-compact">
               <Link className="btn-primary-premium" to="/contact">
                 Get a Free Quote
@@ -270,52 +290,21 @@ function Home() {
             <div className="hero-trust-line">
               ★★★★★ Trusted for Weddings • Corporate Events • Graduations
             </div>
-          </motion.div>
 
-          <motion.div
-            className="hero-visual-side"
-            initial={{ opacity: 0, x: 50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.7, delay: 0.2 }}
-          >
-            <div className="hero-carousel-container floating-animation">
-              <AnimatePresence mode="wait">
-                <motion.div
-                  key={currentImageIndex}
-                  className="carousel-slide"
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  exit={{ opacity: 0 }}
-                  transition={{ duration: 0.5 }}
-                >
-                  <img src={heroImages[currentImageIndex]} alt={heroImageAlts[currentImageIndex]} />
-                  <div className="slide-overlay-info">
-                    <span>
-                      {currentImageIndex === 0 && 'Exquisite Wedding Tent Staging'}
-                      {currentImageIndex === 1 && 'Prismatic Seating Layouts'}
-                      {currentImageIndex === 2 && 'Luxury VIP Lounge Setup'}
-                      {currentImageIndex === 3 && 'High-Profile Corporate Stage'}
-                      {currentImageIndex === 4 && 'Dignified Graduation Ceremony'}
-                      {currentImageIndex === 5 && 'Sober Memorial Gathering Shelter'}
-                    </span>
-                  </div>
-                </motion.div>
-              </AnimatePresence>
-              
-              {/* Carousel Indicators */}
-              <div className="hero-carousel-dots">
+            <div className="hero-slide-meta">
+              <span className="hero-slide-caption">{heroCaptions[currentImageIndex]}</span>
+              <div className="hero-carousel-dots" aria-label="Hero image selector">
                 {heroImages.map((_, idx) => (
                   <button
                     key={idx}
                     className={`carousel-dot-btn ${idx === currentImageIndex ? 'active' : ''}`}
                     onClick={() => setCurrentImageIndex(idx)}
                     aria-label={`Go to slide ${idx + 1}`}
+                    aria-current={idx === currentImageIndex ? 'true' : undefined}
                   />
                 ))}
               </div>
             </div>
-            {/* Curved Blue Decorative Background Frame */}
-            <div className="curved-decorator-shape"></div>
           </motion.div>
         </div>
       </section>
