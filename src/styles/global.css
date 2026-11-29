@@ -578,8 +578,8 @@ img {
   inset: 0;
   z-index: 1;
   background:
-    linear-gradient(90deg, rgba(6, 25, 66, 0.94) 0%, rgba(6, 25, 66, 0.82) 42%, rgba(6, 25, 66, 0.45) 75%, rgba(6, 25, 66, 0.3) 100%),
-    linear-gradient(0deg, rgba(6, 25, 66, 0.55) 0%, rgba(6, 25, 66, 0) 45%);
+    linear-gradient(90deg, rgba(6, 25, 66, 0.76) 0%, rgba(6, 25, 66, 0.55) 38%, rgba(6, 25, 66, 0.2) 70%, rgba(6, 25, 66, 0.08) 100%),
+    linear-gradient(0deg, rgba(6, 25, 66, 0.28) 0%, rgba(6, 25, 66, 0) 40%);
   pointer-events: none;
 }
 
@@ -2691,7 +2691,7 @@ img {
   }
   .hero-bg-overlay {
     background:
-      linear-gradient(0deg, rgba(6, 25, 66, 0.92) 0%, rgba(6, 25, 66, 0.78) 55%, rgba(6, 25, 66, 0.6) 100%);
+      linear-gradient(0deg, rgba(6, 25, 66, 0.78) 0%, rgba(6, 25, 66, 0.58) 55%, rgba(6, 25, 66, 0.42) 100%);
   }
   .hero-slide-meta {
     justify-content: center;
@@ -2921,7 +2921,7 @@ img {
   }
   .hero-bg-overlay {
     background:
-      linear-gradient(0deg, rgba(6, 25, 66, 0.96) 0%, rgba(6, 25, 66, 0.84) 60%, rgba(6, 25, 66, 0.7) 100%);
+      linear-gradient(0deg, rgba(6, 25, 66, 0.86) 0%, rgba(6, 25, 66, 0.66) 60%, rgba(6, 25, 66, 0.5) 100%);
   }
   .hero-slide-meta {
     margin-top: 28px;
