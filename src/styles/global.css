@@ -457,10 +457,10 @@ img {
 /* Premium Hero Section */
 .premium-hero {
   position: relative;
-  min-height: 80vh;
+  min-height: 68vh;
   display: flex;
   align-items: center;
-  padding: 120px 0 80px;
+  padding: 90px 0 60px;
   background-color: var(--primary-blue);
   overflow: hidden;
   isolation: isolate;
@@ -567,6 +567,7 @@ img {
   position: absolute;
   inset: 0;
   z-index: 0;
+  background-image: var(--hero-image-wide);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -2884,7 +2885,7 @@ img {
   /* ---- Hero Section Mobile ---- */
   .premium-hero {
     min-height: auto;
-    padding: 90px 0 50px;
+    padding: 70px 0 40px;
   }
   .hero-layout-grid {
     grid-template-columns: 1fr;
@@ -2918,6 +2919,10 @@ img {
   .hero-trust-line {
     text-align: center;
     font-size: 0.8rem;
+  }
+  .hero-bg-slide {
+    background-image: var(--hero-image-tall);
+    background-position: center top;
   }
   .hero-bg-overlay {
     background:

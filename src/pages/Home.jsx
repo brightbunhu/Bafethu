@@ -100,6 +100,15 @@ const heroImages = [
   'https://images.unsplash.com/photo-1644665088789-b5a3de58f278?auto=format&fit=crop&w=1920&h=900&q=80'
 ];
 
+const heroImagesPortrait = [
+  'https://images.unsplash.com/photo-1675376616537-c8aa9ddc9977?auto=format&fit=crop&w=900&h=1400&q=80',
+  'https://images.unsplash.com/photo-1696271026800-0959e9cbf38c?auto=format&fit=crop&w=900&h=1400&q=80',
+  'https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&w=900&h=1400&q=80',
+  'https://images.unsplash.com/photo-1560439514-0fc9d2cd5e1b?auto=format&fit=crop&w=900&h=1400&q=80',
+  'https://images.unsplash.com/photo-1661693758705-4fa65572bced?auto=format&fit=crop&w=900&h=1400&q=80',
+  'https://images.unsplash.com/photo-1644665088789-b5a3de58f278?auto=format&fit=crop&w=900&h=1400&q=80'
+];
+
 const heroImageAlts = [
   'Tent hire for weddings in Gweru Zimbabwe',
   'Chair hire and seating layouts in Gweru',
@@ -252,7 +261,10 @@ function Home() {
           <motion.div
             key={currentImageIndex}
             className="hero-bg-slide"
-            style={{ backgroundImage: `url(${heroImages[currentImageIndex]})` }}
+            style={{
+              '--hero-image-wide': `url(${heroImages[currentImageIndex]})`,
+              '--hero-image-tall': `url(${heroImagesPortrait[currentImageIndex]})`
+            }}
             role="img"
             aria-label={heroImageAlts[currentImageIndex]}
             initial={{ opacity: 0 }}
