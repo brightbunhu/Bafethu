@@ -92,12 +92,12 @@ function AnimatedCounter({ endValue, label, icon }) {
 }
 
 const heroImages = [
-  'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1000&h=700&fit=crop',
-  'https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=1000&h=700&fit=crop',
-  'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1000&h=700&fit=crop',
-  'https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=1000&h=700&fit=crop',
-  'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1000&h=700&fit=crop',
-  'https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1000&h=700&fit=crop'
+  'https://images.unsplash.com/photo-1675376616537-c8aa9ddc9977?auto=format&fit=crop&w=1000&h=700&q=80',
+  'https://images.unsplash.com/photo-1696271026800-0959e9cbf38c?auto=format&fit=crop&w=1000&h=700&q=80',
+  'https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&w=1000&h=700&q=80',
+  'https://images.unsplash.com/photo-1560439514-0fc9d2cd5e1b?auto=format&fit=crop&w=1000&h=700&q=80',
+  'https://images.unsplash.com/photo-1661693758705-4fa65572bced?auto=format&fit=crop&w=1000&h=700&q=80',
+  'https://images.unsplash.com/photo-1644665088789-b5a3de58f278?auto=format&fit=crop&w=1000&h=700&q=80'
 ];
 
 const heroImageAlts = [

@@ -4,7 +4,7 @@ import { services } from './services.js';
 export const SITE_URL = 'https://bafethuevents.co.zw';
 
 export const DEFAULT_OG_IMAGE =
-  'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1200&h=630&fit=crop';
+  'https://images.unsplash.com/photo-1675376616537-c8aa9ddc9977?auto=format&fit=crop&w=1200&h=630&q=80';
 
 export const DEFAULT_KEYWORDS = [
   'event hire Gweru',

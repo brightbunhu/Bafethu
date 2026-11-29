@@ -75,7 +75,7 @@ function About() {
             transition={{ duration: 0.55 }}
           >
             <div className="about-image-wrapper">
-              <img className="arched-media-premium" src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&h=700&fit=crop" alt="Premium wedding reception setup" />
+              <img className="arched-media-premium" src="https://images.unsplash.com/photo-1780593116478-c46838f86523?auto=format&fit=crop&w=800&h=700&q=80" alt="Premium wedding reception setup" />
               <div className="about-badge-absolute">
                 <FiAward />
                 <span>Award-winning Logistics</span>
@@ -143,7 +143,7 @@ function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <img className="capabilities-img-premium" src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=800&h=600&fit=crop" alt="Stacked hiring event chairs" />
+            <img className="capabilities-img-premium" src="https://images.unsplash.com/photo-1759954644796-0ed43f06715b?auto=format&fit=crop&w=800&h=600&q=80" alt="Stacked hiring event chairs" />
           </motion.div>
         </div>
       </section>
