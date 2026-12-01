@@ -342,7 +342,7 @@ function Home() {
         </div>
       </section>
 
-      {/* Animated Statistics Section */}
+      {/* Animated Statistics Section — commented out (business started July 2026)
       <section className="premium-stats-section">
         <div className="container">
           <div className="stats-layout-grid">
@@ -353,6 +353,7 @@ function Home() {
           </div>
         </div>
       </section>
+      */}
 
       {/* Services Preview Grid */}
       <section id="services" className="premium-section bg-light">
