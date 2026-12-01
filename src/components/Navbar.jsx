@@ -19,8 +19,8 @@ function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const location = useLocation();
 
-  // Pages with blue hero backgrounds that need solid navbar
-  const pagesWithBlueBackground = ['/about', '/services', '/contact', '/projects'];
+  // Pages with dark/blue hero backgrounds that need solid navbar
+  const pagesWithBlueBackground = ['/', '/about', '/services', '/contact', '/projects', '/privacy', '/terms'];
   const hasBlueBackground = pagesWithBlueBackground.includes(location.pathname);
 
   useEffect(() => {

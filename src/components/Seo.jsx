@@ -3,6 +3,7 @@ import { business } from '../data/business.js';
 import {
   DEFAULT_KEYWORDS,
   DEFAULT_OG_IMAGE,
+  buildBreadcrumbJsonLd,
   buildLocalBusinessJsonLd,
   buildWebSiteJsonLd,
   getCanonical
@@ -14,15 +15,27 @@ function Seo({
   path = '/',
   keywords,
   image = DEFAULT_OG_IMAGE,
+  imageAlt = `${business.name} event equipment hire in Gweru, Zimbabwe`,
   type = 'website',
+  breadcrumbs,
   jsonLd = [],
   noindex = false
 }) {
   const canonical = getCanonical(path);
   const keywordContent = keywords || DEFAULT_KEYWORDS;
+  const resolvedBreadcrumbs =
+    breadcrumbs ||
+    (path !== '/'
+      ? [
+          { name: 'Home', path: '/' },
+          { name: title.split('|')[0].trim(), path }
+        ]
+      : null);
+
   const structuredData = [
     buildLocalBusinessJsonLd(),
     buildWebSiteJsonLd(),
+    ...(resolvedBreadcrumbs ? [buildBreadcrumbJsonLd(resolvedBreadcrumbs)] : []),
     ...jsonLd
   ];
 
@@ -35,9 +48,34 @@ function Seo({
       <meta name="author" content={business.name} />
       <meta
         name="robots"
-        content={noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'}
+        content={
+          noindex
+            ? 'noindex, nofollow'
+            : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'
+        }
+      />
+      <meta
+        name="googlebot"
+        content={
+          noindex
+            ? 'noindex, nofollow'
+            : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'
+        }
+      />
+      <meta
+        name="bingbot"
+        content={
+          noindex
+            ? 'noindex, nofollow'
+            : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'
+        }
       />
       <link rel="canonical" href={canonical} />
+      <link rel="alternate" hrefLang="en-ZW" href={canonical} />
+      <link rel="alternate" hrefLang="x-default" href={canonical} />
+      <link rel="alternate" type="text/plain" title="LLMs.txt AI Summary" href="https://bafethuevents.co.zw/llms.txt" />
+      <link rel="alternate" type="text/plain" title="LLMs-full.txt Complete Site Content" href="https://bafethuevents.co.zw/llms-full.txt" />
+      <link rel="alternate" type="application/json" title="Machine-Readable Business & Catalog Data" href="https://bafethuevents.co.zw/ai-data.json" />
 
       <meta name="geo.region" content="ZW-MI" />
       <meta name="geo.placename" content="Gweru, Zimbabwe" />
@@ -56,12 +94,16 @@ function Seo({
       <meta property="og:type" content={type} />
       <meta property="og:url" content={canonical} />
       <meta property="og:image" content={image} />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:alt" content={imageAlt} />
       <meta property="og:locale" content="en_ZW" />
 
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={image} />
+      <meta name="twitter:image:alt" content={imageAlt} />
 
       {structuredData.map((schema, index) => (
         <script key={index} type="application/ld+json">

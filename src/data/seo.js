@@ -137,10 +137,12 @@ export function buildLocalBusinessJsonLd() {
     name: business.name,
     description: business.tagline,
     url: SITE_URL,
+    logo: `${SITE_URL}/icon-512x512.png`,
     image: DEFAULT_OG_IMAGE,
     telephone: business.phones.map((phone) => `+263${phone.replace(/^0/, '')}`),
     email: business.email,
     priceRange: '$$',
+    currenciesAccepted: 'USD, ZWG',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Mkoba 3',
@@ -157,6 +159,13 @@ export function buildLocalBusinessJsonLd() {
       '@type': 'City',
       name: area
     })),
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: `+263${business.phones[0].replace(/^0/, '')}`,
+      contactType: 'customer service',
+      areaServed: 'ZW',
+      availableLanguage: ['en', 'sn', 'nd']
+    },
     openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',
@@ -173,11 +182,8 @@ export function buildLocalBusinessJsonLd() {
         closes: '18:00'
       }
     ],
-    sameAs: [
-      'https://facebook.com',
-      'https://instagram.com',
-      `https://wa.me/${WHATSAPP_NUMBER}`
-    ],
+    sameAs: [`https://wa.me/${WHATSAPP_NUMBER}`],
+    knowsAbout: services.map((service) => `${service.title} in Gweru, Zimbabwe`),
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
       name: 'Event Equipment Hire',
@@ -192,6 +198,19 @@ export function buildLocalBusinessJsonLd() {
         }
       }))
     }
+  };
+}
+
+export function buildBreadcrumbJsonLd(items = []) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item.name,
+      item: getCanonical(item.path)
+    }))
   };
 }
 

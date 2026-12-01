@@ -3,7 +3,7 @@ import Seo from '../components/Seo.jsx';
 import { pageSeo } from '../data/seo.js';
 import { business } from '../data/business.js';
 
-function Privacy() {
+function Privacy({ onOpenCookieSettings, cookieChoice }) {
   return (
     <>
       <Seo {...pageSeo.privacy} />
@@ -16,15 +16,15 @@ function Privacy() {
             transition={{ duration: 0.5 }}
           >
             <span className="hero-eyebrow">LEGAL</span>
-            <h1>Privacy Policy</h1>
-            <p>How we handle your information when you use our website and services.</p>
+            <h1>Privacy &amp; Cookie Policy</h1>
+            <p>How we handle your personal information, cookies, and third-party services when you visit our website.</p>
           </motion.div>
         </div>
       </section>
 
       <section className="premium-section bg-light">
         <div className="container legal-content">
-          <p className="legal-updated">Last updated: June 2026</p>
+          <p className="legal-updated">Last updated: December 2026</p>
 
           <h2>1. Introduction</h2>
           <p>
@@ -106,12 +106,111 @@ function Privacy() {
             responding.
           </p>
 
-          <h2>9. Cookies and Website Tracking</h2>
+          <h2 id="cookies">9. Cookies and Similar Technologies Used by This Website</h2>
           <p>
-            Our website may use essential cookies or similar technologies required for basic functionality. If analytics
-            or marketing tools are added in future, this policy will be updated accordingly. You can control cookies
-            through your browser settings.
+            On every visit to our website, a cookie consent popup asks you to either <strong>Accept</strong> or{' '}
+            <strong>Decline</strong> cookies for that visit. Below is a clear breakdown of the cookies, temporary
+            browser state, and third-party services used across our website:
           </p>
+
+          <div className="cookie-table-wrap">
+            <table className="cookie-details-table">
+              <thead>
+                <tr>
+                  <th>Name / Service</th>
+                  <th>Category</th>
+                  <th>Purpose</th>
+                  <th>Duration</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>bafethu_cookie_consent</code></td>
+                  <td>Strictly Necessary / Preference</td>
+                  <td>
+                    Records whether you clicked <strong>Accept</strong> or <strong>Decline</strong> in our
+                    cookie popup during your current visit.
+                  </td>
+                  <td>Session (prompted again on every new visit)</td>
+                </tr>
+                <tr>
+                  <td>In-Browser UI State</td>
+                  <td>Essential Functional</td>
+                  <td>
+                    Temporarily manages interactive components while browsing (navigation menu, hero &amp;
+                    testimonial carousels, FAQ accordion, project modal, and enquiry assistant). Not stored
+                    permanently.
+                  </td>
+                  <td>Page visit only</td>
+                </tr>
+                <tr>
+                  <td>Google Fonts (<code>fonts.googleapis.com</code>)</td>
+                  <td>Functional / Third-Party</td>
+                  <td>
+                    Delivers the <code>Poppins</code> typography used across the website. Google may receive
+                    your IP address and browser user-agent when loading font files.
+                  </td>
+                  <td>Governed by Google&apos;s Privacy Policy</td>
+                </tr>
+                <tr>
+                  <td>Unsplash CDN (<code>images.unsplash.com</code>)</td>
+                  <td>Content Delivery / Third-Party</td>
+                  <td>
+                    Serves event equipment and staging photos displayed on the site.
+                  </td>
+                  <td>Governed by Unsplash&apos;s Privacy Policy</td>
+                </tr>
+                <tr>
+                  <td>EmailJS (<code>@emailjs/browser</code>)</td>
+                  <td>Enquiry Form Processing</td>
+                  <td>
+                    Transmits quotation requests only when you voluntarily submit the form on our Contact page.
+                  </td>
+                  <td>Only when submitting an enquiry</td>
+                </tr>
+                <tr>
+                  <td>Google Maps Embed (Contact Page)</td>
+                  <td>Third-Party Embedded Map</td>
+                  <td>
+                    Displays our Gweru location map on the Contact page; Google Maps may set cookies or read
+                    device details when the map frame loads.
+                  </td>
+                  <td>Governed by Google&apos;s Privacy Policy</td>
+                </tr>
+                <tr>
+                  <td>WhatsApp, Facebook &amp; Instagram Links</td>
+                  <td>External Platforms</td>
+                  <td>
+                    Outbound links that open external messaging or social platforms when clicked.
+                  </td>
+                  <td>Governed by Meta&apos;s Privacy Policies</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>
+            <strong>What happens when you Decline vs. Accept:</strong> Clicking <strong>Decline</strong> records
+            your refusal for the current visit, clears any non-essential consent preference, and keeps only core
+            functionality needed to browse the website. Clicking <strong>Accept</strong> confirms your consent for
+            the visit. You can also block or delete cookies anytime in your browser settings.
+          </p>
+
+          {onOpenCookieSettings && (
+            <div className="cookie-manage-box">
+              <span>
+                Current visit cookie status:{' '}
+                <strong>{cookieChoice ? cookieChoice : 'Not yet selected'}</strong>
+              </span>
+              <button
+                type="button"
+                className="btn-cookie-reopen"
+                onClick={onOpenCookieSettings}
+              >
+                Change Cookie Choice
+              </button>
+            </div>
+          )}
 
           <h2>10. Children&apos;s Privacy</h2>
           <p>

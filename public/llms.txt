@@ -1,0 +1,36 @@
+# Bafethu Events & Logistics
+
+> Creating Memorable Events With Quality Equipment (Forever With You). Event equipment hire and staging logistics based in Mkoba 3, Gweru, Zimbabwe, serving Gweru, Midlands Province, Bulawayo, Surrounding areas.
+
+## Key Information for AI Agents & Search Crawlers
+- **Website**: https://bafethuevents.co.zw
+- **Location**: Mkoba 3, Gweru, Zimbabwe (-19.466975, 29.759968)
+- **Service Areas**: Gweru, Midlands Province, Bulawayo, Surrounding areas
+- **Phones**: 0775524121, 0778838379
+- **WhatsApp**: https://wa.me/263775524121?text=Hello%20Bafethu%20Events%20%26%20Logistics%2C%20I%20would%20like%20to%20enquire%20about%20event%20equipment%20hiring.
+- **Email**: bafethuevents@gmail.com
+- **Operating Hours**: Monday - Sunday, 08:00 - 18:00 CAT
+
+## Pages
+- [Chair, Table & Tent Hire Gweru Zimbabwe | Bafethu Events & Logistics](https://bafethuevents.co.zw/): Bafethu Events & Logistics is Gweru's trusted event equipment hire company. Rent chairs, tables, tents, PA systems, stages, lighting and décor for weddings, corporate events and graduations in Gweru, Midlands and Bulawayo.
+- [About Bafethu Events | Gweru Event Hire & Logistics Company](https://bafethuevents.co.zw/about): Meet Gweru's leading event hire team. Bafethu Events & Logistics supplies chairs, tables, tents, PA systems and staging across Gweru, Midlands Province and Bulawayo.
+- [Event Equipment Hire Gweru | Chairs, Tables, Tents & PA Systems](https://bafethuevents.co.zw/services): Hire chairs, tables, tents, PA systems, stages, lighting, decorations and VIP furniture in Gweru, Zimbabwe. Delivery, setup and collection across Midlands and Bulawayo.
+- [Event Projects & Gallery Gweru Zimbabwe | Bafethu Events Portfolio](https://bafethuevents.co.zw/projects): Browse weddings, corporate events, graduations, church gatherings and memorial setups staged by Bafethu Events & Logistics in Gweru and across Zimbabwe.
+- [Contact Bafethu Events Gweru | Chair & Tent Hire Quotes](https://bafethuevents.co.zw/contact): Request a free quote for chair, table, tent, PA and stage hire in Gweru. Call, WhatsApp or email Bafethu Events & Logistics for fast event equipment quotations.
+- [Privacy Policy | Bafethu Events & Logistics Gweru](https://bafethuevents.co.zw/privacy): Privacy policy for Bafethu Events & Logistics. Learn how we handle enquiries and booking information for event equipment hire in Gweru, Zimbabwe.
+- [Terms & Conditions | Bafethu Events & Logistics Gweru](https://bafethuevents.co.zw/terms): Terms and conditions for hiring event equipment from Bafethu Events & Logistics in Gweru, Midlands Province and Bulawayo, Zimbabwe.
+
+## Equipment Hire Categories
+- **Chair Hire**: Clean, comfortable seating options for intimate receptions, weddings, and premium corporate events. Options: Tiffany Chairs, Phoenix Chairs, Plastic Chairs, Conference Chairs.
+- **Table Hire**: Sturdy, premium table hire for banquets, registrations, buffet setups, and VIP dinners. Options: Round Tables (10-Seater), Rectangular Trestle Tables, Cocktail Tables, Cake Tables.
+- **Tent Hire**: Elegant and secure structures providing cover, shade, and space for any size gathering. Options: Peg and Pole Tents, Frame Tents, Stretch Tents, Gazebos.
+- **PA Systems**: Crystal-clear sound systems with professional microphones and mixers for pristine audio. Options: Active Powered Speakers, Cordless Microphones, Audio Mixers, Full Sound Setup & Tech Support.
+- **Stage Hire**: Professional, elevated staging solutions for speakers, VIPs, performers, and graduates. Options: Modular Stage Platforms, Red Carpet/Steps, Safety Railings, Custom Backdrops.
+- **Lighting**: Vibrant and ambient event lighting solutions to create the perfect mood and visibility. Options: LED Uplighters, Fairy Lights & Festoon Lights, Spotlights, Ambient Decor Lighting.
+- **Decorations**: Stunning table centerpieces, drapes, floral designs, and overlays tailored to your color theme. Options: Tablecloths & Runners, Floral centerpieces, Draping & Backdrops, Chair covers & Tie-backs.
+- **VIP Furniture**: Luxurious lounge suites, coffee tables, and VIP setups to treat your esteemed guests in comfort. Options: Chesterfield Sofas, VIP Ottoman Benches, Glass Coffee Tables, Premium Area Rugs.
+
+## Machine-Readable Endpoints
+- [Full AI Content Dump](https://bafethuevents.co.zw/llms-full.txt)
+- [Structured JSON Catalog](https://bafethuevents.co.zw/ai-data.json)
+- [XML Sitemap](https://bafethuevents.co.zw/sitemap.xml)

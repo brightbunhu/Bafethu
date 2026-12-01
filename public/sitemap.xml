@@ -1,44 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://bafethuevents.co.zw/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1675376616537-c8aa9ddc9977?auto=format&amp;w=1400&amp;q=80</image:loc>
+      <image:title>Tent and Chair Hire for Weddings and Events in Gweru, Zimbabwe</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://bafethuevents.co.zw/services</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1696271026800-0959e9cbf38c?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=80</image:loc>
+      <image:title>Chair Hire in Gweru Zimbabwe - Bafethu Events &amp; Logistics</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1677768062274-fdd45caac233?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=80</image:loc>
+      <image:title>Table Hire in Gweru Zimbabwe - Bafethu Events &amp; Logistics</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://bafethuevents.co.zw/contact</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://bafethuevents.co.zw/about</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://bafethuevents.co.zw/projects</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1582192730841-2a682d7375f9?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=80</image:loc>
+      <image:title>Corporate AGM and Event Staging in Midlands Province Zimbabwe</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://bafethuevents.co.zw/privacy</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://bafethuevents.co.zw/terms</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>

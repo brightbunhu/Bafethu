@@ -1,0 +1,267 @@
+{
+  "schemaVersion": "1.0",
+  "siteUrl": "https://bafethuevents.co.zw",
+  "aiCrawlerPolicy": "allow",
+  "business": {
+    "name": "Bafethu Events & Logistics",
+    "tagline": "Creating Memorable Events With Quality Equipment",
+    "slogan": "Forever With You",
+    "website": "https://bafethuevents.co.zw",
+    "location": "Mkoba 3, Gweru, Zimbabwe",
+    "coordinates": {
+      "lat": -19.466975,
+      "lng": 29.759968
+    },
+    "phones": [
+      "0775524121",
+      "0778838379"
+    ],
+    "email": "bafethuevents@gmail.com",
+    "coverage": [
+      "Gweru",
+      "Midlands Province",
+      "Bulawayo",
+      "Surrounding areas"
+    ],
+    "whatsappMessage": "Hello Bafethu Events & Logistics, I would like to enquire about event equipment hiring.",
+    "whatsappNumber": "263775524121",
+    "whatsappUrl": "https://wa.me/263775524121?text=Hello%20Bafethu%20Events%20%26%20Logistics%2C%20I%20would%20like%20to%20enquire%20about%20event%20equipment%20hiring.",
+    "hours": "Monday - Sunday: 08:00 - 18:00 CAT"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "url": "https://bafethuevents.co.zw/",
+      "title": "Chair, Table & Tent Hire Gweru Zimbabwe | Bafethu Events & Logistics",
+      "description": "Bafethu Events & Logistics is Gweru's trusted event equipment hire company. Rent chairs, tables, tents, PA systems, stages, lighting and décor for weddings, corporate events and graduations in Gweru, Midlands and Bulawayo.",
+      "keywords": "chair hire Gweru, table hire Gweru, tent hire Gweru, events Gweru, event equipment hire Gweru Zimbabwe, wedding chairs Gweru, PA system hire Gweru"
+    },
+    {
+      "path": "/about",
+      "url": "https://bafethuevents.co.zw/about",
+      "title": "About Bafethu Events | Gweru Event Hire & Logistics Company",
+      "description": "Meet Gweru's leading event hire team. Bafethu Events & Logistics supplies chairs, tables, tents, PA systems and staging across Gweru, Midlands Province and Bulawayo.",
+      "keywords": "about Bafethu Events, event company Gweru, event logistics Gweru, equipment rental company Zimbabwe"
+    },
+    {
+      "path": "/services",
+      "url": "https://bafethuevents.co.zw/services",
+      "title": "Event Equipment Hire Gweru | Chairs, Tables, Tents & PA Systems",
+      "description": "Hire chairs, tables, tents, PA systems, stages, lighting, decorations and VIP furniture in Gweru, Zimbabwe. Delivery, setup and collection across Midlands and Bulawayo.",
+      "keywords": "chair hire Gweru, table hire Gweru, tent hire Gweru, PA hire Gweru, stage hire Gweru, event decorations Gweru, VIP furniture hire Gweru"
+    },
+    {
+      "path": "/projects",
+      "url": "https://bafethuevents.co.zw/projects",
+      "title": "Event Projects & Gallery Gweru Zimbabwe | Bafethu Events Portfolio",
+      "description": "Browse weddings, corporate events, graduations, church gatherings and memorial setups staged by Bafethu Events & Logistics in Gweru and across Zimbabwe.",
+      "keywords": "event projects Gweru, wedding setups Gweru, corporate event staging Zimbabwe, Bafethu portfolio"
+    },
+    {
+      "path": "/contact",
+      "url": "https://bafethuevents.co.zw/contact",
+      "title": "Contact Bafethu Events Gweru | Chair & Tent Hire Quotes",
+      "description": "Request a free quote for chair, table, tent, PA and stage hire in Gweru. Call, WhatsApp or email Bafethu Events & Logistics for fast event equipment quotations.",
+      "keywords": "contact event hire Gweru, chair hire quote Gweru, tent hire quote Gweru, Bafethu Events contact"
+    },
+    {
+      "path": "/privacy",
+      "url": "https://bafethuevents.co.zw/privacy",
+      "title": "Privacy Policy | Bafethu Events & Logistics Gweru",
+      "description": "Privacy policy for Bafethu Events & Logistics. Learn how we handle enquiries and booking information for event equipment hire in Gweru, Zimbabwe.",
+      "keywords": "Bafethu privacy policy, event hire privacy Gweru"
+    },
+    {
+      "path": "/terms",
+      "url": "https://bafethuevents.co.zw/terms",
+      "title": "Terms & Conditions | Bafethu Events & Logistics Gweru",
+      "description": "Terms and conditions for hiring event equipment from Bafethu Events & Logistics in Gweru, Midlands Province and Bulawayo, Zimbabwe.",
+      "keywords": "Bafethu terms, event hire terms Gweru, equipment rental terms Zimbabwe"
+    }
+  ],
+  "services": [
+    {
+      "title": "Chair Hire",
+      "image": "https://images.unsplash.com/photo-1696271026800-0959e9cbf38c?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "Clean, comfortable seating options for intimate receptions, weddings, and premium corporate events.",
+      "features": [
+        "Tiffany Chairs",
+        "Phoenix Chairs",
+        "Plastic Chairs",
+        "Conference Chairs"
+      ],
+      "price": "Contact us for quotation"
+    },
+    {
+      "title": "Table Hire",
+      "image": "https://images.unsplash.com/photo-1677768062274-fdd45caac233?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "Sturdy, premium table hire for banquets, registrations, buffet setups, and VIP dinners.",
+      "features": [
+        "Round Tables (10-Seater)",
+        "Rectangular Trestle Tables",
+        "Cocktail Tables",
+        "Cake Tables"
+      ],
+      "price": "$$"
+    },
+    {
+      "title": "Tent Hire",
+      "image": "https://images.unsplash.com/photo-1675376616537-c8aa9ddc9977?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "Elegant and secure structures providing cover, shade, and space for any size gathering.",
+      "features": [
+        "Peg and Pole Tents",
+        "Frame Tents",
+        "Stretch Tents",
+        "Gazebos"
+      ],
+      "price": "Contact us for quotation"
+    },
+    {
+      "title": "PA Systems",
+      "image": "https://images.unsplash.com/photo-1786041068615-28dff747ed3f?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "Crystal-clear sound systems with professional microphones and mixers for pristine audio.",
+      "features": [
+        "Active Powered Speakers",
+        "Cordless Microphones",
+        "Audio Mixers",
+        "Full Sound Setup & Tech Support"
+      ],
+      "price": "Contact us for quotation"
+    },
+    {
+      "title": "Stage Hire",
+      "image": "https://images.unsplash.com/photo-1785061382359-e0d1fc91a893?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "Professional, elevated staging solutions for speakers, VIPs, performers, and graduates.",
+      "features": [
+        "Modular Stage Platforms",
+        "Red Carpet/Steps",
+        "Safety Railings",
+        "Custom Backdrops"
+      ],
+      "price": "Contact us for quotation"
+    },
+    {
+      "title": "Lighting",
+      "image": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "Vibrant and ambient event lighting solutions to create the perfect mood and visibility.",
+      "features": [
+        "LED Uplighters",
+        "Fairy Lights & Festoon Lights",
+        "Spotlights",
+        "Ambient Decor Lighting"
+      ],
+      "price": "Contact us for quotation"
+    },
+    {
+      "title": "Decorations",
+      "image": "https://images.unsplash.com/photo-1769812343775-85a27e6a076c?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "Stunning table centerpieces, drapes, floral designs, and overlays tailored to your color theme.",
+      "features": [
+        "Tablecloths & Runners",
+        "Floral centerpieces",
+        "Draping & Backdrops",
+        "Chair covers & Tie-backs"
+      ],
+      "price": "Contact us for quotation"
+    },
+    {
+      "title": "VIP Furniture",
+      "image": "https://images.unsplash.com/photo-1760783544410-4f1719852ff5?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "Luxurious lounge suites, coffee tables, and VIP setups to treat your esteemed guests in comfort.",
+      "features": [
+        "Chesterfield Sofas",
+        "VIP Ottoman Benches",
+        "Glass Coffee Tables",
+        "Premium Area Rugs"
+      ],
+      "price": "Contact us for quotation"
+    }
+  ],
+  "projects": [
+    {
+      "eventType": "Weddings",
+      "title": "Luxury Canopy Wedding Setup",
+      "location": "Gweru",
+      "image": "https://images.unsplash.com/photo-1675376616537-c8aa9ddc9977?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "A complete white-themed wedding ceremony and reception setup including draping, tiffany chairs, and round tables."
+    },
+    {
+      "eventType": "Corporate",
+      "title": "Executive Annual General Meeting",
+      "location": "Midlands Province",
+      "image": "https://images.unsplash.com/photo-1582192730841-2a682d7375f9?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "Clean seating arrangements, stage setup, and premium PA sound systems for a corporate stakeholder conference."
+    },
+    {
+      "eventType": "Church",
+      "title": "Regional Church Convention",
+      "location": "Bulawayo",
+      "image": "https://images.unsplash.com/photo-1547669194-dccd83261f0d?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "Large-scale seating setup with high-capacity tents and a professional PA sound system for an outdoor congregation."
+    },
+    {
+      "eventType": "Graduation",
+      "title": "Midlands University Graduation Setup",
+      "location": "Gweru",
+      "image": "https://images.unsplash.com/photo-1627556704290-2b1f5853ff78?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "Staging, VIP seating, canopy cover, and line array speakers for a high-profile graduation ceremony."
+    },
+    {
+      "eventType": "Birthday",
+      "title": "Intimate Golden Jubilee Celebration",
+      "location": "Bulawayo",
+      "image": "https://images.unsplash.com/photo-1773998578091-ab914cc84900?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "Ambient festoon lighting, chic VIP lounge furniture, and tablescapes for a private 50th birthday party."
+    },
+    {
+      "eventType": "Funeral",
+      "title": "Solemn Memorial Service Tent Setup",
+      "location": "Mkoba, Gweru",
+      "image": "https://images.unsplash.com/photo-1644665088789-b5a3de58f278?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "Respectful dome tents, comfortable chairs, and basic sound hire provided with supportive service."
+    },
+    {
+      "eventType": "Weddings",
+      "title": "Garden Reception Ceremony",
+      "location": "Mkoba 3, Gweru",
+      "image": "https://images.unsplash.com/photo-1757589227072-0dd17af42433?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "Rustic chic outdoor reception setup with cross-back chairs, fairy lights, and customized table centerpieces."
+    },
+    {
+      "eventType": "Corporate",
+      "title": "Outdoor Networking Business Lounge",
+      "location": "Bulawayo",
+      "image": "https://images.unsplash.com/photo-1760783544410-4f1719852ff5?auto=format&fit=crop&w=800&h=600&q=80",
+      "description": "Sleek lounge setup featuring VIP Chesterfield couches, cocktail bars, and soft accent lighting."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Where can I hire chairs in Gweru?",
+      "answer": "Bafethu Events & Logistics provides chair hire in Gweru and surrounding areas, including Tiffany chairs, Phoenix chairs, plastic chairs, and conference seating for weddings, corporate events, and church gatherings."
+    },
+    {
+      "question": "Do you offer table and tent hire in Gweru?",
+      "answer": "Yes. We hire round tables, trestle tables, cocktail tables, peg and pole tents, frame tents, stretch tents, and gazebos across Gweru, Midlands Province, and Bulawayo with delivery and setup."
+    },
+    {
+      "question": "What event equipment can I hire from Bafethu in Zimbabwe?",
+      "answer": "Our catalog includes chairs, tables, tents, PA systems, stages, lighting, decorations, and VIP lounge furniture for weddings, graduations, memorials, birthdays, and corporate functions."
+    },
+    {
+      "question": "Does Bafethu deliver and set up equipment in Gweru?",
+      "answer": "Yes. We deliver, assemble, and collect hired equipment. Our team serves Gweru, Mkoba, Midlands Province, Bulawayo, and nearby districts with reliable on-time logistics."
+    },
+    {
+      "question": "How do I get a quotation for event hire in Gweru?",
+      "answer": "Contact us via WhatsApp at 0775524121, call 0775524121 or 0778838379, email bafethuevents@gmail.com, or use the contact form on our website for a custom quote."
+    }
+  ],
+  "endpoints": {
+    "llmsTxt": "https://bafethuevents.co.zw/llms.txt",
+    "llmsFullTxt": "https://bafethuevents.co.zw/llms-full.txt",
+    "aiDataJson": "https://bafethuevents.co.zw/ai-data.json",
+    "sitemapXml": "https://bafethuevents.co.zw/sitemap.xml",
+    "robotsTxt": "https://bafethuevents.co.zw/robots.txt"
+  }
+}

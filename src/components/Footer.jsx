@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { business, WHATSAPP_NUMBER } from '../data/business.js';
 import logo from '../assets/images/logoh.jpg';
 
-function Footer() {
+function Footer({ onOpenCookieSettings }) {
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
     business.whatsappMessage
   )}`;
@@ -62,8 +62,17 @@ function Footer() {
             © {new Date().getFullYear()} Bafethu Events & Logistics. All rights reserved. | Developed by <a href="https://bunhu.biznest.co.zw" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'underline', color: 'var(--accent-blue)' }}>Bright Tavonga Bunhu</a>
           </span>
           <div className="bottom-policy-links">
-            <Link to="/privacy">Privacy Policy</Link>
-            <Link to="/terms">Terms & Conditions</Link>
+            <Link to="/privacy">Privacy &amp; Cookies</Link>
+            <Link to="/terms">Terms &amp; Conditions</Link>
+            {onOpenCookieSettings && (
+              <button
+                type="button"
+                className="footer-cookie-btn"
+                onClick={onOpenCookieSettings}
+              >
+                Cookie Settings
+              </button>
+            )}
           </div>
         </div>
       </div>

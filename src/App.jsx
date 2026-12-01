@@ -1,10 +1,11 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar.jsx';
 import Footer from './components/Footer.jsx';
 import WhatsAppButton from './components/WhatsAppButton.jsx';
 import Chatbot from './components/Chatbot.jsx';
 import ScrollToTopButton from './components/ScrollToTopButton.jsx';
+import CookieBanner from './components/CookieBanner.jsx';
 import Home from './pages/Home.jsx';
 import About from './pages/About.jsx';
 import Services from './pages/Services.jsx';
@@ -34,6 +35,21 @@ function ScrollRestoration() {
 }
 
 function App() {
+  const [showCookieBanner, setShowCookieBanner] = useState(true);
+  const [cookieChoice, setCookieChoice] = useState(null);
+
+  const handleAcceptCookies = () => {
+    document.cookie = 'bafethu_cookie_consent=accepted; path=/; SameSite=Lax';
+    setCookieChoice('accepted');
+    setShowCookieBanner(false);
+  };
+
+  const handleDeclineCookies = () => {
+    document.cookie = 'bafethu_cookie_consent=declined; path=/; SameSite=Lax';
+    setCookieChoice('declined');
+    setShowCookieBanner(false);
+  };
+
   return (
     <>
       <ScrollRestoration />
@@ -45,14 +61,28 @@ function App() {
           <Route path="/services" element={<Services />} />
           <Route path="/projects" element={<Projects />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="/privacy" element={<Privacy />} />
+          <Route
+            path="/privacy"
+            element={
+              <Privacy
+                cookieChoice={cookieChoice}
+                onOpenCookieSettings={() => setShowCookieBanner(true)}
+              />
+            }
+          />
           <Route path="/terms" element={<Terms />} />
         </Routes>
       </main>
-      <Footer />
+      <Footer onOpenCookieSettings={() => setShowCookieBanner(true)} />
       <WhatsAppButton />
       <Chatbot />
       <ScrollToTopButton />
+      <CookieBanner
+        isOpen={showCookieBanner}
+        currentChoice={cookieChoice}
+        onAccept={handleAcceptCookies}
+        onDecline={handleDeclineCookies}
+      />
     </>
   );
 }

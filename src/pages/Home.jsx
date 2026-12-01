@@ -1,5 +1,8 @@
 import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import * as Accordion from '@radix-ui/react-accordion';
+import * as Dialog from '@radix-ui/react-dialog';
+import { ChevronDown, HelpCircle, MessageCircle, Sparkles } from 'lucide-react';
 import {
   FiClock,
   FiDollarSign,
@@ -82,31 +85,33 @@ function AnimatedCounter({ endValue, label, icon }) {
   return (
     <div className="premium-stat-card" ref={elementRef}>
       <span className="stat-card-icon">{icon}</span>
-      <div className="stat-card-number">
-        {count}
-        {endValue.includes('+') ? '+' : ''}
+      <div className="stat-card-text">
+        <div className="stat-card-number">
+          {count}
+          {endValue.includes('+') ? '+' : ''}
+        </div>
+        <div className="stat-card-label">{label}</div>
       </div>
-      <div className="stat-card-label">{label}</div>
     </div>
   );
 }
 
 const heroImages = [
-  'https://images.unsplash.com/photo-1675376616537-c8aa9ddc9977?auto=format&fit=crop&w=1920&h=900&q=80',
-  'https://images.unsplash.com/photo-1696271026800-0959e9cbf38c?auto=format&fit=crop&w=1920&h=900&q=80',
-  'https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&w=1920&h=900&q=80',
-  'https://images.unsplash.com/photo-1560439514-0fc9d2cd5e1b?auto=format&fit=crop&w=1920&h=900&q=80',
-  'https://images.unsplash.com/photo-1661693758705-4fa65572bced?auto=format&fit=crop&w=1920&h=900&q=80',
-  'https://images.unsplash.com/photo-1644665088789-b5a3de58f278?auto=format&fit=crop&w=1920&h=900&q=80'
+  'https://images.unsplash.com/photo-1675376616537-c8aa9ddc9977?auto=format&w=1400&q=80',
+  'https://images.unsplash.com/photo-1696271026800-0959e9cbf38c?auto=format&w=1400&q=80',
+  'https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&w=1400&q=80',
+  'https://images.unsplash.com/photo-1560439514-0fc9d2cd5e1b?auto=format&w=1400&q=80',
+  'https://images.unsplash.com/photo-1661693758705-4fa65572bced?auto=format&w=1400&q=80',
+  'https://images.unsplash.com/photo-1644665088789-b5a3de58f278?auto=format&w=1400&q=80'
 ];
 
 const heroImagesPortrait = [
-  'https://images.unsplash.com/photo-1675376616537-c8aa9ddc9977?auto=format&fit=crop&w=900&h=1400&q=80',
-  'https://images.unsplash.com/photo-1696271026800-0959e9cbf38c?auto=format&fit=crop&w=900&h=1400&q=80',
-  'https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&w=900&h=1400&q=80',
-  'https://images.unsplash.com/photo-1560439514-0fc9d2cd5e1b?auto=format&fit=crop&w=900&h=1400&q=80',
-  'https://images.unsplash.com/photo-1661693758705-4fa65572bced?auto=format&fit=crop&w=900&h=1400&q=80',
-  'https://images.unsplash.com/photo-1644665088789-b5a3de58f278?auto=format&fit=crop&w=900&h=1400&q=80'
+  'https://images.unsplash.com/photo-1675376616537-c8aa9ddc9977?auto=format&w=900&q=80',
+  'https://images.unsplash.com/photo-1696271026800-0959e9cbf38c?auto=format&w=900&q=80',
+  'https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&w=900&q=80',
+  'https://images.unsplash.com/photo-1560439514-0fc9d2cd5e1b?auto=format&w=900&q=80',
+  'https://images.unsplash.com/photo-1661693758705-4fa65572bced?auto=format&w=900&q=80',
+  'https://images.unsplash.com/photo-1644665088789-b5a3de58f278?auto=format&w=900&q=80'
 ];
 
 const heroImageAlts = [
@@ -282,7 +287,6 @@ function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <div className="premium-badge">PREMIUM EVENTS & LOGISTICS</div>
             <h1 className="hero-compact-title">
               Event Equipment Hire<br />in Gweru, Zimbabwe
             </h1>
@@ -299,22 +303,39 @@ function Home() {
               </a>
             </div>
 
-            <div className="hero-trust-line">
-              ★★★★★ Trusted for Weddings • Corporate Events • Graduations
-            </div>
-
             <div className="hero-slide-meta">
               <span className="hero-slide-caption">{heroCaptions[currentImageIndex]}</span>
-              <div className="hero-carousel-dots" aria-label="Hero image selector">
-                {heroImages.map((_, idx) => (
-                  <button
-                    key={idx}
-                    className={`carousel-dot-btn ${idx === currentImageIndex ? 'active' : ''}`}
-                    onClick={() => setCurrentImageIndex(idx)}
-                    aria-label={`Go to slide ${idx + 1}`}
-                    aria-current={idx === currentImageIndex ? 'true' : undefined}
-                  />
-                ))}
+              <div className="hero-slide-controls">
+                <button
+                  type="button"
+                  className="hero-nav-arrow"
+                  onClick={() =>
+                    setCurrentImageIndex((prev) => (prev - 1 + heroImages.length) % heroImages.length)
+                  }
+                  aria-label="Previous slide"
+                >
+                  <FiChevronLeft />
+                </button>
+                <div className="hero-carousel-dots" aria-label="Hero image selector">
+                  {heroImages.map((_, idx) => (
+                    <button
+                      key={idx}
+                      type="button"
+                      className={`carousel-dot-btn ${idx === currentImageIndex ? 'active' : ''}`}
+                      onClick={() => setCurrentImageIndex(idx)}
+                      aria-label={`Go to slide ${idx + 1}`}
+                      aria-current={idx === currentImageIndex ? 'true' : undefined}
+                    />
+                  ))}
+                </div>
+                <button
+                  type="button"
+                  className="hero-nav-arrow"
+                  onClick={() => setCurrentImageIndex((prev) => (prev + 1) % heroImages.length)}
+                  aria-label="Next slide"
+                >
+                  <FiChevronRight />
+                </button>
               </div>
             </div>
           </motion.div>
@@ -353,13 +374,14 @@ function Home() {
               <motion.article 
                 className="premium-service-card" 
                 key={service.title}
-                initial={{ opacity: 0, y: 50, scale: 0.95 }}
+                initial={{ opacity: 0, y: 28, scale: 0.97 }}
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                whileTap={{ scale: 0.98 }}
                 viewport={{ once: true, amount: 0.15 }}
-                transition={{ duration: 0.5, delay: index * 0.12 }}
+                transition={{ duration: 0.45, delay: index * 0.08 }}
               >
                 <div className="service-card-image-box">
-                  <img src={service.image} alt={`${service.title} in Gweru Zimbabwe`} loading="lazy" />
+                  <img src={service.image} alt={`${service.title} in Gweru Zimbabwe`} loading="lazy" decoding="async" />
                   <div className="service-card-icon-overlay">
                     {serviceIcons[index] || <FiCheckCircle />}
                   </div>
@@ -414,11 +436,12 @@ function Home() {
               <motion.div 
                 className="why-choose-card" 
                 key={reason.title}
-                whileHover={{ y: -10 }}
-                initial={{ opacity: 0, y: 40, scale: 0.95 }}
+                whileHover={{ y: -8 }}
+                whileTap={{ scale: 0.98 }}
+                initial={{ opacity: 0, y: 28, scale: 0.97 }}
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
-                viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.5, delay: index * 0.12 }}
+                viewport={{ once: true, amount: 0.15 }}
+                transition={{ duration: 0.45, delay: index * 0.08 }}
               >
                 <div className="why-choose-icon-frame">{reason.icon}</div>
                 <h3>{reason.title}</h3>
@@ -434,10 +457,10 @@ function Home() {
         <div className="container">
           <motion.div
             className="section-header-centered"
-            initial={{ opacity: 0, y: 40 }}
+            initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.5 }}
           >
             <span className="section-eyebrow">PORTFOLIO</span>
             <h2>Featured Event Staging</h2>
@@ -447,27 +470,30 @@ function Home() {
           {/* Responsive Portfolio Grid */}
           <div className="portfolio-masonry-grid">
             {projects.slice(0, 4).map((project, idx) => (
-              <motion.div
+              <motion.button
+                type="button"
                 key={`${project.title}-${idx}`}
                 className="portfolio-item-card"
                 onClick={() => setLightboxImage(project)}
-                initial={{ opacity: 0, y: 50, scale: 0.95 }}
+                initial={{ opacity: 0, y: 28, scale: 0.97 }}
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                whileTap={{ scale: 0.98 }}
                 viewport={{ once: true, amount: 0.15 }}
-                transition={{ duration: 0.5, delay: idx * 0.12 }}
+                transition={{ duration: 0.45, delay: idx * 0.08 }}
+                aria-label={`View ${project.title} in ${project.location}`}
               >
                 <div className="portfolio-card-img-wrapper">
-                  <img src={project.image} alt={project.title} loading="lazy" />
+                  <img src={project.image} alt={`${project.title} in ${project.location}`} loading="lazy" decoding="async" />
                   <div className="portfolio-card-hover-overlay">
                     <div className="overlay-content-block">
                       <span className="overlay-tag">{project.eventType}</span>
                       <h4>{project.title}</h4>
                       <span className="overlay-loc"><FiMapPin /> {project.location}</span>
-                      <span className="overlay-action-btn">Click to Expand</span>
+                      <span className="overlay-action-btn">Tap to Expand</span>
                     </div>
                   </div>
                 </div>
-              </motion.div>
+              </motion.button>
             ))}
           </div>
 
@@ -557,23 +583,80 @@ function Home() {
         <div className="container">
           <motion.div
             className="section-header-centered"
-            initial={{ opacity: 0, y: 40 }}
+            initial={{ opacity: 0, y: 28 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.5 }}
           >
             <span className="section-eyebrow">GWERU EVENT HIRE FAQ</span>
             <h2>Common Questions About Event Equipment Hire in Gweru</h2>
-            <p>Answers to popular searches for chairs, tables, tents and event logistics in Gweru and across Zimbabwe.</p>
+            <p>Tap any question below for quick answers on chairs, tables, tents, delivery, and event booking across Gweru and Zimbabwe.</p>
           </motion.div>
 
-          <div className="seo-faq-list">
-            {HOME_FAQS.map((faq) => (
-              <article key={faq.question} className="seo-faq-item">
-                <h3>{faq.question}</h3>
-                <p>{faq.answer}</p>
-              </article>
-            ))}
+          <div className="faq-layout-shell">
+            <Accordion.Root
+              type="single"
+              defaultValue="faq-0"
+              collapsible
+              className="seo-faq-accordion"
+            >
+              {HOME_FAQS.map((faq, index) => (
+                <Accordion.Item
+                  key={faq.question}
+                  value={`faq-${index}`}
+                  className="seo-faq-item"
+                >
+                  <Accordion.Header asChild>
+                    <h3 className="faq-accordion-heading">
+                      <Accordion.Trigger className="faq-accordion-trigger">
+                        <span className="faq-trigger-left">
+                          <span className="faq-index-badge">0{index + 1}</span>
+                          <span className="faq-question-text">{faq.question}</span>
+                        </span>
+                        <span className="faq-chevron-pill" aria-hidden="true">
+                          <ChevronDown size={18} />
+                        </span>
+                      </Accordion.Trigger>
+                    </h3>
+                  </Accordion.Header>
+                  <Accordion.Content forceMount className="faq-accordion-content">
+                    <div className="faq-accordion-content-inner">
+                      <p>{faq.answer}</p>
+                    </div>
+                  </Accordion.Content>
+                </Accordion.Item>
+              ))}
+            </Accordion.Root>
+
+            <motion.aside
+              className="faq-quick-help-card"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.45, delay: 0.15 }}
+            >
+              <div className="faq-help-badge">
+                <HelpCircle size={16} />
+                <span>Fast Event Support</span>
+              </div>
+              <h3>Need a custom quote for your date?</h3>
+              <p>
+                Tell us your guest count, venue in Gweru or Midlands, and equipment list — we reply quickly with availability and pricing.
+              </p>
+              <div className="faq-help-actions">
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn-whatsapp-premium"
+                >
+                  <MessageCircle size={17} /> Ask on WhatsApp
+                </a>
+                <Link to="/contact" className="btn-primary-premium">
+                  <Sparkles size={16} /> Get Free Quote
+                </Link>
+              </div>
+            </motion.aside>
           </div>
         </div>
       </section>
@@ -581,10 +664,10 @@ function Home() {
       {/* Booking CTA Banner */}
       <motion.section
         className="premium-cta-strip-banner"
-        initial={{ opacity: 0, y: 40 }}
+        initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.3 }}
-        transition={{ duration: 0.6 }}
+        viewport={{ once: true, amount: 0.25 }}
+        transition={{ duration: 0.5 }}
       >
         <div className="container cta-banner-inner">
           <div className="cta-banner-text">
@@ -592,45 +675,65 @@ function Home() {
             <p>Receive a fully itemized, custom equipment rental quotation within 24 hours.</p>
           </div>
           <div className="cta-banner-buttons">
-            <a href="#contact" className="btn-cta-primary">Request Quote</a>
-            <Link to="/contact" className="btn-cta-secondary">Contact Us</Link>
+            <Link to="/contact" className="btn-cta-primary">Request Quote</Link>
+            <a href={whatsappUrl} target="_blank" rel="noreferrer" className="btn-cta-secondary">
+              <FaWhatsapp /> WhatsApp Us
+            </a>
           </div>
         </div>
       </motion.section>
 
-
-      {/* Lightbox Modal */}
-      <AnimatePresence>
-        {lightboxImage && (
-          <motion.div 
-            className="portfolio-lightbox-overlay"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-          >
-            <div className="lightbox-modal-box">
-              <button 
-                type="button" 
-                className="lightbox-close-btn" 
-                onClick={() => setLightboxImage(null)}
-                aria-label="Close details"
-              >
-                <FiX />
-              </button>
-              <img src={lightboxImage.image} alt={lightboxImage.title} />
-              <div className="lightbox-details-panel">
-                <span className="lightbox-tag">{lightboxImage.eventType}</span>
-                <h3>{lightboxImage.title}</h3>
-                <p>{lightboxImage.description}</p>
-                <span className="lightbox-loc"><FiMapPin /> Located in {lightboxImage.location}</span>
-                <a href={whatsappUrl} target="_blank" rel="noreferrer" className="lightbox-whatsapp-action">
-                  Inquire About This Setup
-                </a>
-              </div>
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {/* Accessible Lightbox Modal (Radix UI Dialog + Framer Motion) */}
+      <Dialog.Root open={Boolean(lightboxImage)} onOpenChange={(open) => !open && setLightboxImage(null)}>
+        <AnimatePresence>
+          {lightboxImage && (
+            <Dialog.Portal forceMount>
+              <Dialog.Overlay asChild>
+                <motion.div
+                  className="portfolio-lightbox-overlay"
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
+                >
+                  <Dialog.Content asChild>
+                    <motion.div
+                      className="lightbox-modal-box"
+                      initial={{ opacity: 0, scale: 0.94, y: 16 }}
+                      animate={{ opacity: 1, scale: 1, y: 0 }}
+                      exit={{ opacity: 0, scale: 0.94, y: 16 }}
+                      transition={{ type: 'spring', stiffness: 320, damping: 26 }}
+                    >
+                      <Dialog.Close asChild>
+                        <button
+                          type="button"
+                          className="lightbox-close-btn"
+                          aria-label="Close details"
+                        >
+                          <FiX />
+                        </button>
+                      </Dialog.Close>
+                      <img src={lightboxImage.image} alt={lightboxImage.title} />
+                      <div className="lightbox-details-panel">
+                        <span className="lightbox-tag">{lightboxImage.eventType}</span>
+                        <Dialog.Title asChild>
+                          <h3>{lightboxImage.title}</h3>
+                        </Dialog.Title>
+                        <Dialog.Description asChild>
+                          <p>{lightboxImage.description}</p>
+                        </Dialog.Description>
+                        <span className="lightbox-loc"><FiMapPin /> Located in {lightboxImage.location}</span>
+                        <a href={whatsappUrl} target="_blank" rel="noreferrer" className="lightbox-whatsapp-action">
+                          Inquire About This Setup
+                        </a>
+                      </div>
+                    </motion.div>
+                  </Dialog.Content>
+                </motion.div>
+              </Dialog.Overlay>
+            </Dialog.Portal>
+          )}
+        </AnimatePresence>
+      </Dialog.Root>
     </>
   );
 }
