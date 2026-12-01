@@ -97,21 +97,21 @@ function AnimatedCounter({ endValue, label, icon }) {
 }
 
 const heroImages = [
-  'https://images.unsplash.com/photo-1675376616537-c8aa9ddc9977?auto=format&w=1400&q=80',
-  'https://images.unsplash.com/photo-1696271026800-0959e9cbf38c?auto=format&w=1400&q=80',
-  'https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&w=1400&q=80',
-  'https://images.unsplash.com/photo-1560439514-0fc9d2cd5e1b?auto=format&w=1400&q=80',
-  'https://images.unsplash.com/photo-1661693758705-4fa65572bced?auto=format&w=1400&q=80',
-  'https://images.unsplash.com/photo-1644665088789-b5a3de58f278?auto=format&w=1400&q=80'
+  '/event-stock/03-tables.jpg',
+  '/event-stock/02-chairs.jpg',
+  '/event-stock/07-vip.jpg',
+  '/event-stock/05-stage.jpg',
+  '/event-stock/04-banquet.jpg',
+  '/event-stock/01-tent.jpg'
 ];
 
 const heroImagesPortrait = [
-  'https://images.unsplash.com/photo-1675376616537-c8aa9ddc9977?auto=format&w=900&q=80',
-  'https://images.unsplash.com/photo-1696271026800-0959e9cbf38c?auto=format&w=900&q=80',
-  'https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&w=900&q=80',
-  'https://images.unsplash.com/photo-1560439514-0fc9d2cd5e1b?auto=format&w=900&q=80',
-  'https://images.unsplash.com/photo-1661693758705-4fa65572bced?auto=format&w=900&q=80',
-  'https://images.unsplash.com/photo-1644665088789-b5a3de58f278?auto=format&w=900&q=80'
+  '/event-stock/03-tables.jpg',
+  '/event-stock/02-chairs.jpg',
+  '/event-stock/07-vip.jpg',
+  '/event-stock/05-stage.jpg',
+  '/event-stock/04-banquet.jpg',
+  '/event-stock/01-tent.jpg'
 ];
 
 const heroImageAlts = [
