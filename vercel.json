@@ -2,12 +2,12 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
-      "source": "/:path((?!maintenance).*)",
+      "source": "/:path*",
       "has": [{ "type": "host", "value": "bafethuevents.co.zw" }],
       "destination": "/maintenance.html"
     },
     {
-      "source": "/:path((?!maintenance).*)",
+      "source": "/:path*",
       "has": [{ "type": "host", "value": "www.bafethuevents.co.zw" }],
       "destination": "/maintenance.html"
     }
