@@ -3,6 +3,22 @@
   "rewrites": [
     { "source": "/rewrite-test", "destination": "/maintenance.html" },
     {
+      "source": "/host-test",
+      "has": [{ "type": "host", "value": ".*bafethuevents\\.co\\.zw.*" }],
+      "destination": "/maintenance.html"
+    },
+    {
+      "source": "/header-test",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-forwarded-host",
+          "value": ".*bafethuevents\\.co\\.zw.*"
+        }
+      ],
+      "destination": "/maintenance.html"
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "bafethuevents.co.zw" }],
       "destination": "/maintenance.html"
