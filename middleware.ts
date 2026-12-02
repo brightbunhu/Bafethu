@@ -1,6 +1,6 @@
 const MAINTENANCE_HOSTS = new Set([
-  "bafethuevents.co.zw",
-  "www.bafethuevents.co.zw",
+  "bafethuevents.cw",
+  "www.bafethuevents.cw",
 ]);
 
 const MAINTENANCE_ASSETS = new Set(["/maintenance-bg.jpg"]);
