@@ -75,7 +75,7 @@ function About() {
             transition={{ duration: 0.55 }}
           >
             <div className="about-image-wrapper">
-              <img className="arched-media-premium" src="/event-stock/03-tables.jpg" alt="Premium wedding reception setup" />
+              <img className="arched-media-premium" src="/real/event-decor/66-floral-ceremony-stage.webp" alt="Floral ceremony stage with draping and event décor" />
               <div className="about-badge-absolute">
                 <FiAward />
                 <span>Award-winning Logistics</span>
@@ -143,7 +143,7 @@ function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <img className="capabilities-img-premium" src="/event-stock/02-chairs.jpg" alt="Stacked hiring event chairs" />
+            <img className="capabilities-img-premium" src="/real/chairs-tables/29-stacked-event-chairs.webp" alt="Stacked white event chairs ready for setup" />
           </motion.div>
         </div>
       </section>

@@ -91,9 +91,9 @@ export const pageSeo = {
   },
   projects: {
     path: '/projects',
-    title: 'Event Projects & Gallery Gweru Zimbabwe | Bafethu Events Portfolio',
+    title: 'Event Equipment & Setup Gallery | Bafethu Events Gweru',
     description:
-      'Browse weddings, corporate events, graduations, church gatherings and memorial setups staged by Bafethu Events & Logistics in Gweru and across Zimbabwe.',
+      'Explore Bafethu event equipment photos and setup inspiration, including tents, seating, décor, sound systems, and staging.',
     keywords:
       'event projects Gweru, wedding setups Gweru, corporate event staging Zimbabwe, Bafethu portfolio'
   },

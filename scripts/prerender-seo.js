@@ -210,10 +210,9 @@ function buildLlmsFullTxt() {
       `Image: ${s.image}`,
       ''
     ]),
-    '## Featured Event Staging Portfolio',
+    '## Equipment & Setup Gallery',
     ...projects.flatMap((p, idx) => [
       `### ${idx + 1}. ${p.title} (${p.eventType})`,
-      `Location: ${p.location}`,
       `${p.description}`,
       `Image: ${p.image}`,
       ''

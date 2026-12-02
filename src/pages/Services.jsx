@@ -151,7 +151,7 @@ function Services() {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.3 }}
           >
-            <img src="/event-stock/05-stage.jpg" alt="High-quality event audio speakers" />
+            <img src="/real/sound-pa/23-outdoor-pa-stack.webp" alt="Outdoor PA speaker stack for an event" />
           </motion.div>
         </div>
       </motion.section>

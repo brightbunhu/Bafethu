@@ -1,13 +1,13 @@
 import { useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import * as Dialog from '@radix-ui/react-dialog';
-import { FiFilter, FiMapPin, FiX } from 'react-icons/fi';
+import { FiFilter, FiX } from 'react-icons/fi';
 import Seo from '../components/Seo.jsx';
 import { pageSeo } from '../data/seo.js';
 import { projects } from '../data/projects.js';
 import { business, WHATSAPP_NUMBER } from '../data/business.js';
 
-const categories = ['All', 'Weddings', 'Corporate', 'Church', 'Graduation', 'Birthday', 'Funeral'];
+const categories = ['All', ...new Set(projects.map((project) => project.eventType))];
 
 function Projects() {
   const [activeCategory, setActiveCategory] = useState('All');
@@ -36,9 +36,9 @@ function Projects() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
           >
-            <span className="hero-eyebrow">PORTFOLIO SHOWCASE</span>
-            <h1>Our Completed Projects</h1>
-            <p>A curated look at weddings, conferences, church assemblies, and ceremonies we have staged.</p>
+            <span className="hero-eyebrow">EQUIPMENT &amp; SETUP SHOWCASE</span>
+            <h1>Equipment &amp; Setup Gallery</h1>
+            <p>Explore event equipment photos and setup inspiration for tents, seating, décor, sound, and staging.</p>
           </motion.div>
         </div>
       </section>
@@ -50,7 +50,7 @@ function Projects() {
           <div className="portfolio-filter-buttons centered-filters" role="tablist" aria-label="Project categories">
             <div className="filter-header-label">
               <FiFilter />
-              <span>Event Categories</span>
+              <span>Browse by category</span>
             </div>
             <div className="filter-buttons-scroll-wrap">
               {categories.map((category) => (
@@ -84,15 +84,15 @@ function Projects() {
                   transition={{ duration: 0.3 }}
                   className="portfolio-item-card"
                   onClick={() => setLightboxImage(project)}
-                  aria-label={`View ${project.title} in ${project.location}`}
+                  aria-label={`View ${project.title}`}
                 >
                   <div className="portfolio-card-img-wrapper">
-                    <img src={project.image} alt={`${project.title} in ${project.location}`} loading="lazy" decoding="async" />
+                    <img src={project.image} alt={project.alt || project.title} loading="lazy" decoding="async" />
                     <div className="portfolio-card-hover-overlay">
                       <div className="overlay-content-block">
                         <span className="overlay-tag">{project.eventType}</span>
                         <h4>{project.title}</h4>
-                        <span className="overlay-loc"><FiMapPin /> {project.location}</span>
+                        <span className="overlay-loc">{project.caption}</span>
                         <span className="overlay-action-btn">Tap to View</span>
                       </div>
                     </div>
@@ -142,7 +142,7 @@ function Projects() {
                         <Dialog.Description asChild>
                           <p>{lightboxImage.description}</p>
                         </Dialog.Description>
-                        <span className="lightbox-loc"><FiMapPin /> Located in {lightboxImage.location}</span>
+                        <span className="lightbox-loc">{lightboxImage.caption}</span>
                         <a href={whatsappUrl} target="_blank" rel="noreferrer" className="lightbox-whatsapp-action">
                           Inquire About This Setup
                         </a>

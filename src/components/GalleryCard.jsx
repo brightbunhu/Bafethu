@@ -1,5 +1,4 @@
 import { motion } from 'framer-motion';
-import { FiMapPin } from 'react-icons/fi';
 
 function GalleryCard({ project }) {
   return (
@@ -10,14 +9,12 @@ function GalleryCard({ project }) {
       viewport={{ once: true, amount: 0.25 }}
       transition={{ duration: 0.45 }}
     >
-      <img src={project.image} alt={`${project.eventType} project in ${project.location}`} />
+      <img src={project.image} alt={project.alt || project.title} />
       <div className="gallery-card-body">
         <span className="eyebrow">{project.eventType}</span>
-        <h3>{project.location}</h3>
+        <h3>{project.title}</h3>
         <p>{project.description}</p>
-        <small>
-          <FiMapPin /> {project.location}
-        </small>
+        <small>{project.caption}</small>
       </div>
     </motion.article>
   );

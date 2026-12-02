@@ -6,7 +6,6 @@ import { ChevronDown, HelpCircle, MessageCircle, Sparkles } from 'lucide-react';
 import {
   FiClock,
   FiDollarSign,
-  FiMapPin,
   FiShield,
   FiTruck,
   FiUsers,
@@ -97,39 +96,39 @@ function AnimatedCounter({ endValue, label, icon }) {
 }
 
 const heroImages = [
-  '/event-stock/03-tables.jpg',
-  '/event-stock/02-chairs.jpg',
-  '/event-stock/07-vip.jpg',
-  '/event-stock/05-stage.jpg',
-  '/event-stock/04-banquet.jpg',
-  '/event-stock/01-tent.jpg'
+  '/real/tents-marquees/44-stretch-tent-and-reception-setup.webp',
+  '/real/tents-marquees/51-stretch-tent-seating-setup.webp',
+  '/real/chairs-tables/32-event-seating-arrangement.webp',
+  '/real/event-decor/66-floral-ceremony-stage.webp',
+  '/real/sound-pa/23-outdoor-pa-stack.webp',
+  '/real/lighting-stage/08-indoor-stage-and-sound-setup.webp'
 ];
 
 const heroImagesPortrait = [
-  '/event-stock/03-tables.jpg',
-  '/event-stock/02-chairs.jpg',
-  '/event-stock/07-vip.jpg',
-  '/event-stock/05-stage.jpg',
-  '/event-stock/04-banquet.jpg',
-  '/event-stock/01-tent.jpg'
+  '/real/tents-marquees/45-covered-event-seating.webp',
+  '/real/tents-marquees/46-garden-tent-and-table-setup.webp',
+  '/real/chairs-tables/30-white-ceremony-chairs.webp',
+  '/real/event-decor/57-ceremony-backdrop.webp',
+  '/real/sound-pa/22-speaker-and-mixer-setup.webp',
+  '/real/lighting-stage/09-stage-and-speaker-setup.webp'
 ];
 
 const heroImageAlts = [
-  'Tent hire for weddings in Gweru Zimbabwe',
-  'Chair hire and seating layouts in Gweru',
-  'VIP lounge furniture hire Gweru events',
-  'Corporate stage and PA system hire Gweru',
-  'Graduation event equipment hire Midlands Zimbabwe',
-  'Memorial service tent and chair hire Gweru'
+  'Stretch tent and reception setup',
+  'Open-air event shelter and seating',
+  'White ceremony seating arrangement',
+  'Floral ceremony stage and backdrop',
+  'Outdoor PA sound equipment',
+  'Indoor stage and event sound setup'
 ];
 
 const heroCaptions = [
-  'Exquisite Wedding Tent Staging',
-  'Prismatic Seating Layouts',
-  'Luxury VIP Lounge Setup',
-  'High-Profile Corporate Stage',
-  'Dignified Graduation Ceremony',
-  'Sober Memorial Gathering Shelter'
+  'A welcoming space under the tent',
+  'Shelter and seating for your gathering',
+  'Seating arranged for the occasion',
+  'A backdrop made for memorable moments',
+  'Sound equipment ready for your event',
+  'Stage and sound for a polished setup'
 ];
 
 const serviceIcons = [
@@ -464,8 +463,8 @@ function Home() {
             transition={{ duration: 0.5 }}
           >
             <span className="section-eyebrow">PORTFOLIO</span>
-            <h2>Featured Event Staging</h2>
-            <p>Browse through some of our recent professional setups and gatherings successfully staged across Zimbabwe.</p>
+            <h2>Equipment &amp; Setup Gallery</h2>
+            <p>Explore event tents, seating, décor, sound, and staging options from the Bafethu photo collection.</p>
           </motion.div>
 
           {/* Responsive Portfolio Grid */}
@@ -481,15 +480,15 @@ function Home() {
                 whileTap={{ scale: 0.98 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.45, delay: idx * 0.08 }}
-                aria-label={`View ${project.title} in ${project.location}`}
+                aria-label={`View ${project.title}`}
               >
                 <div className="portfolio-card-img-wrapper">
-                  <img src={project.image} alt={`${project.title} in ${project.location}`} loading="lazy" decoding="async" />
+                  <img src={project.image} alt={project.alt || project.title} loading="lazy" decoding="async" />
                   <div className="portfolio-card-hover-overlay">
                     <div className="overlay-content-block">
                       <span className="overlay-tag">{project.eventType}</span>
                       <h4>{project.title}</h4>
-                      <span className="overlay-loc"><FiMapPin /> {project.location}</span>
+                      <span className="overlay-loc">{project.caption}</span>
                       <span className="overlay-action-btn">Tap to Expand</span>
                     </div>
                   </div>
@@ -506,7 +505,7 @@ function Home() {
             transition={{ duration: 0.5, delay: 0.3 }}
           >
             <Link to="/projects" className="btn-primary-premium">
-              View All Projects <FiArrowRight />
+              Browse the Gallery <FiArrowRight />
             </Link>
           </motion.div>
         </div>
@@ -722,7 +721,7 @@ function Home() {
                         <Dialog.Description asChild>
                           <p>{lightboxImage.description}</p>
                         </Dialog.Description>
-                        <span className="lightbox-loc"><FiMapPin /> Located in {lightboxImage.location}</span>
+                        <span className="lightbox-loc">{lightboxImage.caption}</span>
                         <a href={whatsappUrl} target="_blank" rel="noreferrer" className="lightbox-whatsapp-action">
                           Inquire About This Setup
                         </a>
