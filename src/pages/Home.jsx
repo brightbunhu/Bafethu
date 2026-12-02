@@ -327,18 +327,6 @@ function Home() {
                 >
                   <FiChevronLeft />
                 </button>
-                <div className="hero-carousel-dots" aria-label="Hero image selector">
-                  {heroImages.map((_, idx) => (
-                    <button
-                      key={idx}
-                      type="button"
-                      className={`carousel-dot-btn ${idx === currentImageIndex ? 'active' : ''}`}
-                      onClick={() => setCurrentImageIndex(idx)}
-                      aria-label={`Go to slide ${idx + 1}`}
-                      aria-current={idx === currentImageIndex ? 'true' : undefined}
-                    />
-                  ))}
-                </div>
                 <button
                   type="button"
                   className="hero-nav-arrow"
