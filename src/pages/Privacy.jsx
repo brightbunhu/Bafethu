@@ -156,7 +156,7 @@ function Privacy({ onOpenCookieSettings, cookieChoice }) {
                   <td>Unsplash CDN (<code>images.unsplash.com</code>)</td>
                   <td>Content Delivery / Third-Party</td>
                   <td>
-                    Serves event equipment and staging photos displayed on the site.
+                    Loads remote portrait images displayed alongside customer testimonials.
                   </td>
                   <td>Governed by Unsplash&apos;s Privacy Policy</td>
                 </tr>

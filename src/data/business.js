@@ -11,7 +11,8 @@ export const business = {
     lng: 29.759968
   },
   phones: ['0775524121', '0778838379'],
-  email: 'bafethuevents@gmail.com',
+  email: 'admin@bafethuevents.co.zw',
+  facebookUrl: 'https://www.facebook.com/profile.php?id=61584469375277',
   coverage: ['Gweru', 'Midlands Province', 'Bulawayo', 'Surrounding areas'],
   whatsappMessage:
     'Hello Bafethu Events & Logistics, I would like to enquire about event equipment hiring.'

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import emailjs from '@emailjs/browser';
-import { FaFacebookF, FaInstagram, FaWhatsapp } from 'react-icons/fa';
+import { FaFacebookF, FaWhatsapp } from 'react-icons/fa';
 import { FiClock, FiMail, FiMapPin, FiPhone, FiCheck } from 'react-icons/fi';
 import { motion } from 'framer-motion';
 import Seo from '../components/Seo.jsx';
@@ -40,9 +40,14 @@ const serviceOptions = [
   'Other'
 ];
 
+const emailJsServiceId = import.meta.env.VITE_EMAILJS_SERVICE_ID?.trim();
+const emailJsTemplateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID?.trim();
+const emailJsPublicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY?.trim();
+
 function Contact() {
   const [form, setForm] = useState(initialForm);
   const [status, setStatus] = useState('');
+  const [isSending, setIsSending] = useState(false);
 
   const updateField = (event) => {
     const { name, value } = event.target;
@@ -89,7 +94,13 @@ function Contact() {
 
   const sendInquiry = async (event) => {
     event.preventDefault();
-    setStatus('Preparing inquiry...');
+    if (!emailJsServiceId || !emailJsTemplateId || !emailJsPublicKey) {
+      setStatus(`The contact form is being configured. Please email ${business.email} or contact us on WhatsApp.`);
+      return;
+    }
+
+    setIsSending(true);
+    setStatus('Sending your inquiry...');
 
     try {
       const selectedServices = form.servicesNeeded.map(service => {
@@ -107,19 +118,28 @@ function Contact() {
       });
 
       await emailjs.send(
-        'YOUR_SERVICE_ID',
-        'YOUR_TEMPLATE_ID',
-        { 
-          ...form, 
-          equipmentRequired: selectedEquipment.join(', '),
-          servicesNeeded: selectedServices.join(', ')
+        emailJsServiceId,
+        emailJsTemplateId,
+        {
+          from_name: form.name.trim(),
+          from_email: form.email.trim() || 'Not provided',
+          reply_to: form.email.trim(),
+          phone: form.phone.trim(),
+          event_type: form.eventType,
+          event_date: form.eventDate,
+          services_needed: selectedServices.join(', ') || 'None specified',
+          equipment_required: selectedEquipment.join(', ') || 'None specified',
+          message: form.message.trim() || 'No extra details provided',
+          business_name: business.name
         },
-        'YOUR_PUBLIC_KEY'
+        { publicKey: emailJsPublicKey }
       );
       setStatus('Inquiry sent successfully! Thank you for contacting Bafethu Events & Logistics.');
       setForm(initialForm);
     } catch {
-      setStatus('EmailJS is not fully configured. We have logged your request. Please also reach out via WhatsApp/Phone for instant assistance.');
+      setStatus(`We couldn't send your inquiry. Please email ${business.email} or contact us on WhatsApp.`);
+    } finally {
+      setIsSending(false);
     }
   };
 
@@ -309,8 +329,10 @@ function Contact() {
                   />
                 </div>
 
-                <button className="btn-submit-premium" type="submit">Send Inquiry</button>
-                {status && <p className="form-feedback-status">{status}</p>}
+                <button className="btn-submit-premium" type="submit" disabled={isSending}>
+                  {isSending ? 'Sending...' : 'Send Inquiry'}
+                </button>
+                {status && <p className="form-feedback-status" role="status" aria-live="polite">{status}</p>}
               </form>
             </motion.div>
 
@@ -369,14 +391,11 @@ function Contact() {
               <div className="contact-social-card">
                 <h3>Follow Our Setups</h3>
                 <div className="social-pills-row">
-                  <a href="https://facebook.com" target="_blank" rel="noreferrer" className="social-pill-link fb">
+                  <a href={business.facebookUrl} target="_blank" rel="noreferrer" className="social-pill-link fb">
                     <FaFacebookF /> Facebook
                   </a>
                   <a href={whatsappUrl} target="_blank" rel="noreferrer" className="social-pill-link wa">
                     <FaWhatsapp /> WhatsApp
-                  </a>
-                  <a href="https://instagram.com" target="_blank" rel="noreferrer" className="social-pill-link ig">
-                    <FaInstagram /> Instagram
                   </a>
                 </div>
               </div>

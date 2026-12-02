@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import { FiMenu, FiX } from 'react-icons/fi';
-import { FaWhatsapp, FaFacebookF, FaInstagram } from 'react-icons/fa';
+import { FaWhatsapp, FaFacebookF } from 'react-icons/fa';
 import { motion, AnimatePresence } from 'framer-motion';
 import { business, WHATSAPP_NUMBER } from '../data/business.js';
 import logo from '../assets/images/logoh.jpg';
@@ -167,14 +167,11 @@ function Navbar() {
                     <FaWhatsapp /> Chat on WhatsApp
                   </a>
                   <div className="drawer-social-icons">
-                    <a href="https://facebook.com" target="_blank" rel="noreferrer" className="drawer-social-btn" aria-label="Facebook">
+                    <a href={business.facebookUrl} target="_blank" rel="noreferrer" className="drawer-social-btn" aria-label="Facebook">
                       <FaFacebookF />
                     </a>
                     <a href={whatsappUrl} target="_blank" rel="noreferrer" className="drawer-social-btn" aria-label="WhatsApp">
                       <FaWhatsapp />
-                    </a>
-                    <a href="https://instagram.com" target="_blank" rel="noreferrer" className="drawer-social-btn" aria-label="Instagram">
-                      <FaInstagram />
                     </a>
                   </div>
                 </div>

@@ -1,4 +1,4 @@
-import { FaFacebookF, FaInstagram, FaWhatsapp } from 'react-icons/fa';
+import { FaFacebookF, FaWhatsapp } from 'react-icons/fa';
 import { FiMail, FiMapPin, FiPhone } from 'react-icons/fi';
 import { Link } from 'react-router-dom';
 import { business, WHATSAPP_NUMBER } from '../data/business.js';
@@ -25,14 +25,11 @@ function Footer({ onOpenCookieSettings }) {
             Creating memorable events with premium equipment rentals and exceptional staging logistics across Gweru, Midlands, and Bulawayo.
           </p>
           <div className="footer-social-row" aria-label="Social media links">
-            <a href="https://facebook.com" target="_blank" rel="noreferrer" className="social-icon-btn" aria-label="Facebook">
+            <a href={business.facebookUrl} target="_blank" rel="noreferrer" className="social-icon-btn" aria-label="Facebook">
               <FaFacebookF />
             </a>
             <a href={whatsappUrl} target="_blank" rel="noreferrer" className="social-icon-btn" aria-label="WhatsApp">
               <FaWhatsapp />
-            </a>
-            <a href="https://instagram.com" target="_blank" rel="noreferrer" className="social-icon-btn" aria-label="Instagram">
-              <FaInstagram />
             </a>
           </div>
         </div>
