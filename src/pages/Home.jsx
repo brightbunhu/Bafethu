@@ -39,6 +39,18 @@ import { business, WHATSAPP_NUMBER } from '../data/business.js';
 import { projects } from '../data/projects.js';
 import { services } from '../data/services.js';
 
+const homeFeaturedProjectTitles = [
+  'Purple Ceremony Décor',
+  'Floral Ceremony Arch',
+  'White Marquee Tent',
+  'Stretch Tent and Reception Setup',
+  'Covered Event Seating'
+];
+
+const homeFeaturedProjects = homeFeaturedProjectTitles
+  .map((title) => projects.find((project) => project.title === title))
+  .filter(Boolean);
+
 // Counter component that animates when it is scrolled into view
 function AnimatedCounter({ endValue, label, icon }) {
   const [count, setCount] = useState(0);
@@ -469,7 +481,7 @@ function Home() {
 
           {/* Responsive Portfolio Grid */}
           <div className="portfolio-masonry-grid">
-            {projects.slice(0, 4).map((project, idx) => (
+            {homeFeaturedProjects.map((project, idx) => (
               <motion.button
                 type="button"
                 key={`${project.title}-${idx}`}
