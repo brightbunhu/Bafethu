@@ -4068,3 +4068,269 @@ img {
   margin-top: 50px;
   width: 100%;
 }
+
+/* About page desktop refresh. Tablet and mobile keep the existing layouts above. */
+@media (min-width: 992px) {
+  .about-page-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 158px 0 92px;
+    text-align: left;
+    background:
+      radial-gradient(circle at 88% 18%, rgba(96, 165, 250, 0.22), transparent 28%),
+      linear-gradient(120deg, #061942 0%, #0a2e73 62%, #123d86 100%);
+  }
+
+  .about-page-hero::after {
+    position: absolute;
+    z-index: -1;
+    top: -210px;
+    right: -80px;
+    width: 560px;
+    height: 560px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    box-shadow: 0 0 0 58px rgba(255, 255, 255, 0.035), 0 0 0 116px rgba(255, 255, 255, 0.025);
+    content: '';
+    pointer-events: none;
+  }
+
+  .about-page-hero .container > div {
+    position: relative;
+    z-index: 1;
+    max-width: 1120px;
+    margin: 0 auto;
+    text-align: left;
+  }
+
+  .about-page-hero .hero-eyebrow {
+    margin-bottom: 18px;
+    color: #a9ccff;
+    font-size: 0.76rem;
+    letter-spacing: 0.24em;
+  }
+
+  .about-page-hero h1 {
+    max-width: 900px;
+    margin: 0 0 20px;
+    font-size: clamp(3.35rem, 5.2vw, 5.1rem);
+    letter-spacing: -0.045em;
+    line-height: 1.02;
+  }
+
+  .about-page-hero p {
+    max-width: 660px;
+    margin: 0;
+    font-size: 1.18rem;
+    line-height: 1.7;
+  }
+
+  .about-story-section {
+    padding: 88px 0 96px;
+    background: #f5f8fc;
+  }
+
+  .about-story-section .about-intro-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(390px, 0.9fr);
+    gap: clamp(56px, 7vw, 96px);
+    padding: clamp(38px, 5vw, 68px);
+    border: 1px solid rgba(10, 46, 115, 0.08);
+    border-radius: 30px;
+    background: #fff;
+    box-shadow: 0 24px 70px rgba(6, 25, 66, 0.08);
+  }
+
+  .about-story-section .about-intro-text {
+    max-width: 600px;
+  }
+
+  .about-story-section .about-logo-wrapper {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 18px;
+    margin-bottom: 30px;
+  }
+
+  .about-story-section .about-page-logo {
+    flex: 0 0 auto;
+    width: 76px;
+    height: 76px;
+    margin: 0;
+    border: 1px solid #e8edf5;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(6, 25, 66, 0.08);
+  }
+
+  .about-story-section .about-slogan {
+    max-width: 240px;
+    font-size: 1.06rem;
+    line-height: 1.4;
+  }
+
+  .about-story-section .about-intro-text h2,
+  .about-capabilities-section .capabilities-text h2 {
+    margin-bottom: 20px;
+    font-size: clamp(2.15rem, 2.8vw, 2.8rem);
+    letter-spacing: -0.035em;
+    line-height: 1.12;
+  }
+
+  .about-story-section .about-intro-text p,
+  .about-capabilities-section .capabilities-text p {
+    color: #526078;
+    font-size: 1rem;
+    line-height: 1.78;
+  }
+
+  .about-story-section .about-intro-visual {
+    justify-self: stretch;
+    max-width: none;
+  }
+
+  .about-story-section .about-image-wrapper {
+    isolation: isolate;
+  }
+
+  .about-story-section .about-image-wrapper::before {
+    position: absolute;
+    z-index: -1;
+    top: -18px;
+    right: -18px;
+    width: 72%;
+    height: 72%;
+    border-radius: 26px;
+    background: #e8f0ff;
+    content: '';
+  }
+
+  .about-story-section .arched-media-premium {
+    width: 100%;
+    max-width: none;
+    aspect-ratio: 0.94;
+    border: 0;
+    border-radius: 24px;
+    box-shadow: 0 22px 50px rgba(6, 25, 66, 0.16);
+  }
+
+  .about-story-section .about-badge-absolute {
+    bottom: 28px;
+    left: -28px;
+    padding: 15px 20px;
+    border: 1px solid rgba(10, 46, 115, 0.08);
+    border-radius: 14px;
+  }
+
+  .about-story-section .about-badge-absolute svg {
+    color: #2563eb;
+  }
+
+  .about-values-section {
+    padding: 92px 0 100px;
+    background: #eef3fa;
+  }
+
+  .about-values-section .section-header-centered {
+    max-width: 760px;
+    margin-bottom: 48px;
+  }
+
+  .about-values-section .values-premium-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .about-values-section .value-card-premium {
+    display: flex;
+    min-height: 278px;
+    flex-direction: column;
+    padding: 30px 26px;
+    border: 1px solid rgba(10, 46, 115, 0.08);
+    border-radius: 20px;
+    box-shadow: 0 10px 28px rgba(6, 25, 66, 0.045);
+  }
+
+  .about-values-section .value-card-icon {
+    width: 54px;
+    height: 54px;
+    flex: 0 0 auto;
+    margin-bottom: 22px;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #e8f0ff, #f3f7ff);
+    font-size: 1.35rem;
+  }
+
+  .about-values-section .value-card-premium h3 {
+    margin-bottom: 10px;
+    font-size: 1.12rem;
+    line-height: 1.3;
+  }
+
+  .about-values-section .value-card-premium p {
+    margin-bottom: 0;
+    color: #5b667b;
+    font-size: 0.91rem;
+    line-height: 1.65;
+  }
+
+  .about-capabilities-section {
+    padding: 100px 0;
+  }
+
+  .about-capabilities-section .about-capabilities-grid {
+    grid-template-columns: minmax(0, 1.08fr) minmax(380px, 0.92fr);
+    gap: clamp(56px, 7vw, 92px);
+  }
+
+  .about-capabilities-section .capabilities-checklist {
+    gap: 14px;
+    margin-top: 30px;
+  }
+
+  .about-capabilities-section .capabilities-checklist li {
+    min-height: 70px;
+    align-items: flex-start;
+    padding: 16px 15px;
+    border: 1px solid #e7edf6;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 6px 20px rgba(6, 25, 66, 0.035);
+    line-height: 1.45;
+  }
+
+  .about-capabilities-section .capabilities-checklist li svg {
+    margin-top: 1px;
+  }
+
+  .about-capabilities-section .capabilities-img-premium {
+    width: 100%;
+    max-height: 600px;
+    aspect-ratio: 0.92;
+    object-fit: cover;
+    border-radius: 24px;
+    box-shadow: 0 22px 52px rgba(6, 25, 66, 0.14);
+  }
+
+  .about-coverage-section {
+    width: min(1200px, calc(100% - 64px));
+    margin: 0 auto 88px;
+    padding: 50px 0;
+    overflow: hidden;
+    border-radius: 26px;
+    background: linear-gradient(120deg, #061942, #0d367c);
+    box-shadow: 0 20px 50px rgba(6, 25, 66, 0.14);
+  }
+
+  .about-coverage-section .coverage-panel-inner {
+    gap: 48px;
+    padding: 0 38px;
+  }
+
+  .about-coverage-section .coverage-info-text {
+    max-width: 420px;
+  }
+
+  .about-coverage-section .coverage-pills-list {
+    justify-content: flex-end;
+  }
+}

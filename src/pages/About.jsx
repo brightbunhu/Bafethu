@@ -18,7 +18,7 @@ function About() {
       <Seo {...pageSeo.about} />
 
       {/* Page Hero */}
-      <section className="premium-page-hero">
+      <section className="premium-page-hero about-page-hero">
         <div className="container">
           <motion.div
             initial={{ opacity: 0, y: -20 }}
@@ -33,7 +33,7 @@ function About() {
       </section>
 
       {/* Main Intro */}
-      <section className="premium-section">
+      <section className="premium-section about-story-section">
         <div className="container about-intro-grid">
           <motion.div
             className="about-intro-text"
@@ -47,7 +47,7 @@ function About() {
               <img src={logo} alt="Bafethu Events & Logistics logo" className="about-page-logo" />
               <p className="about-slogan">{business.slogan}</p>
             </div>
-            <h2>Zimbabwe's Premiere Event Partner</h2>
+            <h2>Zimbabwe’s Premier Event Partner</h2>
             <p>
               Founded in Gweru, Bafethu Events & Logistics is a newly Founded company that is fast growing into a leading events equipment hiring firm, recognized for bridging the gap between affordability and luxury staging. We provide comprehensive equipment rental packages designed for weddings, corporate conferences, graduations, family gatherings, and memorial services.
             </p>
@@ -78,7 +78,7 @@ function About() {
               <img className="arched-media-premium" src="/real/event-decor/66-floral-ceremony-stage.webp" alt="Floral ceremony stage with draping and event décor" />
               <div className="about-badge-absolute">
                 <FiAward />
-                <span>Award-winning Logistics</span>
+                <span>Delivery · Setup · Collection</span>
               </div>
             </div>
           </motion.div>
@@ -86,7 +86,7 @@ function About() {
       </section>
 
       {/* Core Values */}
-      <section className="premium-section bg-light">
+      <section className="premium-section bg-light about-values-section">
         <div className="container">
           <div className="section-header-centered">
             <span className="section-eyebrow">OUR DRIVING FORCE</span>
@@ -113,7 +113,7 @@ function About() {
       </section>
 
       {/* Service Range and Checklist */}
-      <section className="premium-section">
+      <section className="premium-section about-capabilities-section">
         <div className="container about-capabilities-grid">
           <motion.div
             className="capabilities-text"
@@ -149,7 +149,7 @@ function About() {
       </section>
 
       {/* Coverage Section */}
-      <section className="coverage-premium-panel">
+      <section className="coverage-premium-panel about-coverage-section">
         <div className="container coverage-panel-inner">
           <div className="coverage-info-text">
             <h2>Operational Coverage</h2>
