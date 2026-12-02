@@ -2834,18 +2834,6 @@ img {
   position: relative;
 }
 
-.row-item-index {
-  display: block;
-  font-size: 4rem;
-  font-weight: 900;
-  line-height: 1;
-  color: rgba(10, 46, 115, 0.06);
-  font-family: var(--font-main);
-  position: absolute;
-  top: -30px;
-  left: 0;
-}
-
 .service-row-content h2 {
   font-size: 2rem;
   margin-bottom: 16px;

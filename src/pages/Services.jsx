@@ -58,15 +58,6 @@ function Services() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.25 }}
               >
-                <motion.span 
-                  className="row-item-index"
-                  initial={{ opacity: 0, scale: 0.5 }}
-                  whileInView={{ opacity: 1, scale: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.4, delay: 0.35 }}
-                >
-                  0{index + 1}
-                </motion.span>
                 <h2>{service.title}</h2>
                 <p className="service-row-desc">{service.description}</p>
                 <motion.div 

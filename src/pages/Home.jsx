@@ -511,7 +511,7 @@ function Home() {
         </div>
       </section>
 
-      {/* Testimonials Section */}
+      {/* Testimonials Section — temporarily hidden; remove the comment markers to restore.
       <section id="testimonials" className="premium-section testimonials-slider-bg">
         <div className="container">
           <motion.div
@@ -563,7 +563,6 @@ function Home() {
               </AnimatePresence>
             </div>
 
-            {/* Testimonial Selectors */}
             <div className="testimonial-dot-selectors">
               {testimonials.map((_, index) => (
                 <button
@@ -577,6 +576,7 @@ function Home() {
           </div>
         </div>
       </section>
+      */}
 
       {/* Local SEO FAQ */}
       <section id="faq" className="premium-section bg-light">
