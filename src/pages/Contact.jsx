@@ -350,7 +350,14 @@ function Contact() {
                     <FiPhone />
                     <div>
                       <strong>Call Support</strong>
-                      <span>{business.phones.join(' / ')}</span>
+                      <span>
+                        {business.phones.map((phone, index) => (
+                          <span key={phone}>
+                            {index > 0 && ' / '}
+                            <a href={`tel:+263${phone.replace(/^0/, '')}`}>{phone}</a>
+                          </span>
+                        ))}
+                      </span>
                     </div>
                   </li>
                   <li>

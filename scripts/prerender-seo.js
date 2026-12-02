@@ -1,14 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createServer } from 'vite';
 import {
   HOME_FAQS,
   SITE_URL,
-  buildBreadcrumbJsonLd,
-  buildFaqJsonLd,
-  buildLocalBusinessJsonLd,
-  buildServiceListJsonLd,
-  buildWebSiteJsonLd,
   getCanonical,
   pageSeo
 } from '../src/data/seo.js';
@@ -17,130 +13,23 @@ import { projects } from '../src/data/projects.js';
 import { services } from '../src/data/services.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const rootDir = path.resolve(__dirname, '..');
 const publicDir = path.resolve(__dirname, '../public');
 const distDir = path.resolve(__dirname, '../dist');
 const templatePath = path.join(distDir, 'index.html');
 
-function escapeHtml(value) {
-  return String(value)
-    .replaceAll('&', '&amp;')
-    .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;')
-    .replaceAll('"', '&quot;');
-}
-
-function buildNoscriptContent(routeKey) {
-  const navLinks = `
-    <nav aria-label="Primary links">
-      <ul>
-        <li><a href="/">Home</a></li>
-        <li><a href="/services">Services &amp; Equipment Catalog</a></li>
-        <li><a href="/projects">Featured Event Projects</a></li>
-        <li><a href="/about">About Bafethu Events</a></li>
-        <li><a href="/contact">Request a Free Quote</a></li>
-      </ul>
-    </nav>`;
-
-  if (routeKey === 'services') {
-    const serviceItems = services
-      .map(
-        (s) =>
-          `<li><h2>${escapeHtml(s.title)}</h2><p>${escapeHtml(s.description)}</p></li>`
-      )
-      .join('');
-    return `<noscript><main><h1>Chair, Table &amp; Tent Hire in Gweru</h1><p>${escapeHtml(
-      pageSeo.services.description
-    )}</p><ul>${serviceItems}</ul>${navLinks}</main></noscript>`;
-  }
-
-  if (routeKey === 'home') {
-    const faqItems = HOME_FAQS.map(
-      (f) => `<article><h3>${escapeHtml(f.question)}</h3><p>${escapeHtml(f.answer)}</p></article>`
-    ).join('');
-    return `<noscript><main><h1>Bafethu Events &amp; Logistics – Chair, Table &amp; Tent Hire in Gweru, Zimbabwe</h1><p>${escapeHtml(
-      pageSeo.home.description
-    )}</p><section aria-label="Common Questions">${faqItems}</section>${navLinks}</main></noscript>`;
-  }
-
+function renderRouteHtml(template, routeKey, renderedRoute) {
   const seo = pageSeo[routeKey];
-  return `<noscript><main><h1>${escapeHtml(seo.title)}</h1><p>${escapeHtml(
-    seo.description
-  )}</p>${navLinks}</main></noscript>`;
-}
-
-function renderRouteHtml(template, routeKey) {
-  const seo = pageSeo[routeKey];
-  const canonical = getCanonical(seo.path);
-  const titleEscaped = escapeHtml(seo.title);
-  const descEscaped = escapeHtml(seo.description);
-  const keywordsEscaped = escapeHtml(seo.keywords);
-
-  const schemas = [buildLocalBusinessJsonLd(), buildWebSiteJsonLd()];
-  if (routeKey === 'home') {
-    schemas.push(buildFaqJsonLd(HOME_FAQS));
-  } else {
-    schemas.push(
-      buildBreadcrumbJsonLd([
-        { name: 'Home', path: '/' },
-        { name: seo.title.split('|')[0].trim(), path: seo.path }
-      ])
-    );
-    if (routeKey === 'services') {
-      schemas.push(buildServiceListJsonLd());
-    }
-  }
-
-  const jsonLdScripts = schemas
-    .map((schema) => `<script type="application/ld+json">${JSON.stringify(schema)}</script>`)
-    .join('\n    ');
-
   let html = template;
-  html = html.replace(/<title>[\s\S]*?<\/title>/, () => `<title>${titleEscaped}</title>`);
   html = html.replace(
-    /<meta\s+name="description"\s+content="[\s\S]*?"\s*\/?>/,
-    () => `<meta name="description" content="${descEscaped}" />`
+    /<!-- SEO_HEAD_START -->[\s\S]*?<!-- SEO_HEAD_END -->/,
+    renderedRoute.head
   );
+  html = html.replace(/<html\b[^>]*>/, `<html ${renderedRoute.htmlAttributes}>`);
   html = html.replace(
-    /<meta\s+name="keywords"\s+content="[\s\S]*?"\s*\/?>/,
-    () => `<meta name="keywords" content="${keywordsEscaped}" />`
+    '<div id="root"></div>',
+    `<div id="root">${renderedRoute.appHtml}</div>`
   );
-  html = html.replace(
-    /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/,
-    () => `<link rel="canonical" href="${canonical}" />`
-  );
-  html = html.replace(
-    /<link\s+rel="alternate"\s+hreflang="en-ZW"\s+href="[^"]*"\s*\/?>/,
-    () => `<link rel="alternate" hreflang="en-ZW" href="${canonical}" />`
-  );
-  html = html.replace(
-    /<link\s+rel="alternate"\s+hreflang="x-default"\s+href="[^"]*"\s*\/?>/,
-    () => `<link rel="alternate" hreflang="x-default" href="${canonical}" />`
-  );
-  html = html.replace(
-    /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/,
-    () => `<meta property="og:title" content="${titleEscaped}" />`
-  );
-  html = html.replace(
-    /<meta\s+property="og:description"\s+content="[\s\S]*?"\s*\/?>/,
-    () => `<meta property="og:description" content="${descEscaped}" />`
-  );
-  html = html.replace(
-    /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/,
-    () => `<meta property="og:url" content="${canonical}" />`
-  );
-  html = html.replace(
-    /<meta\s+name="twitter:title"\s+content="[^"]*"\s*\/?>/,
-    () => `<meta name="twitter:title" content="${titleEscaped}" />`
-  );
-  html = html.replace(
-    /<meta\s+name="twitter:description"\s+content="[\s\S]*?"\s*\/?>/,
-    () => `<meta name="twitter:description" content="${descEscaped}" />`
-  );
-  html = html.replace(
-    /<script type="application\/ld\+json">[\s\S]*?<\/script>/,
-    () => jsonLdScripts
-  );
-  html = html.replace(/<noscript>[\s\S]*?<\/noscript>/, () => buildNoscriptContent(routeKey));
 
   return html;
 }
@@ -286,16 +175,40 @@ if (!fs.existsSync(templatePath)) {
 }
 
 const template = fs.readFileSync(templatePath, 'utf8');
+const manifestPath = path.join(distDir, '.vite', 'manifest.json');
+const manifest = fs.existsSync(manifestPath)
+  ? JSON.parse(fs.readFileSync(manifestPath, 'utf8'))
+  : {};
+const vite = await createServer({
+  root: rootDir,
+  configFile: path.join(rootDir, 'vite.config.js'),
+  server: { middlewareMode: true },
+  appType: 'custom'
+});
 
-for (const routeKey of Object.keys(pageSeo)) {
-  const seo = pageSeo[routeKey];
-  const outputHtml = renderRouteHtml(template, routeKey);
-  const outPath =
-    seo.path === '/'
-      ? templatePath
-      : path.join(distDir, seo.path.replace(/^\//, ''), 'index.html');
+try {
+  const { render } = await vite.ssrLoadModule('/src/entry-server.jsx');
 
-  fs.mkdirSync(path.dirname(outPath), { recursive: true });
-  fs.writeFileSync(outPath, outputHtml, 'utf8');
-  console.log(`Prerendered SEO HTML: ${path.relative(distDir, outPath)}`);
+  for (const routeKey of Object.keys(pageSeo)) {
+    const seo = pageSeo[routeKey];
+    const renderedRoute = render(seo.path);
+    let outputHtml = renderRouteHtml(template, routeKey, renderedRoute);
+
+    for (const [source, asset] of Object.entries(manifest)) {
+      if (source.startsWith('src/') && asset.file) {
+        outputHtml = outputHtml.replaceAll(`/${source}`, `/${asset.file}`);
+      }
+    }
+
+    const outPath =
+      seo.path === '/'
+        ? templatePath
+        : path.join(distDir, seo.path.replace(/^\//, ''), 'index.html');
+
+    fs.mkdirSync(path.dirname(outPath), { recursive: true });
+    fs.writeFileSync(outPath, outputHtml, 'utf8');
+    console.log(`Prerendered page HTML: ${path.relative(distDir, outPath)}`);
+  }
+} finally {
+  await vite.close();
 }
