@@ -39,6 +39,7 @@
       background-attachment: fixed;
     }
     .page {
+      width: 100%;
       min-height: 100vh;
       display: flex;
       flex-direction: column;
@@ -101,12 +102,16 @@
       margin-bottom: 10px;
     }
     h1 {
+      width: 100%;
+      max-width: 560px;
       font-size: clamp(1.9rem, 4vw, 2.8rem);
       line-height: 1.15;
-      margin: 0 0 16px;
+      margin: 0 auto 16px;
       letter-spacing: -0.01em;
+      overflow-wrap: break-word;
     }
     p {
+      width: 100%;
       max-width: 520px;
       margin: 0 auto 34px;
       font-size: 1.02rem;
