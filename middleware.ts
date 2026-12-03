@@ -3,7 +3,18 @@ const MAINTENANCE_HOSTS = new Set([
   "www.bafethuevents.cw",
 ]);
 
-const MAINTENANCE_ASSETS = new Set(["/maintenance-bg.jpg"]);
+const MAINTENANCE_ASSETS = new Set([
+  "/maintenance-bg.jpg",
+  "/favicon.ico",
+  "/favicon-16x16.png",
+  "/favicon-32x32.png",
+  "/favicon-48x48.png",
+  "/favicon-96x96.png",
+  "/apple-touch-icon.png",
+  "/icon-192x192.png",
+  "/icon-512x512.png",
+  "/manifest.json",
+]);
 
 const MAINTENANCE_PAGE = `<!doctype html>
 <html lang="en">
@@ -13,6 +24,10 @@ const MAINTENANCE_PAGE = `<!doctype html>
   <meta name="robots" content="noindex, nofollow" />
   <meta name="theme-color" content="#061942" />
   <title>Bafethu Events &amp; Logistics — Under Maintenance</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3" sizes="any" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png?v=3" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png?v=3" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3" />
   <style>
     * { box-sizing: border-box; }
     html, body { min-height: 100%; }
