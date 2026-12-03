@@ -112,10 +112,27 @@ a {
   transition: var(--transition-fast);
 }
 
+:focus-visible {
+  outline: 3px solid var(--secondary-blue) !important;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 2px var(--white);
+}
+
 img {
   display: block;
   max-width: 100%;
   height: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 /* Layout Utilities */
@@ -4294,5 +4311,160 @@ img {
 
   .about-coverage-section .coverage-pills-list {
     justify-content: flex-end;
+  }
+}
+
+/* 404 Page */
+.not-found-section {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  padding: 140px 0 90px;
+  background-color: #061942;
+  background-image: url('/real/tents-marquees/44-stretch-tent-and-reception-setup.webp');
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.not-found-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    125deg,
+    rgba(4, 18, 47, 0.96) 0%,
+    rgba(6, 25, 66, 0.9) 48%,
+    rgba(10, 46, 115, 0.72) 100%
+  );
+}
+
+.not-found-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.not-found-card {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  color: var(--white);
+}
+
+.not-found-code {
+  display: block;
+  font-size: clamp(5rem, 16vw, 9rem);
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: 0.06em;
+  color: transparent;
+  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.26);
+  margin-bottom: 10px;
+  user-select: none;
+}
+
+.not-found-card h1 {
+  color: var(--white);
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  margin: 6px 0 16px;
+}
+
+.not-found-card p {
+  color: rgba(255, 255, 255, 0.82);
+  max-width: 540px;
+  margin: 0 auto 32px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.not-found-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+  margin-bottom: 36px;
+}
+
+.not-found-btn-primary,
+.not-found-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 15px 32px;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  font-size: 0.98rem;
+  transition: var(--transition-smooth);
+}
+
+.not-found-btn-primary {
+  background-color: var(--white);
+  color: var(--primary-blue);
+  box-shadow: 0 12px 30px rgba(2, 10, 28, 0.35);
+}
+
+.not-found-btn-primary:hover {
+  background-color: #eaf1ff;
+  color: var(--primary-blue);
+  transform: translateY(-3px);
+}
+
+.not-found-btn-ghost {
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: var(--white);
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.not-found-btn-ghost:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.8);
+  color: var(--white);
+  transform: translateY(-3px);
+}
+
+.not-found-help {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 22px;
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.not-found-help a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--white);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(255, 255, 255, 0.45);
+}
+
+.not-found-help a:hover {
+  color: var(--accent-blue);
+  text-decoration-color: var(--accent-blue);
+}
+
+@media (max-width: 600px) {
+  .not-found-section {
+    padding: 120px 0 70px;
+  }
+
+  .not-found-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .not-found-btn-primary,
+  .not-found-btn-ghost {
+    width: 100%;
+  }
+
+  .not-found-help {
+    flex-direction: column;
+    gap: 6px;
   }
 }

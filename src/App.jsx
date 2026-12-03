@@ -13,6 +13,7 @@ import Projects from './pages/Projects.jsx';
 import Contact from './pages/Contact.jsx';
 import Privacy from './pages/Privacy.jsx';
 import Terms from './pages/Terms.jsx';
+import NotFound from './pages/NotFound.jsx';
 
 // Scroll restoration helper on route changes
 function ScrollRestoration() {
@@ -71,6 +72,7 @@ function App() {
             }
           />
           <Route path="/terms" element={<Terms />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
       <Footer onOpenCookieSettings={() => setShowCookieBanner(true)} />
