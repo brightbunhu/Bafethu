@@ -4,7 +4,10 @@ import { FiMenu, FiX } from 'react-icons/fi';
 import { FaWhatsapp, FaFacebookF } from 'react-icons/fa';
 import { motion, AnimatePresence } from 'framer-motion';
 import { business, WHATSAPP_NUMBER } from '../data/business.js';
-import logo from '../assets/images/logoh.jpg';
+import { servicePages } from '../data/servicePages.js';
+
+// Optimised 320px WebP replaces the original 1 MB JPEG logo asset.
+const logo = '/brand/logo-320.webp';
 
 const navItems = [
   { label: 'Home', path: '/', hash: '#home' },
@@ -20,7 +23,16 @@ function Navbar() {
   const location = useLocation();
 
   // Pages with dark/blue hero backgrounds that need solid navbar
-  const pagesWithBlueBackground = ['/', '/about', '/services', '/contact', '/projects', '/privacy', '/terms'];
+  const pagesWithBlueBackground = [
+    '/',
+    '/about',
+    '/services',
+    '/contact',
+    '/projects',
+    '/privacy',
+    '/terms',
+    ...servicePages.map((page) => page.path)
+  ];
   const hasBlueBackground = pagesWithBlueBackground.includes(location.pathname);
 
   useEffect(() => {
@@ -73,7 +85,7 @@ function Navbar() {
       <nav className="navbar container" aria-label="Main navigation">
         {/* Left Side: Logo and Title */}
         <NavLink to="/" className="brand" onClick={() => setIsOpen(false)}>
-          <img className="brand-logo" src={logo} alt="Bafethu Events & Logistics logo" />
+          <img className="brand-logo" src={logo} alt="Bafethu Events & Logistics logo" width="48" height="48" />
           <span className="brand-text">
             <strong className="brand-name">BAFETHU</strong>
             <small className="brand-sub">Events & Logistics</small>
@@ -137,7 +149,7 @@ function Navbar() {
               >
                 <div className="drawer-header">
                   <span className="brand">
-                    <img className="brand-logo" src={logo} alt="Bafethu Events & Logistics logo" />
+                    <img className="brand-logo" src={logo} alt="Bafethu Events & Logistics logo" width="48" height="48" />
                     <span>
                       <strong>BAFETHU</strong>
                       <small>Events & Logistics</small>

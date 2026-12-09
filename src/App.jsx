@@ -14,6 +14,8 @@ import Contact from './pages/Contact.jsx';
 import Privacy from './pages/Privacy.jsx';
 import Terms from './pages/Terms.jsx';
 import NotFound from './pages/NotFound.jsx';
+import ServicePage from './pages/ServicePage.jsx';
+import { servicePages } from './data/servicePages.js';
 
 // Scroll restoration helper on route changes
 function ScrollRestoration() {
@@ -41,12 +43,14 @@ function App() {
 
   const handleAcceptCookies = () => {
     document.cookie = 'bafethu_cookie_consent=accepted; path=/; SameSite=Lax';
+    window.dispatchEvent(new CustomEvent('bafethu:consent', { detail: 'accepted' }));
     setCookieChoice('accepted');
     setShowCookieBanner(false);
   };
 
   const handleDeclineCookies = () => {
     document.cookie = 'bafethu_cookie_consent=declined; path=/; SameSite=Lax';
+    window.dispatchEvent(new CustomEvent('bafethu:consent', { detail: 'declined' }));
     setCookieChoice('declined');
     setShowCookieBanner(false);
   };
@@ -72,6 +76,13 @@ function App() {
             }
           />
           <Route path="/terms" element={<Terms />} />
+          {servicePages.map((page) => (
+            <Route
+              key={page.slug}
+              path={page.path}
+              element={<ServicePage page={page} />}
+            />
+          ))}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

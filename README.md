@@ -1,6 +1,6 @@
 # Bafethu Events & Logistics Website
 
-A complete React + Vite frontend website for Bafethu Events & Logistics, an event equipment hiring company in Mkoba 3, Gweru, Zimbabwe.
+A complete React + Vite frontend website for Bafethu Events & Logistics, an event equipment hiring company at 1357 Mkoba 3, Gweru, Zimbabwe.
 
 ## Installation
 

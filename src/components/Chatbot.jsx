@@ -80,7 +80,7 @@ async function getAIResponse(message, conversationHistory) {
     const systemPrompt = `You are a helpful assistant for Bafethu Events & Logistics, a Zimbabwean event equipment rental company. 
     Company details:
     - Name: Bafethu Events & Logistics
-    - Location: Mkoba 3, Gweru, Zimbabwe
+    - Location: 1357 Mkoba 3, Gweru, Zimbabwe
     - Services: Chairs, Tables, Tents, PA System hiring
     - Coverage: Gweru, Midlands Province, Bulawayo, Surrounding areas
     - Phone: ${business.phones.join(' / ')}

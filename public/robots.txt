@@ -1,4 +1,5 @@
-# Allow all search engines and AI crawlers / agents to read and index public pages and data
+# Allow search engines and AI search crawlers to read and index public pages.
+# The site intentionally has no private sections; legal pages remain indexable.
 
 User-agent: Googlebot
 Allow: /
@@ -33,6 +34,9 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
+User-agent: Applebot
+Allow: /
+
 User-agent: Applebot-Extended
 Allow: /
 
@@ -54,8 +58,8 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://bafethuevents.co.zw/sitemap.xml
-# AI Agent & LLM Discovery:
-# Summary: https://bafethuevents.co.zw/llms.txt
-# Full Content: https://bafethuevents.co.zw/llms-full.txt
-# Machine-Readable JSON: https://bafethuevents.co.zw/ai-data.json
+Sitemap: https://www.bafethuevents.co.zw/sitemap.xml
+# AI agent discovery:
+# Summary: https://www.bafethuevents.co.zw/llms.txt
+# Full content: https://www.bafethuevents.co.zw/llms-full.txt
+# Machine-readable JSON: https://www.bafethuevents.co.zw/ai-data.json

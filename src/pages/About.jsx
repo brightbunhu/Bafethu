@@ -3,7 +3,8 @@ import { FiCheckCircle, FiMapPin, FiSettings, FiShield, FiTruck, FiUsers, FiAwar
 import Seo from '../components/Seo.jsx';
 import { pageSeo } from '../data/seo.js';
 import { business } from '../data/business.js';
-import logo from '../assets/images/logoh.jpg';
+
+const logo = '/brand/logo-640.webp';
 
 const values = [
   { icon: <FiTruck />, title: 'Reliability', text: 'Punctuality is our core. We deliver and assemble your equipment on time, every time, without exception.' },
@@ -21,7 +22,7 @@ function About() {
       <section className="premium-page-hero about-page-hero">
         <div className="container">
           <motion.div
-            initial={{ opacity: 0, y: -20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
           >
@@ -44,7 +45,7 @@ function About() {
           >
             <span className="section-eyebrow">OUR STORY</span>
             <div className="about-logo-wrapper">
-              <img src={logo} alt="Bafethu Events & Logistics logo" className="about-page-logo" />
+              <img src={logo} alt="Bafethu Events & Logistics logo" className="about-page-logo" width="100" height="100" />
               <p className="about-slogan">{business.slogan}</p>
             </div>
             <h2>Zimbabwe’s Premier Event Partner</h2>

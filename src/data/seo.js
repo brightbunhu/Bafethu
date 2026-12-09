@@ -1,39 +1,40 @@
 import { business, WHATSAPP_NUMBER } from './business.js';
 import { services } from './services.js';
+import { servicePages } from './servicePages.js';
 
-export const SITE_URL = 'https://bafethuevents.co.zw';
+// Production serves www.bafethuevents.co.zw and redirects the apex domain to it.
+// Canonicals, sitemap URLs and structured data must use the same host.
+export const SITE_URL = 'https://www.bafethuevents.co.zw';
 
-export const DEFAULT_OG_IMAGE =
-  'https://bafethuevents.co.zw/icon-512x512.png';
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/og/bafethu-events-hire-gweru.jpg`;
+export const OG_IMAGE_WIDTH = 1200;
+export const OG_IMAGE_HEIGHT = 630;
+export const OG_IMAGE_TYPE = 'image/jpeg';
 
 export const DEFAULT_KEYWORDS = [
-  'event hire Gweru',
-  'events Gweru',
   'event equipment hire Gweru',
+  'event equipment suppliers Gweru',
+  'wedding equipment hire Gweru',
+  'wedding equipment hire Midlands',
+  'event rentals Midlands Province',
   'chair hire Gweru',
   'chairs for hire Gweru',
+  'Tiffany chairs for hire Gweru',
   'table hire Gweru',
   'tables for hire Gweru',
   'tent hire Gweru',
   'tents for hire Gweru',
   'marquee hire Gweru',
+  'wedding tents Gweru',
   'PA system hire Gweru',
   'sound system hire Gweru',
   'stage hire Gweru',
   'event lighting hire Gweru',
-  'wedding equipment hire Gweru',
-  'corporate event hire Gweru',
-  'graduation equipment hire Gweru',
-  'event logistics Gweru',
-  'event rentals Zimbabwe',
-  'Bafethu Events',
-  'Bafethu Events Gweru',
-  'Mkoba event hire',
-  'Midlands event hire',
-  'Bulawayo event hire',
+  'event decoration hire Gweru',
   'VIP furniture hire Gweru',
-  'event decorations Gweru',
-  'party equipment hire Gweru'
+  'party equipment hire Gweru',
+  'event hire Mkoba Gweru',
+  'Bafethu Events'
 ].join(', ');
 
 export const HOME_FAQS = [
@@ -59,41 +60,63 @@ export const HOME_FAQS = [
   },
   {
     question: 'How do I get a quotation for event hire in Gweru?',
-    answer:
-      `Contact us via WhatsApp at ${business.phones[0]}, call ${business.phones.join(' or ')}, email ${business.email}, or use the contact form on our website for a custom quote.`
+    answer: `Contact us via WhatsApp at ${business.phones[0]}, call ${business.phones.join(' or ')}, email ${business.email}, or use the contact form on our website for a custom quote.`
   }
 ];
 
-export const pageSeo = {
+export const SERVICES_FAQS = [
+  {
+    question: 'Can I hire several equipment categories for one event?',
+    answer:
+      'Yes. Chairs, tables, tents, PA systems, stage, lighting, décor and VIP furniture can be combined into one quotation so a single crew handles delivery, setup and collection.'
+  },
+  {
+    question: 'How far in advance should I book event equipment in Gweru?',
+    answer:
+      'Book as early as your date is confirmed, especially for weddings and graduations where tents, stages and Tiffany chairs are in demand. Short-notice requests are accepted where stock is available.'
+  },
+  {
+    question: 'Do you deliver outside Gweru?',
+    answer:
+      'We deliver across Gweru and surrounding areas, with Midlands Province and Bulawayo events arranged in advance so transport and crew time can be scheduled.'
+  },
+  {
+    question: 'How is event equipment hire priced?',
+    answer:
+      'Every quotation is itemised by equipment, quantity, delivery distance, setup time and event duration. There are no fixed online prices because each event layout is different.'
+  }
+];
+
+const staticPageSeo = {
   home: {
     path: '/',
-    title: 'Chair, Table & Tent Hire Gweru Zimbabwe | Bafethu Events & Logistics',
+    title: 'Event Equipment Hire Gweru | Bafethu Events & Logistics',
     description:
-      'Bafethu Events & Logistics is Gweru\'s trusted event equipment hire company. Rent chairs, tables, tents, PA systems, stages, lighting and décor for weddings, corporate events and graduations in Gweru, Midlands and Bulawayo.',
+      'Hire chairs, tables, tents, PA systems, stages, lighting and décor in Gweru from Bafethu Events & Logistics. Delivery, setup and collection across Midlands Province.',
     keywords:
-      'chair hire Gweru, table hire Gweru, tent hire Gweru, events Gweru, event equipment hire Gweru Zimbabwe, wedding chairs Gweru, PA system hire Gweru'
+      'event equipment hire Gweru, wedding equipment hire Gweru, chair hire Gweru, table hire Gweru, tent hire Gweru, PA system hire Gweru, party equipment hire Gweru'
   },
   about: {
     path: '/about',
     title: 'About Bafethu Events | Gweru Event Hire & Logistics Company',
     description:
-      'Meet Gweru\'s leading event hire team. Bafethu Events & Logistics supplies chairs, tables, tents, PA systems and staging across Gweru, Midlands Province and Bulawayo.',
+      'Meet Gweru\'s event equipment hire team. Bafethu Events & Logistics supplies chairs, tables, tents, PA systems and staging across Gweru, Midlands Province and Bulawayo.',
     keywords:
-      'about Bafethu Events, event company Gweru, event logistics Gweru, equipment rental company Zimbabwe'
+      'about Bafethu Events, event company Gweru, event logistics Gweru, equipment rental company Zimbabwe, event equipment suppliers Gweru'
   },
   services: {
     path: '/services',
-    title: 'Event Equipment Hire Gweru | Chairs, Tables, Tents & PA Systems',
+    title: 'Event Equipment Hire Gweru | Chairs, Tables, Tents & PA',
     description:
       'Hire chairs, tables, tents, PA systems, stages, lighting, decorations and VIP furniture in Gweru, Zimbabwe. Delivery, setup and collection across Midlands and Bulawayo.',
     keywords:
-      'chair hire Gweru, table hire Gweru, tent hire Gweru, PA hire Gweru, stage hire Gweru, event decorations Gweru, VIP furniture hire Gweru'
+      'event equipment hire Gweru, chair hire Gweru, table hire Gweru, tent hire Gweru, PA hire Gweru, stage hire Gweru, event decorations Gweru, VIP furniture hire Gweru'
   },
   projects: {
     path: '/projects',
     title: 'Event Equipment & Setup Gallery | Bafethu Events Gweru',
     description:
-      'Explore Bafethu event equipment photos and setup inspiration, including tents, seating, décor, sound systems, and staging.',
+      'Explore Bafethu event equipment photos and setup inspiration, including tents, seating, décor, sound systems, and staging in Gweru and Midlands Province.',
     keywords:
       'event projects Gweru, wedding setups Gweru, corporate event staging Zimbabwe, Bafethu portfolio'
   },
@@ -121,47 +144,78 @@ export const pageSeo = {
   }
 };
 
+const servicePageSeo = Object.fromEntries(
+  servicePages.map((page) => [
+    page.slug,
+    {
+      path: page.path,
+      title: page.title,
+      description: page.description,
+      keywords: page.keywords
+    }
+  ])
+);
+
+export const pageSeo = {
+  ...staticPageSeo,
+  ...servicePageSeo
+};
+
+export function absoluteUrl(path = '/') {
+  if (/^https?:\/\//i.test(path)) {
+    return path;
+  }
+  return new URL(path, `${SITE_URL}/`).toString();
+}
+
 export function getCanonical(path = '/') {
   const normalizedPath = path.startsWith('/') ? path : `/${path}`;
   if (normalizedPath === '/') {
     return `${SITE_URL}/`;
   }
-  return `${SITE_URL}${normalizedPath}`;
+  return `${SITE_URL}${normalizedPath.replace(/\/$/, '')}`;
+}
+
+function toInternationalPhone(phone) {
+  return `+263${phone.replace(/^0/, '')}`;
 }
 
 export function buildLocalBusinessJsonLd() {
   return {
     '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
+    '@type': ['Organization', 'LocalBusiness'],
     '@id': `${SITE_URL}/#organization`,
     name: business.name,
-    description: business.tagline,
+    alternateName: 'Bafethu Events',
+    description: `${business.tagline}. Event equipment hire and logistics based in ${business.location}.`,
     url: SITE_URL,
-    logo: `${SITE_URL}/icon-512x512.png`,
-    image: DEFAULT_OG_IMAGE,
-    telephone: business.phones.map((phone) => `+263${phone.replace(/^0/, '')}`),
+    logo: `${SITE_URL}/brand/logo-640.webp`,
+    image: [DEFAULT_OG_IMAGE],
+    telephone: business.phones.map(toInternationalPhone),
     email: business.email,
     priceRange: '$$',
     currenciesAccepted: 'USD, ZWG',
+    paymentAccepted: 'Cash, EcoCash, Bank transfer',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Mkoba 3',
-      addressLocality: 'Gweru',
-      addressRegion: 'Midlands Province',
-      addressCountry: 'ZW'
+      streetAddress: business.streetAddress,
+      addressLocality: business.locality,
+      addressRegion: business.region,
+      addressCountry: business.country
     },
     geo: {
       '@type': 'GeoCoordinates',
       latitude: business.coordinates.lat,
       longitude: business.coordinates.lng
     },
+    hasMap: business.googleMapsUrl,
     areaServed: business.coverage.map((area) => ({
-      '@type': 'City',
+      '@type': area === 'Midlands Province' ? 'AdministrativeArea' : 'City',
       name: area
     })),
     contactPoint: {
       '@type': 'ContactPoint',
-      telephone: `+263${business.phones[0].replace(/^0/, '')}`,
+      telephone: toInternationalPhone(business.phones[0]),
       contactType: 'customer service',
       areaServed: 'ZW',
       availableLanguage: ['en', 'sn', 'nd']
@@ -182,19 +236,24 @@ export function buildLocalBusinessJsonLd() {
         closes: '18:00'
       }
     ],
-    sameAs: [`https://wa.me/${WHATSAPP_NUMBER}`],
+    sameAs: [business.facebookUrl, `https://wa.me/${WHATSAPP_NUMBER}`],
     knowsAbout: services.map((service) => `${service.title} in Gweru, Zimbabwe`),
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Event Equipment Hire',
+      name: 'Event Equipment Hire in Gweru',
       itemListElement: services.map((service, index) => ({
         '@type': 'Offer',
         position: index + 1,
+        url: getCanonical(service.path),
         itemOffered: {
           '@type': 'Service',
           name: `${service.title} in Gweru`,
           description: service.description,
-          areaServed: 'Gweru, Zimbabwe'
+          url: getCanonical(service.path),
+          areaServed: [
+            { '@type': 'City', name: 'Gweru' },
+            { '@type': 'AdministrativeArea', name: 'Midlands Province' }
+          ]
         }
       }))
     }
@@ -244,6 +303,41 @@ export function buildFaqJsonLd(faqs) {
   };
 }
 
+export function buildServiceJsonLd(page) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${getCanonical(page.path)}#service`,
+    name: page.h1,
+    serviceType: `${page.serviceTitle} in Gweru`,
+    category: 'Event equipment hire',
+    description: page.description,
+    url: getCanonical(page.path),
+    image: absoluteUrl(page.hero.src),
+    provider: {
+      '@id': `${SITE_URL}/#organization`
+    },
+    areaServed: [
+      { '@type': 'City', name: 'Gweru' },
+      { '@type': 'AdministrativeArea', name: 'Midlands Province' }
+    ],
+    audience: {
+      '@type': 'Audience',
+      audienceType: 'Weddings, corporate events, graduations, church gatherings and private functions'
+    },
+    availableChannel: {
+      '@type': 'ServiceChannel',
+      serviceUrl: getCanonical('/contact'),
+      servicePhone: {
+        '@type': 'ContactPoint',
+        telephone: toInternationalPhone(business.phones[0]),
+        contactType: 'customer service'
+      }
+    },
+    mainEntityOfPage: getCanonical(page.path)
+  };
+}
+
 export function buildServiceListJsonLd() {
   return {
     '@context': 'https://schema.org',
@@ -252,8 +346,8 @@ export function buildServiceListJsonLd() {
     itemListElement: services.map((service, index) => ({
       '@type': 'ListItem',
       position: index + 1,
-      name: service.title,
-      url: `${SITE_URL}/services#${service.title.toLowerCase().replace(/\s+/g, '-')}`
+      name: `${service.title} in Gweru`,
+      url: getCanonical(service.path)
     }))
   };
 }

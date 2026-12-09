@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en-ZW">
   <head>
     <meta charset="UTF-8" />
@@ -14,7 +14,24 @@
     <link rel="preload" as="image" href="/real/tents-marquees/44-stretch-tent-and-reception-setup.webp" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Load fonts without blocking first paint; text renders with the swap fallback first. -->
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+      />
+    </noscript>
     <noscript>
       <style>
         [style*="opacity:0"],
@@ -31,10 +48,7 @@
       </style>
     </noscript>
     <!-- SEO_HEAD_START -->
-    <meta
-      name="description"
-      content="Bafethu Events & Logistics is Gweru's trusted event equipment hire company. Rent chairs, tables, tents, PA systems, stages, lighting and décor for weddings, corporate events and graduations in Gweru, Midlands and Bulawayo."
-    />
+    <meta name="description" content="Hire chairs, tables, tents, PA systems, stages, lighting and decor in Gweru from Bafethu Events & Logistics. Delivery, setup and collection across Midlands Province." />
     <meta
       name="keywords"
       content="chair hire Gweru, table hire Gweru, tent hire Gweru, events Gweru, event equipment hire Gweru Zimbabwe, wedding chairs Gweru, PA system hire Gweru"
@@ -47,53 +61,41 @@
     <meta name="geo.placename" content="Gweru, Zimbabwe" />
     <meta name="geo.position" content="-19.466975;29.759968" />
     <meta name="ICBM" content="-19.466975, 29.759968" />
-    <link rel="canonical" href="https://bafethuevents.co.zw/" />
-    <link rel="alternate" hreflang="en-ZW" href="https://bafethuevents.co.zw/" />
-    <link rel="alternate" hreflang="x-default" href="https://bafethuevents.co.zw/" />
-    <link rel="alternate" type="text/plain" title="LLMs.txt AI Summary" href="https://bafethuevents.co.zw/llms.txt" />
-    <link rel="alternate" type="text/plain" title="LLMs-full.txt Complete Site Content" href="https://bafethuevents.co.zw/llms-full.txt" />
-    <link rel="alternate" type="application/json" title="Machine-Readable Business & Catalog Data" href="https://bafethuevents.co.zw/ai-data.json" />
+    <link rel="canonical" href="https://www.bafethuevents.co.zw/" />
+    <link rel="alternate" hreflang="en-ZW" href="https://www.bafethuevents.co.zw/" />
+    <link rel="alternate" hreflang="x-default" href="https://www.bafethuevents.co.zw/" />
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Summary" href="https://www.bafethuevents.co.zw/llms.txt" />
+    <link rel="alternate" type="text/plain" title="LLMs-full.txt Complete Site Content" href="https://www.bafethuevents.co.zw/llms-full.txt" />
+    <link rel="alternate" type="application/json" title="Machine-Readable Business & Catalog Data" href="https://www.bafethuevents.co.zw/ai-data.json" />
     <meta property="og:site_name" content="Bafethu Events & Logistics" />
-    <meta property="og:title" content="Chair, Table & Tent Hire Gweru Zimbabwe | Bafethu Events & Logistics" />
-    <meta
-      property="og:description"
-      content="Hire chairs, tables, tents, PA systems, stages and event décor in Gweru, Zimbabwe. Delivery, setup and collection across Midlands and Bulawayo."
-    />
+    <meta property="og:title" content="Event Equipment Hire Gweru | Bafethu Events & Logistics" />
+    <meta property="og:description" content="Hire chairs, tables, tents, PA systems, stages and event decor in Gweru, Zimbabwe. Delivery, setup and collection across Midlands and Bulawayo." />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://bafethuevents.co.zw/" />
+    <meta property="og:url" content="https://www.bafethuevents.co.zw/" />
     <meta property="og:locale" content="en_ZW" />
-    <meta
-      property="og:image"
-      content="https://bafethuevents.co.zw/icon-512x512.png"
-    />
-    <meta property="og:image:width" content="512" />
-    <meta property="og:image:height" content="512" />
-    <meta property="og:image:type" content="image/png" />
-    <meta property="og:image:alt" content="Bafethu Events & Logistics logo" />
+    <meta property="og:image" content="https://www.bafethuevents.co.zw/og/bafethu-events-hire-gweru.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="Tent, table and chair hire for weddings in Gweru, Zimbabwe" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Chair, Table & Tent Hire Gweru Zimbabwe | Bafethu Events & Logistics" />
-    <meta
-      name="twitter:description"
-      content="Hire chairs, tables, tents, PA systems, stages and event décor in Gweru, Zimbabwe."
-    />
-    <meta
-      name="twitter:image"
-      content="https://bafethuevents.co.zw/icon-512x512.png"
-    />
-    <title>Chair, Table & Tent Hire Gweru Zimbabwe | Bafethu Events & Logistics</title>
+    <meta name="twitter:title" content="Event Equipment Hire Gweru | Bafethu Events & Logistics" />
+    <meta name="twitter:description" content="Hire chairs, tables, tents, PA systems, stages and event decor in Gweru, Zimbabwe." />
+    <meta name="twitter:image" content="https://www.bafethuevents.co.zw/og/bafethu-events-hire-gweru.jpg" />
+    <title>Event Equipment Hire Gweru | Bafethu Events & Logistics</title>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "LocalBusiness",
+        "@type": ["Organization", "LocalBusiness"],
         "name": "Bafethu Events & Logistics",
-        "url": "https://bafethuevents.co.zw/",
-        "logo": "https://bafethuevents.co.zw/icon-512x512.png",
-        "image": "https://bafethuevents.co.zw/icon-512x512.png",
+        "url": "https://www.bafethuevents.co.zw/",
+        "logo": "https://www.bafethuevents.co.zw/brand/logo-640.webp",
+        "image": "https://www.bafethuevents.co.zw/og/bafethu-events-hire-gweru.jpg",
         "telephone": ["+263775524121", "+263778838379"],
         "email": "admin@bafethuevents.co.zw",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Mkoba 3",
+          "streetAddress": "1357 Mkoba 3",
           "addressLocality": "Gweru",
           "addressRegion": "Midlands Province",
           "addressCountry": "ZW"

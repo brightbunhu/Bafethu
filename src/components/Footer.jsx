@@ -2,8 +2,9 @@ import { FaFacebookF, FaWhatsapp } from 'react-icons/fa';
 import { FiMail, FiMapPin, FiPhone } from 'react-icons/fi';
 import { Link } from 'react-router-dom';
 import { business, WHATSAPP_NUMBER } from '../data/business.js';
-import logo from '../assets/images/logoh.jpg';
+import { servicePages } from '../data/servicePages.js';
 
+const logo = '/brand/logo-320.webp';
 function Footer({ onOpenCookieSettings }) {
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
     business.whatsappMessage
@@ -14,7 +15,7 @@ function Footer({ onOpenCookieSettings }) {
       <div className="container footer-upper-grid">
         <div className="footer-col-info">
           <Link to="/" className="brand footer-brand">
-            <img className="brand-logo" src={logo} alt="Bafethu Events logo" />
+            <img className="brand-logo" src={logo} alt="Bafethu Events logo" width="48" height="48" />
             <span className="brand-text">
               <strong className="brand-name">BAFETHU</strong>
               <small className="brand-sub">Events & Logistics</small>
@@ -32,6 +33,17 @@ function Footer({ onOpenCookieSettings }) {
               <FaWhatsapp />
             </a>
           </div>
+        </div>
+
+        <div className="footer-col-links">
+          <h3>Equipment Hire</h3>
+          <ul>
+            {servicePages.map((page) => (
+              <li key={page.slug}>
+                <Link to={page.path}>{page.navLabel} in Gweru</Link>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <div className="footer-col-contact">
@@ -54,7 +66,16 @@ function Footer({ onOpenCookieSettings }) {
             </li>
             <li>
               <FiMapPin />
-              <span>{business.location}</span>
+              <span>
+                {business.location}{' '}
+                <a
+                  href={business.googleDirectionsUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Get directions
+                </a>
+              </span>
             </li>
           </ul>
         </div>

@@ -2,61 +2,237 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://bafethuevents.co.zw/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://www.bafethuevents.co.zw/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <priority>1.00</priority>
     <image:image>
-      <image:loc>https://images.unsplash.com/photo-1675376616537-c8aa9ddc9977?auto=format&amp;w=1400&amp;q=80</image:loc>
-      <image:title>Tent and Chair Hire for Weddings and Events in Gweru, Zimbabwe</image:title>
+      <image:loc>https://www.bafethuevents.co.zw/real/tents-marquees/44-stretch-tent-and-reception-setup.webp</image:loc>
+      <image:title>Tent, table and chair hire for weddings in Gweru, Zimbabwe</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://bafethuevents.co.zw/services</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1696271026800-0959e9cbf38c?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=80</image:loc>
-      <image:title>Chair Hire in Gweru Zimbabwe - Bafethu Events &amp; Logistics</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1677768062274-fdd45caac233?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=80</image:loc>
-      <image:title>Table Hire in Gweru Zimbabwe - Bafethu Events &amp; Logistics</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://bafethuevents.co.zw/contact</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://bafethuevents.co.zw/about</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://www.bafethuevents.co.zw/about</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://bafethuevents.co.zw/projects</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://www.bafethuevents.co.zw/services</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
     <image:image>
-      <image:loc>https://images.unsplash.com/photo-1582192730841-2a682d7375f9?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=80</image:loc>
-      <image:title>Corporate AGM and Event Staging in Midlands Province Zimbabwe</image:title>
+      <image:loc>https://www.bafethuevents.co.zw/real/chairs-tables/30-white-ceremony-chairs.webp</image:loc>
+      <image:title>Chair hire in Gweru - Bafethu Events &amp; Logistics</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/tents-marquees/51-stretch-tent-seating-setup.webp</image:loc>
+      <image:title>Tent hire in Gweru - Bafethu Events &amp; Logistics</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://bafethuevents.co.zw/privacy</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
+    <loc>https://www.bafethuevents.co.zw/projects</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/event-decor/57-ceremony-backdrop.webp</image:loc>
+      <image:title>Event equipment and setup gallery in Gweru</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://bafethuevents.co.zw/terms</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://www.bafethuevents.co.zw/contact</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://www.bafethuevents.co.zw/privacy</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.30</priority>
+  </url>
+  <url>
+    <loc>https://www.bafethuevents.co.zw/terms</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.30</priority>
+  </url>
+  <url>
+    <loc>https://www.bafethuevents.co.zw/chair-hire-gweru</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/chairs-tables/30-white-ceremony-chairs.webp</image:loc>
+      <image:title>White ceremony chairs arranged in rows for a wedding in Gweru</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/chairs-tables/32-event-seating-arrangement.webp</image:loc>
+      <image:title>Event seating arrangement with chairs laid out for a reception</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/chairs-tables/34-chair-style-selection.webp</image:loc>
+      <image:title>Selection of event chair styles available for hire in Gweru</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/chairs-tables/41-white-chair-stack.webp</image:loc>
+      <image:title>Stack of white event chairs ready for delivery and setup</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bafethuevents.co.zw/table-hire-gweru</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/chairs-tables/31-white-folding-event-table.webp</image:loc>
+      <image:title>White folding event table prepared for a reception in Gweru</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/chairs-tables/35-rectangular-event-table.webp</image:loc>
+      <image:title>Rectangular trestle table set up for an event</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/chairs-tables/77-green-table-seating.webp</image:loc>
+      <image:title>Round event table with seating arranged around it</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/chairs-tables/39-wooden-event-furniture.webp</image:loc>
+      <image:title>Wooden event table and furniture ready for a function</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bafethuevents.co.zw/tent-hire-gweru</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/tents-marquees/44-stretch-tent-and-reception-setup.webp</image:loc>
+      <image:title>Stretch tent and wedding reception setup in Gweru</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/tents-marquees/51-stretch-tent-seating-setup.webp</image:loc>
+      <image:title>Stretch tent with tables and chairs arranged underneath</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/tents-marquees/49-draped-tent-interior.webp</image:loc>
+      <image:title>Draped interior of a wedding marquee tent</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/tents-marquees/46-garden-tent-and-table-setup.webp</image:loc>
+      <image:title>Garden tent with table setup for an outdoor function</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bafethuevents.co.zw/pa-system-hire-gweru</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/sound-pa/13-speakers-with-audio-mixer.webp</image:loc>
+      <image:title>PA speakers and audio mixer set up for an event in Gweru</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/sound-pa/23-outdoor-pa-stack.webp</image:loc>
+      <image:title>Outdoor PA speaker stack for a large event</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/sound-pa/25-digital-sound-mixing-desk.webp</image:loc>
+      <image:title>Digital sound mixing desk used for live event audio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/microphones/01-wireless-microphone-kit.webp</image:loc>
+      <image:title>Wireless microphone kit ready for a wedding or conference</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bafethuevents.co.zw/stage-hire-gweru</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/lighting-stage/06-stage-truss-and-lighting-rig.webp</image:loc>
+      <image:title>Modular event stage with truss and lighting rig in Gweru</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/lighting-stage/08-indoor-stage-and-sound-setup.webp</image:loc>
+      <image:title>Indoor stage with sound system set up for a corporate event</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/lighting-stage/09-stage-and-speaker-setup.webp</image:loc>
+      <image:title>Stage and speaker setup for a graduation ceremony</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/event-decor/65-green-and-gold-stage-decor.webp</image:loc>
+      <image:title>Stage decorated in green and gold for a formal ceremony</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bafethuevents.co.zw/event-lighting-hire-gweru</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/lighting-stage/05-led-lighting-collection.webp</image:loc>
+      <image:title>Collection of LED event lighting fixtures available for hire in Gweru</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/lighting-stage/04-event-lighting-fixtures.webp</image:loc>
+      <image:title>Event lighting fixtures set up for a function</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/lighting-stage/07-colourful-led-light-display.webp</image:loc>
+      <image:title>Colourful LED light display at an event</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/sound-pa/16-led-par-stage-light.webp</image:loc>
+      <image:title>LED PAR stage light illuminating an event stage</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bafethuevents.co.zw/event-decoration-hire-gweru</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/event-decor/66-floral-ceremony-stage.webp</image:loc>
+      <image:title>Floral ceremony stage decoration in Gweru</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/event-decor/62-round-floral-backdrop.webp</image:loc>
+      <image:title>Round floral backdrop for a wedding ceremony</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/event-decor/75-floral-ceremony-arch.webp</image:loc>
+      <image:title>Floral ceremony arch decorated for a wedding</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/event-decor/72-layered-event-backdrop.webp</image:loc>
+      <image:title>Layered event backdrop with draping and floral details</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.bafethuevents.co.zw/vip-furniture-hire-gweru</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.86</priority>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/event-decor/58-lounge-style-ceremony-decor.webp</image:loc>
+      <image:title>VIP lounge-style seating area set up for a ceremony</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/chairs-tables/32-event-seating-arrangement.webp</image:loc>
+      <image:title>Premium event seating arranged for VIP guests</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/event-decor/73-purple-ceremony-decor.webp</image:loc>
+      <image:title>Purple-themed ceremony lounge and decor setup</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.bafethuevents.co.zw/real/event-decor/61-draped-ceremony-setting.webp</image:loc>
+      <image:title>Draped ceremony setting with lounge furniture</image:title>
+    </image:image>
   </url>
 </urlset>

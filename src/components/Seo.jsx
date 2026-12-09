@@ -3,6 +3,11 @@ import { business } from '../data/business.js';
 import {
   DEFAULT_KEYWORDS,
   DEFAULT_OG_IMAGE,
+  OG_IMAGE_HEIGHT,
+  OG_IMAGE_TYPE,
+  OG_IMAGE_WIDTH,
+  SITE_URL,
+  absoluteUrl,
   buildBreadcrumbJsonLd,
   buildLocalBusinessJsonLd,
   buildWebSiteJsonLd,
@@ -16,9 +21,13 @@ function Seo({
   keywords,
   image = DEFAULT_OG_IMAGE,
   imageAlt = `${business.name} event equipment hire in Gweru, Zimbabwe`,
+  imageWidth = OG_IMAGE_WIDTH,
+  imageHeight = OG_IMAGE_HEIGHT,
+  imageType = OG_IMAGE_TYPE,
   type = 'website',
   breadcrumbs,
   jsonLd = [],
+  preloadImage,
   noindex = false
 }) {
   const canonical = getCanonical(path);
@@ -73,9 +82,12 @@ function Seo({
       <link rel="canonical" href={canonical} />
       <link rel="alternate" hrefLang="en-ZW" href={canonical} />
       <link rel="alternate" hrefLang="x-default" href={canonical} />
-      <link rel="alternate" type="text/plain" title="LLMs.txt AI Summary" href="https://bafethuevents.co.zw/llms.txt" />
-      <link rel="alternate" type="text/plain" title="LLMs-full.txt Complete Site Content" href="https://bafethuevents.co.zw/llms-full.txt" />
-      <link rel="alternate" type="application/json" title="Machine-Readable Business & Catalog Data" href="https://bafethuevents.co.zw/ai-data.json" />
+      <link rel="alternate" type="text/plain" title="LLMs.txt AI Summary" href={`${SITE_URL}/llms.txt`} />
+      <link rel="alternate" type="text/plain" title="LLMs-full.txt Complete Site Content" href={`${SITE_URL}/llms-full.txt`} />
+      <link rel="alternate" type="application/json" title="Machine-Readable Business & Catalog Data" href={`${SITE_URL}/ai-data.json`} />
+      {preloadImage && (
+        <link rel="preload" as="image" href={absoluteUrl(preloadImage)} fetchPriority="high" />
+      )}
 
       <meta name="geo.region" content="ZW-MI" />
       <meta name="geo.placename" content="Gweru, Zimbabwe" />
@@ -94,9 +106,9 @@ function Seo({
       <meta property="og:type" content={type} />
       <meta property="og:url" content={canonical} />
       <meta property="og:image" content={image} />
-      <meta property="og:image:width" content="512" />
-      <meta property="og:image:height" content="512" />
-      <meta property="og:image:type" content="image/png" />
+      <meta property="og:image:width" content={String(imageWidth)} />
+      <meta property="og:image:height" content={String(imageHeight)} />
+      <meta property="og:image:type" content={imageType} />
       <meta property="og:image:alt" content={imageAlt} />
       <meta property="og:locale" content="en_ZW" />
 

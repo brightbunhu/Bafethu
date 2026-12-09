@@ -283,7 +283,7 @@ function Home() {
             }}
             role="img"
             aria-label={heroImageAlts[currentImageIndex]}
-            initial={{ opacity: 0 }}
+            initial={currentImageIndex === 0 ? false : { opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.7 }}
@@ -294,12 +294,12 @@ function Home() {
         <div className="container hero-layout-grid">
           <motion.div
             className="hero-text-content"
-            initial={{ opacity: 0, y: 30 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
             <h1 className="hero-compact-title">
-              Event Equipment Hire<br />in Gweru, Zimbabwe
+              Event Equipment Hire <br />in Gweru, Zimbabwe
             </h1>
             <p className="hero-desc-compact">
               Hire chairs, tables, tents, PA systems, stages, lighting and décor in Gweru for weddings, corporate events, graduations, church gatherings and special occasions across Midlands Province and Bulawayo.
@@ -394,13 +394,21 @@ function Home() {
                       <span key={f} className="feature-pill">{f}</span>
                     ))}
                   </div>
-                  <Link to="/services" className="service-details-action">
+                  <Link to={service.path} className="service-details-action">
                     View Details <FiArrowRight />
                   </Link>
                 </div>
               </motion.article>
             ))}
           </div>
+
+          <nav className="home-service-index" aria-label="All equipment hire pages in Gweru">
+            {services.map((service) => (
+              <Link key={service.slug} to={service.path}>
+                {service.title} in Gweru
+              </Link>
+            ))}
+          </nav>
 
           <motion.div
             className="section-preview-actions"
@@ -487,7 +495,7 @@ function Home() {
                   <div className="portfolio-card-hover-overlay">
                     <div className="overlay-content-block">
                       <span className="overlay-tag">{project.eventType}</span>
-                      <h4>{project.title}</h4>
+                      <h3>{project.title}</h3>
                       <span className="overlay-loc">{project.caption}</span>
                       <span className="overlay-action-btn">Tap to Expand</span>
                     </div>

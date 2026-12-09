@@ -1,13 +1,17 @@
 {
-  "schemaVersion": "1.0",
-  "siteUrl": "https://bafethuevents.co.zw",
+  "schemaVersion": "1.1",
+  "siteUrl": "https://www.bafethuevents.co.zw",
   "aiCrawlerPolicy": "allow",
   "business": {
     "name": "Bafethu Events & Logistics",
     "tagline": "Creating Memorable Events With Quality Equipment",
     "slogan": "Forever With You",
-    "website": "https://bafethuevents.co.zw",
-    "location": "Mkoba 3, Gweru, Zimbabwe",
+    "website": "https://www.bafethuevents.co.zw",
+    "location": "1357 Mkoba 3, Gweru, Zimbabwe",
+    "streetAddress": "1357 Mkoba 3",
+    "locality": "Gweru",
+    "region": "Midlands Province",
+    "country": "ZW",
     "coordinates": {
       "lat": -19.466975,
       "lng": 29.759968
@@ -18,71 +22,593 @@
     ],
     "email": "admin@bafethuevents.co.zw",
     "facebookUrl": "https://www.facebook.com/profile.php?id=61584469375277",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=1357%20Mkoba%203%2C%20Gweru%2C%20Zimbabwe",
+    "googleDirectionsUrl": "https://www.google.com/maps/dir/?api=1&destination=1357%20Mkoba%203%2C%20Gweru%2C%20Zimbabwe",
     "coverage": [
       "Gweru",
       "Midlands Province",
       "Bulawayo",
       "Surrounding areas"
     ],
+    "hours": "Monday - Sunday: 08:00 - 18:00 CAT",
     "whatsappMessage": "Hello Bafethu Events & Logistics, I would like to enquire about event equipment hiring.",
     "whatsappNumber": "263775524121",
-    "whatsappUrl": "https://wa.me/263775524121?text=Hello%20Bafethu%20Events%20%26%20Logistics%2C%20I%20would%20like%20to%20enquire%20about%20event%20equipment%20hiring.",
-    "hours": "Monday - Sunday: 08:00 - 18:00 CAT"
+    "whatsappUrl": "https://wa.me/263775524121?text=Hello%20Bafethu%20Events%20%26%20Logistics%2C%20I%20would%20like%20to%20enquire%20about%20event%20equipment%20hiring."
   },
   "pages": [
     {
       "path": "/",
-      "url": "https://bafethuevents.co.zw/",
-      "title": "Chair, Table & Tent Hire Gweru Zimbabwe | Bafethu Events & Logistics",
-      "description": "Bafethu Events & Logistics is Gweru's trusted event equipment hire company. Rent chairs, tables, tents, PA systems, stages, lighting and décor for weddings, corporate events and graduations in Gweru, Midlands and Bulawayo.",
-      "keywords": "chair hire Gweru, table hire Gweru, tent hire Gweru, events Gweru, event equipment hire Gweru Zimbabwe, wedding chairs Gweru, PA system hire Gweru"
+      "url": "https://www.bafethuevents.co.zw/",
+      "title": "Event Equipment Hire Gweru | Bafethu Events & Logistics",
+      "description": "Hire chairs, tables, tents, PA systems, stages, lighting and décor in Gweru from Bafethu Events & Logistics. Delivery, setup and collection across Midlands Province.",
+      "keywords": "event equipment hire Gweru, wedding equipment hire Gweru, chair hire Gweru, table hire Gweru, tent hire Gweru, PA system hire Gweru, party equipment hire Gweru"
     },
     {
       "path": "/about",
-      "url": "https://bafethuevents.co.zw/about",
+      "url": "https://www.bafethuevents.co.zw/about",
       "title": "About Bafethu Events | Gweru Event Hire & Logistics Company",
-      "description": "Meet Gweru's leading event hire team. Bafethu Events & Logistics supplies chairs, tables, tents, PA systems and staging across Gweru, Midlands Province and Bulawayo.",
-      "keywords": "about Bafethu Events, event company Gweru, event logistics Gweru, equipment rental company Zimbabwe"
+      "description": "Meet Gweru's event equipment hire team. Bafethu Events & Logistics supplies chairs, tables, tents, PA systems and staging across Gweru, Midlands Province and Bulawayo.",
+      "keywords": "about Bafethu Events, event company Gweru, event logistics Gweru, equipment rental company Zimbabwe, event equipment suppliers Gweru"
     },
     {
       "path": "/services",
-      "url": "https://bafethuevents.co.zw/services",
-      "title": "Event Equipment Hire Gweru | Chairs, Tables, Tents & PA Systems",
+      "url": "https://www.bafethuevents.co.zw/services",
+      "title": "Event Equipment Hire Gweru | Chairs, Tables, Tents & PA",
       "description": "Hire chairs, tables, tents, PA systems, stages, lighting, decorations and VIP furniture in Gweru, Zimbabwe. Delivery, setup and collection across Midlands and Bulawayo.",
-      "keywords": "chair hire Gweru, table hire Gweru, tent hire Gweru, PA hire Gweru, stage hire Gweru, event decorations Gweru, VIP furniture hire Gweru"
+      "keywords": "event equipment hire Gweru, chair hire Gweru, table hire Gweru, tent hire Gweru, PA hire Gweru, stage hire Gweru, event decorations Gweru, VIP furniture hire Gweru"
     },
     {
       "path": "/projects",
-      "url": "https://bafethuevents.co.zw/projects",
+      "url": "https://www.bafethuevents.co.zw/projects",
       "title": "Event Equipment & Setup Gallery | Bafethu Events Gweru",
-      "description": "Explore Bafethu event equipment photos and setup inspiration, including tents, seating, décor, sound systems, and staging.",
+      "description": "Explore Bafethu event equipment photos and setup inspiration, including tents, seating, décor, sound systems, and staging in Gweru and Midlands Province.",
       "keywords": "event projects Gweru, wedding setups Gweru, corporate event staging Zimbabwe, Bafethu portfolio"
     },
     {
       "path": "/contact",
-      "url": "https://bafethuevents.co.zw/contact",
+      "url": "https://www.bafethuevents.co.zw/contact",
       "title": "Contact Bafethu Events Gweru | Chair & Tent Hire Quotes",
       "description": "Request a free quote for chair, table, tent, PA and stage hire in Gweru. Call, WhatsApp or email Bafethu Events & Logistics for fast event equipment quotations.",
       "keywords": "contact event hire Gweru, chair hire quote Gweru, tent hire quote Gweru, Bafethu Events contact"
     },
     {
       "path": "/privacy",
-      "url": "https://bafethuevents.co.zw/privacy",
+      "url": "https://www.bafethuevents.co.zw/privacy",
       "title": "Privacy Policy | Bafethu Events & Logistics Gweru",
       "description": "Privacy policy for Bafethu Events & Logistics. Learn how we handle enquiries and booking information for event equipment hire in Gweru, Zimbabwe.",
       "keywords": "Bafethu privacy policy, event hire privacy Gweru"
     },
     {
       "path": "/terms",
-      "url": "https://bafethuevents.co.zw/terms",
+      "url": "https://www.bafethuevents.co.zw/terms",
       "title": "Terms & Conditions | Bafethu Events & Logistics Gweru",
       "description": "Terms and conditions for hiring event equipment from Bafethu Events & Logistics in Gweru, Midlands Province and Bulawayo, Zimbabwe.",
       "keywords": "Bafethu terms, event hire terms Gweru, equipment rental terms Zimbabwe"
+    },
+    {
+      "path": "/chair-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/chair-hire-gweru",
+      "title": "Chair Hire Gweru | Tiffany, Phoenix & Plastic Chairs",
+      "description": "Hire chairs in Gweru for weddings, church services, graduations and conferences. Tiffany, Phoenix, plastic and conference chairs with delivery and setup. Get a WhatsApp quote.",
+      "keywords": "chair hire Gweru, chairs for hire Gweru, Tiffany chairs for hire Gweru, Phoenix chairs Gweru, wedding chairs Gweru, plastic chairs for hire Gweru, conference chairs Gweru"
+    },
+    {
+      "path": "/table-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/table-hire-gweru",
+      "title": "Table Hire Gweru | Round, Trestle & Cocktail Tables",
+      "description": "Hire tables in Gweru for weddings, banquets, buffets and conferences. Round ten-seater tables, trestle tables, cocktail tables and cake tables with delivery and setup.",
+      "keywords": "table hire Gweru, tables for hire Gweru, round tables for hire Gweru, trestle tables Gweru, cocktail tables Gweru, banquet tables Gweru, wedding tables Gweru"
+    },
+    {
+      "path": "/tent-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/tent-hire-gweru",
+      "title": "Tent & Marquee Hire Gweru | Wedding Tents for Hire",
+      "description": "Hire tents and marquees in Gweru for weddings, church gatherings and corporate events. Peg and pole tents, frame tents, stretch tents and gazebos with delivery and setup.",
+      "keywords": "tents for hire Gweru, tent hire Gweru, marquee hire Gweru, wedding tents Gweru, stretch tent hire Gweru, peg and pole tents Gweru, frame tents Gweru, gazebo hire Gweru"
+    },
+    {
+      "path": "/pa-system-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/pa-system-hire-gweru",
+      "title": "PA & Sound System Hire Gweru | Speakers & Mics",
+      "description": "Hire a PA system in Gweru for weddings, conferences and church services. Powered speakers, wireless microphones, audio mixers and on-site technical support.",
+      "keywords": "PA system hire Gweru, sound system hire Gweru, PA hire Gweru, speakers for hire Gweru, wireless microphone hire Gweru, sound equipment hire Gweru, public address system Gweru"
+    },
+    {
+      "path": "/stage-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/stage-hire-gweru",
+      "title": "Stage Hire Gweru | Modular Event Staging & Backdrops",
+      "description": "Hire a stage in Gweru for graduations, conferences, weddings and performances. Modular staging, steps, safety railings and custom backdrops with delivery and setup.",
+      "keywords": "stage hire Gweru, staging hire Gweru, event stage Gweru, graduation stage hire Gweru, conference stage Gweru, modular stage hire Zimbabwe"
+    },
+    {
+      "path": "/event-lighting-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/event-lighting-hire-gweru",
+      "title": "Event Lighting Hire Gweru | LED Uplighting & Festoons",
+      "description": "Hire event lighting in Gweru for weddings, conferences and parties. LED uplighters, fairy and festoon lights, spotlights and ambient lighting with setup.",
+      "keywords": "event lighting hire Gweru, lighting hire Gweru, LED uplighting Gweru, fairy lights hire Gweru, festoon lights Gweru, wedding lighting Gweru, stage lighting Gweru"
+    },
+    {
+      "path": "/event-decoration-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/event-decoration-hire-gweru",
+      "title": "Event Decoration Hire Gweru | Draping & Centerpieces",
+      "description": "Hire event decorations in Gweru for weddings and corporate functions. Tablecloths, runners, floral centerpieces, draping, backdrops and chair covers with setup.",
+      "keywords": "event decoration hire Gweru, event decorations Gweru, wedding decorations Gweru, draping hire Gweru, centerpieces Gweru, chair covers Gweru, backdrop hire Gweru"
+    },
+    {
+      "path": "/vip-furniture-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/vip-furniture-hire-gweru",
+      "title": "VIP Furniture Hire Gweru | Lounge Suites & Ottomans",
+      "description": "Hire VIP furniture in Gweru for weddings, corporate events and launches. Chesterfield sofas, ottoman benches, glass coffee tables and premium rugs with setup.",
+      "keywords": "VIP furniture hire Gweru, lounge furniture hire Gweru, chesterfield sofa hire Gweru, event furniture hire Gweru, VIP lounge Gweru, corporate furniture hire Gweru"
+    }
+  ],
+  "servicePages": [
+    {
+      "slug": "chair-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/chair-hire-gweru",
+      "h1": "Chair Hire in Gweru",
+      "title": "Chair Hire Gweru | Tiffany, Phoenix & Plastic Chairs",
+      "description": "Hire chairs in Gweru for weddings, church services, graduations and conferences. Tiffany, Phoenix, plastic and conference chairs with delivery and setup. Get a WhatsApp quote.",
+      "keywords": "chair hire Gweru, chairs for hire Gweru, Tiffany chairs for hire Gweru, Phoenix chairs Gweru, wedding chairs Gweru, plastic chairs for hire Gweru, conference chairs Gweru",
+      "intro": [
+        "Bafethu Events & Logistics hires chairs for weddings, church services, graduations, corporate conferences and memorials across Gweru. Every chair is cleaned and checked before dispatch, and our crew delivers, arranges and collects on site so your family or committee is not left moving furniture on the morning of the event.",
+        "You can choose Tiffany chairs for a formal wedding look, Phoenix chairs for comfortable banquet seating, moulded plastic chairs for large community gatherings, or conference chairs for meetings and seminars. Tell us your guest count and venue in Gweru and we will recommend a mix that fits your layout and your budget."
+      ],
+      "options": [
+        {
+          "name": "Tiffany chairs",
+          "detail": "A classic wedding chair with a rounded back, usually finished in white or gold. Popular for ceremony aisles, reception top tables and photo areas."
+        },
+        {
+          "name": "Phoenix chairs",
+          "detail": "Padded banquet chairs that stay comfortable through long ceremonies, speeches and dinner service."
+        },
+        {
+          "name": "Plastic chairs",
+          "detail": "Practical, stackable seating for large church gatherings, funerals, community meetings and outdoor events."
+        },
+        {
+          "name": "Conference chairs",
+          "detail": "Upright seating for seminars, AGMs, training sessions, registration desks and boardroom-style setups."
+        },
+        {
+          "name": "Chair covers and tie-backs",
+          "detail": "Fabric covers and coloured sashes hired with the chairs so the seating matches your wedding or corporate colour theme."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much does chair hire cost in Gweru?",
+          "answer": "Chair hire is quoted per event because the price depends on the chair style, quantity, delivery distance and whether setup is required. Send your date, guest count and venue to Bafethu Events on WhatsApp for an itemised quotation."
+        },
+        {
+          "question": "Do you deliver and set up chairs in Gweru?",
+          "answer": "Yes. We deliver chairs to venues across Gweru, arrange them to an agreed layout, and collect them after the event. Delivery, setup and collection are included in the quotation so there are no surprise charges."
+        },
+        {
+          "question": "What is the difference between Tiffany and Phoenix chairs?",
+          "answer": "Tiffany chairs have a distinctive rounded back and are usually chosen for weddings and formal ceremonies. Phoenix chairs are padded banquet chairs that offer more comfort for long seated events such as graduations and conferences."
+        },
+        {
+          "question": "Are the chairs cleaned before hire?",
+          "answer": "Yes. Chairs are inspected and cleaned before every dispatch, and damaged stock is removed from rotation rather than sent to a client."
+        },
+        {
+          "question": "Can I hire chairs for a funeral or church service?",
+          "answer": "Yes. We regularly supply plastic and Phoenix chairs for funerals, church services and community gatherings in Gweru, and we can work with short notice where stock is available."
+        },
+        {
+          "question": "Do you hire chairs outside Gweru?",
+          "answer": "We deliver across Midlands Province and to Bulawayo by arrangement. Confirm the date early so transport and crew time can be scheduled."
+        }
+      ],
+      "image": "https://www.bafethuevents.co.zw/real/chairs-tables/30-white-ceremony-chairs.webp"
+    },
+    {
+      "slug": "table-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/table-hire-gweru",
+      "h1": "Table Hire in Gweru",
+      "title": "Table Hire Gweru | Round, Trestle & Cocktail Tables",
+      "description": "Hire tables in Gweru for weddings, banquets, buffets and conferences. Round ten-seater tables, trestle tables, cocktail tables and cake tables with delivery and setup.",
+      "keywords": "table hire Gweru, tables for hire Gweru, round tables for hire Gweru, trestle tables Gweru, cocktail tables Gweru, banquet tables Gweru, wedding tables Gweru",
+      "intro": [
+        "Bafethu Events & Logistics hires tables for weddings, banquets, buffets, registration desks and corporate lunches in Gweru. We supply round tables, rectangular trestle tables, cocktail tables and cake tables, and we deliver and position them so your caterer and decorator can work to a clear floor plan.",
+        "Table choice affects how a room flows. Round tables encourage conversation and suit seated wedding receptions, while trestle tables work well for buffets, gift tables and registration. Cocktail tables keep guests standing and mingling at receptions and launches. Tell us the room and the menu style and we will recommend the right combination."
+      ],
+      "options": [
+        {
+          "name": "Round tables (ten-seater)",
+          "detail": "The standard choice for seated wedding receptions and banquets, seating up to ten guests per table with room for centrepieces."
+        },
+        {
+          "name": "Rectangular trestle tables",
+          "detail": "Long tables for buffets, registration, gift tables, bar service and family-style dining."
+        },
+        {
+          "name": "Cocktail tables",
+          "detail": "Standing-height tables for welcome drinks, networking sessions and cocktail receptions where guests move around."
+        },
+        {
+          "name": "Cake and display tables",
+          "detail": "Smaller tables for wedding cakes, desserts, awards and product displays, positioned where guests can see them."
+        },
+        {
+          "name": "Buffet and serving tables",
+          "detail": "Sturdy tables that give caterers a safe, level surface for chafing dishes, plated service and drinks stations."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How many tables do I need for 100 guests in Gweru?",
+          "answer": "For a seated reception using ten-seater round tables, plan for about ten guest tables plus any buffet, cake, gift and registration tables. Send us your final guest count and we will confirm the exact number with a layout."
+        },
+        {
+          "question": "Do hired tables include tablecloths?",
+          "answer": "Tablecloths, runners and overlays are part of our decoration hire rather than the table hire itself. You can book them together so the tables, linens and centrepieces arrive as one coordinated setup."
+        },
+        {
+          "question": "Can you set up tables for an outdoor venue?",
+          "answer": "Yes, provided the ground is level and firm. For grass or uneven ground we discuss positioning with you beforehand and, where needed, recommend a tent so the setup stays stable and dry."
+        },
+        {
+          "question": "Do you hire cocktail tables for corporate events?",
+          "answer": "Yes. Cocktail tables are popular for corporate launches, networking events and welcome drinks in Gweru, and they can be paired with our PA, lighting and VIP furniture hire."
+        },
+        {
+          "question": "How much does table hire cost in Gweru?",
+          "answer": "Pricing depends on the table type, quantity, delivery location and setup time. WhatsApp your date, guest count and venue for an itemised quotation."
+        }
+      ],
+      "image": "https://www.bafethuevents.co.zw/real/chairs-tables/31-white-folding-event-table.webp"
+    },
+    {
+      "slug": "tent-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/tent-hire-gweru",
+      "h1": "Tent & Marquee Hire in Gweru",
+      "title": "Tent & Marquee Hire Gweru | Wedding Tents for Hire",
+      "description": "Hire tents and marquees in Gweru for weddings, church gatherings and corporate events. Peg and pole tents, frame tents, stretch tents and gazebos with delivery and setup.",
+      "keywords": "tents for hire Gweru, tent hire Gweru, marquee hire Gweru, wedding tents Gweru, stretch tent hire Gweru, peg and pole tents Gweru, frame tents Gweru, gazebo hire Gweru",
+      "intro": [
+        "Bafethu Events & Logistics hires tents and marquees for weddings, church gatherings, graduations, corporate functions and memorials in Gweru. A tent protects your guests from sun and rain and gives your decorator a defined space for draping, lighting and staging.",
+        "We hire heavy-duty waterproof peg and pole tents, framed tents, stretch tents and gazebos. Each option suits a different ground surface and look, so we assess your venue before recommending a structure. Setup and teardown are handled by our crew, and we can combine the tent with chairs, tables, lighting and a stage for a complete outdoor setup."
+      ],
+      "options": [
+        {
+          "name": "Peg and pole tents",
+          "detail": "Heavy-duty waterproof tents for larger gatherings on grass or soft ground, secured with pegs and poles."
+        },
+        {
+          "name": "Frame tents",
+          "detail": "Self-supporting tents that can be erected on paving, concrete or compacted ground where pegs cannot be used."
+        },
+        {
+          "name": "Stretch tents",
+          "detail": "A modern curved canopy that suits garden weddings and contemporary receptions, with open sides for airflow."
+        },
+        {
+          "name": "Gazebos",
+          "detail": "Compact shelter for registration desks, catering points, photo booths and small family gatherings."
+        },
+        {
+          "name": "Marquee interiors",
+          "detail": "Draping, lighting and flooring-style styling added inside the tent to match your wedding or corporate theme."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Are your tents waterproof?",
+          "answer": "Our peg and pole tents are heavy-duty and waterproof, and frame and stretch tents are supplied with weather protection suited to their design. We still recommend a sensible wet-weather plan for outdoor events in Gweru."
+        },
+        {
+          "question": "Can a tent be set up on concrete or paving?",
+          "answer": "Yes, using a frame tent or a suitable weighted structure. Peg and pole tents need soft ground, so tell us the surface when you enquire and we will recommend the correct option."
+        },
+        {
+          "question": "Do you provide flooring inside the tent?",
+          "answer": "Flooring is not part of the standard tent hire. If your venue is uneven or muddy, mention it in your enquiry and we will discuss suitable options or positioning."
+        },
+        {
+          "question": "How much does tent hire cost in Gweru?",
+          "answer": "Tent pricing depends on the structure, size, ground conditions, delivery distance and setup time. Send your date, venue and guest count on WhatsApp for a quotation."
+        },
+        {
+          "question": "Can you supply chairs and tables with the tent?",
+          "answer": "Yes. Most clients book the tent together with chairs, tables, decoration and lighting so one crew handles delivery, setup and collection."
+        }
+      ],
+      "image": "https://www.bafethuevents.co.zw/real/tents-marquees/44-stretch-tent-and-reception-setup.webp"
+    },
+    {
+      "slug": "pa-system-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/pa-system-hire-gweru",
+      "h1": "PA & Sound System Hire in Gweru",
+      "title": "PA & Sound System Hire Gweru | Speakers & Mics",
+      "description": "Hire a PA system in Gweru for weddings, conferences and church services. Powered speakers, wireless microphones, audio mixers and on-site technical support.",
+      "keywords": "PA system hire Gweru, sound system hire Gweru, PA hire Gweru, speakers for hire Gweru, wireless microphone hire Gweru, sound equipment hire Gweru, public address system Gweru",
+      "intro": [
+        "Bafethu Events & Logistics hires PA and sound systems for weddings, conferences, church services, graduations and community events in Gweru. Clear speech and balanced music are essential to a programme, so we match the speakers and microphones to the venue rather than sending the same kit to every event.",
+        "Our sound hire includes powered speakers, wireless microphones, audio mixers and setup by a technician who runs a sound check before guests arrive. If you have a DJ, MC, worship team or guest speaker, we coordinate inputs and levels so transitions during the programme are smooth."
+      ],
+      "options": [
+        {
+          "name": "Powered PA speakers",
+          "detail": "Active speakers for indoor halls, outdoor grounds and marquees, positioned to cover the audience evenly."
+        },
+        {
+          "name": "Wireless microphones",
+          "detail": "Handheld cordless microphones for officiants, MCs, speakers and performers, with spare batteries on site."
+        },
+        {
+          "name": "Audio mixers",
+          "detail": "Mixing desks that balance microphones, backing tracks and DJ inputs during the event."
+        },
+        {
+          "name": "Line-array and larger PA setups",
+          "detail": "Expanded sound for bigger venues and audiences where a simple speaker pair would not cover the space."
+        },
+        {
+          "name": "On-site technical support",
+          "detail": "A technician to set up, sound check and monitor the system through your programme."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is a technician included with PA system hire?",
+          "answer": "Yes. Our sound hire includes setup, a sound check and technical support during the event so microphones and levels can be adjusted as the programme moves along."
+        },
+        {
+          "question": "Can I play my own playlist through the PA system?",
+          "answer": "Yes. You can connect a laptop, phone or DJ controller through the mixer. Tell us the connection type in advance so the correct cables are packed."
+        },
+        {
+          "question": "How many microphones will I need for a wedding?",
+          "answer": "Most weddings use two handheld microphones: one for the officiant and one for readings, vows or speeches. Larger receptions sometimes add a third for the MC or entertainment."
+        },
+        {
+          "question": "Do you hire sound systems for outdoor events in Gweru?",
+          "answer": "Yes. Outdoor events need more speaker coverage and careful placement, and we plan for wind, neighbours and power access when quoting."
+        },
+        {
+          "question": "How much does PA system hire cost in Gweru?",
+          "answer": "The quotation depends on audience size, venue, equipment and whether a technician is required for the full programme. Send your event details on WhatsApp for pricing."
+        }
+      ],
+      "image": "https://www.bafethuevents.co.zw/real/sound-pa/13-speakers-with-audio-mixer.webp"
+    },
+    {
+      "slug": "stage-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/stage-hire-gweru",
+      "h1": "Stage Hire in Gweru",
+      "title": "Stage Hire Gweru | Modular Event Staging & Backdrops",
+      "description": "Hire a stage in Gweru for graduations, conferences, weddings and performances. Modular staging, steps, safety railings and custom backdrops with delivery and setup.",
+      "keywords": "stage hire Gweru, staging hire Gweru, event stage Gweru, graduation stage hire Gweru, conference stage Gweru, modular stage hire Zimbabwe",
+      "intro": [
+        "Bafethu Events & Logistics hires stages for graduations, conferences, weddings, award ceremonies and performances in Gweru. A raised stage gives speakers and performers visibility, separates the formal programme from the audience, and creates a focal point for photography.",
+        "We supply modular stage platforms that can be configured to the size of your programme, with steps, safety railings and backdrop options. Stages are installed and checked by our crew, and we can combine them with PA, lighting and decoration so the front of the room is planned as one setup."
+      ],
+      "options": [
+        {
+          "name": "Modular stage platforms",
+          "detail": "Sectional staging configured to suit small panel discussions or larger graduation and performance programmes."
+        },
+        {
+          "name": "Steps and red carpet",
+          "detail": "Safe access steps with carpet finish for graduands, VIPs and award recipients."
+        },
+        {
+          "name": "Safety railings",
+          "detail": "Railings for the rear and sides of the stage where the programme or venue requires them."
+        },
+        {
+          "name": "Custom backdrops",
+          "detail": "Backdrops that frame the stage and support your theme, branding or ceremony colours."
+        },
+        {
+          "name": "Stage lighting and sound",
+          "detail": "Spotlights, ambient lighting, microphones and speakers added to the stage setup."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What stage sizes do you hire in Gweru?",
+          "answer": "Stages are built from modular sections, so the size is configured around your programme rather than limited to one standard size. Share the number of people on stage and the venue dimensions for a recommendation."
+        },
+        {
+          "question": "How long does it take to install a stage?",
+          "answer": "Installation time depends on the stage size and venue access. We schedule setup with the venue so the stage is ready before rehearsals or decoration begin."
+        },
+        {
+          "question": "Can the stage be used outdoors?",
+          "answer": "Yes, in a suitable marquee or sheltered position with a stable base. We assess wind, ground conditions and weather protection before confirming an outdoor stage."
+        },
+        {
+          "question": "Do you provide steps and railings with the stage?",
+          "answer": "Yes. Steps, carpet finish and safety railings are quoted with the stage where the programme or venue requires them."
+        },
+        {
+          "question": "Can you add our branding to the stage backdrop?",
+          "answer": "We can supply a backdrop that supports your colours or event theme. Share your branding requirements early so the backdrop can be prepared before delivery."
+        }
+      ],
+      "image": "https://www.bafethuevents.co.zw/real/lighting-stage/06-stage-truss-and-lighting-rig.webp"
+    },
+    {
+      "slug": "event-lighting-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/event-lighting-hire-gweru",
+      "h1": "Event Lighting Hire in Gweru",
+      "title": "Event Lighting Hire Gweru | LED Uplighting & Festoons",
+      "description": "Hire event lighting in Gweru for weddings, conferences and parties. LED uplighters, fairy and festoon lights, spotlights and ambient lighting with setup.",
+      "keywords": "event lighting hire Gweru, lighting hire Gweru, LED uplighting Gweru, fairy lights hire Gweru, festoon lights Gweru, wedding lighting Gweru, stage lighting Gweru",
+      "intro": [
+        "Bafethu Events & Logistics hires event lighting for weddings, conferences, parties and church gatherings in Gweru. Lighting changes the mood of a room, highlights the stage and top table, and keeps photographs and video looking clean after sunset.",
+        "We supply LED uplighters, fairy and festoon lights, spotlights and ambient decorative lighting. Colours can be matched to your theme or brand, and we plan the lighting together with the tent, stage and décor so cables and fixtures do not spoil the finished look."
+      ],
+      "options": [
+        {
+          "name": "LED uplighters",
+          "detail": "Floor-level lights that wash walls and draping in colour, popular for weddings and corporate dinners."
+        },
+        {
+          "name": "Fairy and festoon lights",
+          "detail": "Warm decorative strings for trees, marquees, backdrops and outdoor reception areas."
+        },
+        {
+          "name": "Spotlights",
+          "detail": "Focused lighting for speeches, performances, cakes and award presentations."
+        },
+        {
+          "name": "LED PAR stage lights",
+          "detail": "Colour-changing stage wash lights for performances, DJ sets and dance floors."
+        },
+        {
+          "name": "Ambient décor lighting",
+          "detail": "Soft background lighting that keeps the room usable without overpowering the décor."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is LED uplighting?",
+          "answer": "LED uplighters sit on the floor and project colour up walls, draping and tent linings. They are a popular way to tie a venue to a wedding or brand colour scheme."
+        },
+        {
+          "question": "Can the lights match our wedding colours?",
+          "answer": "Yes. Share your colour palette and we will match the uplighting and accents as closely as the fixtures allow."
+        },
+        {
+          "question": "Do you install the lighting at the venue?",
+          "answer": "Yes. Our crew positions, rigs and tests the lighting before the event, and collects it afterwards."
+        },
+        {
+          "question": "Can you light an outdoor event in Gweru?",
+          "answer": "Yes, provided there is safe power and the fixtures can be positioned away from walkways and weather. We plan outdoor lighting with the tent and stage setup."
+        },
+        {
+          "question": "How much does event lighting hire cost in Gweru?",
+          "answer": "Pricing depends on the number of fixtures, the venue, setup time and whether lighting is combined with a stage or tent. WhatsApp your event details for a quotation."
+        }
+      ],
+      "image": "https://www.bafethuevents.co.zw/real/lighting-stage/05-led-lighting-collection.webp"
+    },
+    {
+      "slug": "event-decoration-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/event-decoration-hire-gweru",
+      "h1": "Event Decoration Hire in Gweru",
+      "title": "Event Decoration Hire Gweru | Draping & Centerpieces",
+      "description": "Hire event decorations in Gweru for weddings and corporate functions. Tablecloths, runners, floral centerpieces, draping, backdrops and chair covers with setup.",
+      "keywords": "event decoration hire Gweru, event decorations Gweru, wedding decorations Gweru, draping hire Gweru, centerpieces Gweru, chair covers Gweru, backdrop hire Gweru",
+      "intro": [
+        "Bafethu Events & Logistics hires event decorations for weddings, corporate functions, graduations and church ceremonies in Gweru. We focus on the details guests notice first: table linens, centrepieces, chair covers, draped backdrops and the entrance or stage feature.",
+        "Decoration works best when it is planned with the venue, tables and lighting. Share your colour palette, the number of tables and any inspiration photos, and we will suggest a scheme that can be installed within your venue access times and budget."
+      ],
+      "options": [
+        {
+          "name": "Tablecloths and runners",
+          "detail": "Linens, overlays and runners sized to the tables you are hiring, in colours that match your theme."
+        },
+        {
+          "name": "Floral centrepieces",
+          "detail": "Table arrangements and display pieces that bring colour and height to guest tables and photo areas."
+        },
+        {
+          "name": "Draping and backdrops",
+          "detail": "Fabric draping for walls, ceilings, stages and ceremony arches, including feature backdrops."
+        },
+        {
+          "name": "Chair covers and tie-backs",
+          "detail": "Covers and coloured sashes that unify the seating with the rest of the décor."
+        },
+        {
+          "name": "Entrance and stage styling",
+          "detail": "Coordinated entrance, aisle and stage decoration that frames the ceremony and photographs."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you decorate the venue as well as hire the items?",
+          "answer": "Yes. Decoration hire includes installation and collection of the items you book, so the linens, draping and centrepieces are set up and removed by our crew."
+        },
+        {
+          "question": "Can you work with our own decorations?",
+          "answer": "Tell us what you already have when you enquire. We can plan around your items where they fit the scheme, and avoid duplicating pieces you do not need."
+        },
+        {
+          "question": "How early can you set up decorations?",
+          "answer": "Setup time depends on the venue and the size of the scheme. We agree access times with the venue in advance so decoration is complete before guests arrive."
+        },
+        {
+          "question": "Can you match a specific wedding colour theme?",
+          "answer": "Yes. Share your colour palette and any reference photos, and we will recommend linens, chair sashes and floral colours that work together."
+        },
+        {
+          "question": "How much does event decoration hire cost in Gweru?",
+          "answer": "Decoration is quoted per event based on the areas being styled, the number of tables and the items selected. Send your date, venue and table count on WhatsApp for a quotation."
+        }
+      ],
+      "image": "https://www.bafethuevents.co.zw/real/event-decor/66-floral-ceremony-stage.webp"
+    },
+    {
+      "slug": "vip-furniture-hire-gweru",
+      "url": "https://www.bafethuevents.co.zw/vip-furniture-hire-gweru",
+      "h1": "VIP Furniture Hire in Gweru",
+      "title": "VIP Furniture Hire Gweru | Lounge Suites & Ottomans",
+      "description": "Hire VIP furniture in Gweru for weddings, corporate events and launches. Chesterfield sofas, ottoman benches, glass coffee tables and premium rugs with setup.",
+      "keywords": "VIP furniture hire Gweru, lounge furniture hire Gweru, chesterfield sofa hire Gweru, event furniture hire Gweru, VIP lounge Gweru, corporate furniture hire Gweru",
+      "intro": [
+        "Bafethu Events & Logistics hires VIP furniture for weddings, corporate functions, product launches and private celebrations in Gweru. A lounge corner gives VIP guests a comfortable place to sit, creates a natural photo backdrop and lifts the overall look of the venue.",
+        "Our VIP range includes Chesterfield-style sofas, ottoman benches, glass coffee tables and premium area rugs. We arrange the pieces as a coordinated lounge set, and we can position it near the stage, the entrance or a garden photo area depending on your floor plan."
+      ],
+      "options": [
+        {
+          "name": "Chesterfield sofas",
+          "detail": "Classic buttoned sofas that anchor a VIP lounge or couple’s seating area."
+        },
+        {
+          "name": "VIP ottoman benches",
+          "detail": "Low, upholstered benches for guest seating, photo setups and informal lounge arrangements."
+        },
+        {
+          "name": "Glass coffee tables",
+          "detail": "Display tables for drinks, programmes, gifts or floral arrangements within the lounge."
+        },
+        {
+          "name": "Premium area rugs",
+          "detail": "Rugs that define the lounge zone and finish the floor under the seating."
+        },
+        {
+          "name": "Coordinated lounge setups",
+          "detail": "Furniture arranged as a complete set, with optional décor and lighting to match your theme."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is included in VIP furniture hire?",
+          "answer": "We supply and arrange the selected sofas, benches, tables and rugs as a lounge set, then collect them after the event. Décor and lighting can be added to complete the area."
+        },
+        {
+          "question": "Can VIP furniture be used outdoors?",
+          "answer": "It can be positioned outdoors on level ground in suitable weather, ideally under a tent or marquee. We confirm the surface and weather protection before the event."
+        },
+        {
+          "question": "Do you deliver and arrange the furniture?",
+          "answer": "Yes. Our crew delivers, positions and styles the furniture, and collects it at the end of the event."
+        },
+        {
+          "question": "Can the lounge match our wedding colours?",
+          "answer": "Share your palette and we will coordinate rugs, cushions and nearby décor as closely as the available stock allows."
+        },
+        {
+          "question": "How much does VIP furniture hire cost in Gweru?",
+          "answer": "The cost depends on the pieces selected, the size of the lounge and delivery. Send your event date, venue and requirements on WhatsApp for a quotation."
+        }
+      ],
+      "image": "https://www.bafethuevents.co.zw/real/event-decor/58-lounge-style-ceremony-decor.webp"
     }
   ],
   "services": [
     {
       "title": "Chair Hire",
+      "slug": "chair-hire-gweru",
+      "path": "/chair-hire-gweru",
       "image": "/real/chairs-tables/30-white-ceremony-chairs.webp",
       "description": "Clean, comfortable seating options for intimate receptions, weddings, and premium corporate events.",
       "features": [
@@ -95,6 +621,8 @@
     },
     {
       "title": "Table Hire",
+      "slug": "table-hire-gweru",
+      "path": "/table-hire-gweru",
       "image": "/real/chairs-tables/31-white-folding-event-table.webp",
       "description": "Sturdy, premium table hire for banquets, registrations, buffet setups, and VIP dinners.",
       "features": [
@@ -107,6 +635,8 @@
     },
     {
       "title": "Tent Hire",
+      "slug": "tent-hire-gweru",
+      "path": "/tent-hire-gweru",
       "image": "/real/tents-marquees/51-stretch-tent-seating-setup.webp",
       "description": "Elegant and secure structures providing cover, shade, and space for any size gathering.",
       "features": [
@@ -119,6 +649,8 @@
     },
     {
       "title": "PA Systems",
+      "slug": "pa-system-hire-gweru",
+      "path": "/pa-system-hire-gweru",
       "image": "/real/sound-pa/13-speakers-with-audio-mixer.webp",
       "description": "Crystal-clear sound systems with professional microphones and mixers for pristine audio.",
       "features": [
@@ -131,6 +663,8 @@
     },
     {
       "title": "Stage Hire",
+      "slug": "stage-hire-gweru",
+      "path": "/stage-hire-gweru",
       "image": "/real/lighting-stage/06-stage-truss-and-lighting-rig.webp",
       "description": "Professional, elevated staging solutions for speakers, VIPs, performers, and graduates.",
       "features": [
@@ -143,6 +677,8 @@
     },
     {
       "title": "Lighting",
+      "slug": "event-lighting-hire-gweru",
+      "path": "/event-lighting-hire-gweru",
       "image": "/real/lighting-stage/05-led-lighting-collection.webp",
       "description": "Vibrant and ambient event lighting solutions to create the perfect mood and visibility.",
       "features": [
@@ -155,6 +691,8 @@
     },
     {
       "title": "Decorations",
+      "slug": "event-decoration-hire-gweru",
+      "path": "/event-decoration-hire-gweru",
       "image": "/real/event-decor/66-floral-ceremony-stage.webp",
       "description": "Stunning table centerpieces, drapes, floral designs, and overlays tailored to your color theme.",
       "features": [
@@ -167,6 +705,8 @@
     },
     {
       "title": "VIP Furniture",
+      "slug": "vip-furniture-hire-gweru",
+      "path": "/vip-furniture-hire-gweru",
       "image": "/real/event-decor/58-lounge-style-ceremony-decor.webp",
       "description": "Luxurious lounge suites, coffee tables, and VIP setups to treat your esteemed guests in comfort.",
       "features": [
@@ -776,13 +1316,29 @@
     {
       "question": "How do I get a quotation for event hire in Gweru?",
       "answer": "Contact us via WhatsApp at 0775524121, call 0775524121 or 0778838379, email admin@bafethuevents.co.zw, or use the contact form on our website for a custom quote."
+    },
+    {
+      "question": "Can I hire several equipment categories for one event?",
+      "answer": "Yes. Chairs, tables, tents, PA systems, stage, lighting, décor and VIP furniture can be combined into one quotation so a single crew handles delivery, setup and collection."
+    },
+    {
+      "question": "How far in advance should I book event equipment in Gweru?",
+      "answer": "Book as early as your date is confirmed, especially for weddings and graduations where tents, stages and Tiffany chairs are in demand. Short-notice requests are accepted where stock is available."
+    },
+    {
+      "question": "Do you deliver outside Gweru?",
+      "answer": "We deliver across Gweru and surrounding areas, with Midlands Province and Bulawayo events arranged in advance so transport and crew time can be scheduled."
+    },
+    {
+      "question": "How is event equipment hire priced?",
+      "answer": "Every quotation is itemised by equipment, quantity, delivery distance, setup time and event duration. There are no fixed online prices because each event layout is different."
     }
   ],
   "endpoints": {
-    "llmsTxt": "https://bafethuevents.co.zw/llms.txt",
-    "llmsFullTxt": "https://bafethuevents.co.zw/llms-full.txt",
-    "aiDataJson": "https://bafethuevents.co.zw/ai-data.json",
-    "sitemapXml": "https://bafethuevents.co.zw/sitemap.xml",
-    "robotsTxt": "https://bafethuevents.co.zw/robots.txt"
+    "llmsTxt": "https://www.bafethuevents.co.zw/llms.txt",
+    "llmsFullTxt": "https://www.bafethuevents.co.zw/llms-full.txt",
+    "aiDataJson": "https://www.bafethuevents.co.zw/ai-data.json",
+    "sitemapXml": "https://www.bafethuevents.co.zw/sitemap.xml",
+    "robotsTxt": "https://www.bafethuevents.co.zw/robots.txt"
   }
 }

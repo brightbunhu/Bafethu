@@ -6,7 +6,7 @@ function CookieBanner({ isOpen, currentChoice, onAccept, onDecline }) {
   return (
     <AnimatePresence>
       {isOpen && (
-        <motion.aside
+        <motion.div
           className="cookie-consent-backdrop"
           role="dialog"
           aria-modal="false"
@@ -66,7 +66,7 @@ function CookieBanner({ isOpen, currentChoice, onAccept, onDecline }) {
               </button>
             </div>
           </div>
-        </motion.aside>
+        </motion.div>
       )}
     </AnimatePresence>
   );

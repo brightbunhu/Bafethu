@@ -3,10 +3,25 @@ import emailjs from '@emailjs/browser';
 import { FaFacebookF, FaWhatsapp } from 'react-icons/fa';
 import { FiClock, FiMail, FiMapPin, FiPhone, FiCheck } from 'react-icons/fi';
 import { motion } from 'framer-motion';
+import { Link, useSearchParams } from 'react-router-dom';
 import Seo from '../components/Seo.jsx';
 import { pageSeo } from '../data/seo.js';
 import { business, WHATSAPP_NUMBER } from '../data/business.js';
-import logo from '../assets/images/logoh.jpg';
+import { servicePageBySlug } from '../data/servicePages.js';
+import { trackEvent } from '../lib/tracking.js';
+
+const logo = '/brand/logo-640.webp';
+
+const serviceToEquipment = {
+  'Chair Hire': 'Chairs',
+  'Table Hire': 'Tables',
+  'Tent Hire': 'Tents',
+  'PA Systems': 'PA Systems',
+  'Stage Hire': 'Stage Hire',
+  Lighting: 'Lighting',
+  Decorations: 'Decorations',
+  'VIP Furniture': 'VIP Furniture'
+};
 
 const initialForm = {
   name: '',
@@ -14,6 +29,7 @@ const initialForm = {
   email: '',
   eventType: '',
   eventDate: '',
+  requestType: 'quotation',
   equipmentRequired: [],
   customEquipmentRequired: '',
   servicesNeeded: [],
@@ -45,7 +61,19 @@ const emailJsTemplateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID?.trim();
 const emailJsPublicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY?.trim();
 
 function Contact() {
-  const [form, setForm] = useState(initialForm);
+  const [searchParams] = useSearchParams();
+  const requestedService = servicePageBySlug[searchParams.get('service')] || null;
+  const [form, setForm] = useState(() => {
+    if (!requestedService) {
+      return initialForm;
+    }
+    const equipment = serviceToEquipment[requestedService.serviceTitle];
+    return {
+      ...initialForm,
+      equipmentRequired: equipment ? [equipment] : [],
+      message: `I would like a quotation for ${requestedService.serviceTitle.toLowerCase()} in Gweru. Event date: ___. Guest count: ___. Venue: ___.`
+    };
+  });
   const [status, setStatus] = useState('');
   const [isSending, setIsSending] = useState(false);
 
@@ -129,10 +157,21 @@ function Contact() {
           event_date: form.eventDate,
           services_needed: selectedServices.join(', ') || 'None specified',
           equipment_required: selectedEquipment.join(', ') || 'None specified',
+          request_type:
+            form.requestType === 'booking' ? 'Ready to book' : 'Quotation request',
           message: form.message.trim() || 'No extra details provided',
           business_name: business.name
         },
         { publicKey: emailJsPublicKey }
+      );
+      trackEvent(
+        form.requestType === 'booking' ? 'booking_request' : 'quote_submit',
+        {
+          service: requestedService?.serviceTitle || 'General event hire',
+          event_type: form.eventType,
+          request_type: form.requestType,
+          equipment: selectedEquipment.join(', ')
+        }
       );
       setStatus('Inquiry sent successfully! Thank you for contacting Bafethu Events & Logistics.');
       setForm(initialForm);
@@ -155,7 +194,7 @@ function Contact() {
       <section className="premium-page-hero">
         <div className="container">
           <motion.div
-            initial={{ opacity: 0, y: -20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
           >
@@ -172,11 +211,11 @@ function Contact() {
           {/* Logo Display */}
           <motion.div 
             className="contact-logo-display"
-            initial={{ opacity: 0, y: -20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
           >
-            <img src={logo} alt="Bafethu Events & Logistics logo" className="contact-page-logo" />
+            <img src={logo} alt="Bafethu Events & Logistics logo" className="contact-page-logo" width="120" height="120" />
             <p className="contact-slogan">{business.slogan}</p>
           </motion.div>
           
@@ -189,7 +228,13 @@ function Contact() {
               transition={{ duration: 0.5 }}
             >
               <h3>Request Quotation</h3>
-              <form className="premium-contact-form" onSubmit={sendInquiry}>
+              {requestedService && (
+                <p className="contact-context-note">
+                  Enquiring about{' '}
+                  <Link to={requestedService.path}>{requestedService.h1}</Link>
+                </p>
+              )}
+              <form className="premium-contact-form" id="quote" onSubmit={sendInquiry}>
                 <div className="form-group-row">
                   <div className="form-field-wrapper">
                     <label>Your Name</label>
@@ -247,6 +292,14 @@ function Contact() {
                     <option>Church Gathering</option>
                     <option>Graduation Ceremony</option>
                     <option>Special Occasion</option>
+                  </select>
+                </div>
+
+                <div className="form-field-wrapper">
+                  <label>What do you need from us?</label>
+                  <select name="requestType" value={form.requestType} onChange={updateField}>
+                    <option value="quotation">Quotation request</option>
+                    <option value="booking">Ready to book a date</option>
                   </select>
                 </div>
 
@@ -371,7 +424,16 @@ function Contact() {
                     <FiMapPin />
                     <div>
                       <strong>Office Address</strong>
-                      <span>{business.location}</span>
+                      <span>
+                        {business.location}{' '}
+                        <a
+                          href={business.googleDirectionsUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          Get directions
+                        </a>
+                      </span>
                     </div>
                   </li>
                   <li>
@@ -407,6 +469,31 @@ function Contact() {
                 </div>
               </div>
             </motion.div>
+          </div>
+
+          <div className="contact-areas-panel">
+            <h2>Event equipment hire across Gweru and Midlands Province</h2>
+            <p>
+              Bafethu Events &amp; Logistics is based in {business.location}. We
+              deliver, set up and collect chairs, tables, tents, PA systems,
+              stages, lighting, décor and VIP furniture at homes, churches,
+              hotels, halls and outdoor grounds across Gweru. Events in the
+              wider Midlands Province and Bulawayo are arranged in advance so
+              transport and crew time are confirmed before your date.
+            </p>
+            <ul className="contact-areas-list">
+              {business.coverage.map((area) => (
+                <li key={area}>{area}</li>
+              ))}
+            </ul>
+            <a
+              className="contact-maps-link"
+              href={business.googleMapsUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <FiMapPin /> Find Bafethu Events on Google Maps
+            </a>
           </div>
         </div>
       </section>

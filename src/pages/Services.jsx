@@ -1,9 +1,15 @@
-import { FiCheckCircle, FiPhoneCall, FiInfo } from 'react-icons/fi';
+import { FiCheckCircle, FiPhoneCall, FiInfo, FiArrowRight } from 'react-icons/fi';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import Seo from '../components/Seo.jsx';
-import { buildServiceListJsonLd, pageSeo } from '../data/seo.js';
+import {
+  SERVICES_FAQS,
+  buildFaqJsonLd,
+  buildServiceListJsonLd,
+  pageSeo
+} from '../data/seo.js';
 import { services } from '../data/services.js';
+import { servicePages } from '../data/servicePages.js';
 import { business, WHATSAPP_NUMBER } from '../data/business.js';
 
 function Services() {
@@ -13,13 +19,16 @@ function Services() {
 
   return (
     <>
-      <Seo {...pageSeo.services} jsonLd={[buildServiceListJsonLd()]} />
+      <Seo
+        {...pageSeo.services}
+        jsonLd={[buildServiceListJsonLd(), buildFaqJsonLd(SERVICES_FAQS)]}
+      />
 
       {/* Page Hero */}
       <section className="premium-page-hero">
         <div className="container">
           <motion.div
-            initial={{ opacity: 0, y: -20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
           >
@@ -30,12 +39,27 @@ function Services() {
         </div>
       </section>
 
+      {/* Dedicated service page links */}
+      <section className="services-quicknav-section">
+        <div className="container">
+          <nav className="services-quicknav" aria-label="Dedicated equipment hire pages">
+            <span className="quicknav-label">Hire by equipment type:</span>
+            {servicePages.map((page) => (
+              <Link key={page.slug} to={page.path}>
+                {page.navLabel} in Gweru
+              </Link>
+            ))}
+          </nav>
+        </div>
+      </section>
+
       {/* Services Rows List */}
       <section className="premium-section">
         <div className="container services-rows-container">
           {services.map((service, index) => (
             <motion.article 
               className={`premium-service-row ${index % 2 === 1 ? 'reverse-row' : ''}`}
+              id={service.slug}
               key={service.title}
               initial={{ opacity: 0, y: 60 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -49,7 +73,13 @@ function Services() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.2 }}
               >
-                <img src={service.image} alt={`${service.title} event staging`} loading="lazy" />
+                <Link to={service.path}>
+                  <img
+                    src={service.image}
+                    alt={`${service.title} in Gweru, Zimbabwe`}
+                    loading="lazy"
+                  />
+                </Link>
               </motion.div>
               <motion.div 
                 className="service-row-content"
@@ -58,8 +88,13 @@ function Services() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.25 }}
               >
-                <h2>{service.title}</h2>
+                <h2>
+                  <Link to={service.path}>{service.title} in Gweru</Link>
+                </h2>
                 <p className="service-row-desc">{service.description}</p>
+                <Link className="service-row-page-link" to={service.path}>
+                  See {service.title.toLowerCase()} options in Gweru <FiArrowRight />
+                </Link>
                 <motion.div 
                   className="features-checklist-box"
                   initial={{ opacity: 0, y: 20 }}
@@ -106,6 +141,25 @@ function Services() {
               </motion.div>
             </motion.article>
           ))}
+        </div>
+      </section>
+
+      {/* Services FAQ */}
+      <section className="premium-section bg-light services-faq-section">
+        <div className="container">
+          <div className="section-header-centered">
+            <span className="section-eyebrow">EVENT HIRE FAQ</span>
+            <h2>Questions about event equipment hire in Gweru</h2>
+            <p>Booking advice for weddings, corporate events and community functions across Midlands Province.</p>
+          </div>
+          <div className="services-faq-grid">
+            {SERVICES_FAQS.map((faq) => (
+              <article className="services-faq-card" key={faq.question}>
+                <h3>{faq.question}</h3>
+                <p>{faq.answer}</p>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 
